@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Estudio Técnico Interno P-2026-0067 — Pórtico HEB 140 / 2×IPN 240 (Diogo Reformas)</title>
+  <style>
+    @page { size: A4 portrait; margin: 7mm 10mm; }
+    * { box-sizing: border-box; }
+    body { font-family: 'Segoe UI', Arial, Helvetica, sans-serif; color: #1e293b; margin: 0; font-size: 7.6pt; line-height: 1.22; background: #fff; }
+    .header { display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2.5px solid #b45309; padding-bottom: 5px; margin-bottom: 5px; }
+    .brand-group { display: flex; align-items: center; gap: 9px; }
+    .logo { width: 34px; height: 34px; filter: brightness(0) saturate(100%); }
+    .subbrand { font-size: 7pt; color: #b45309; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; }
+    .brand { font-size: 11.5pt; font-weight: 800; color: #0f172a; margin-top: 1px; }
+    .company-info { text-align: right; font-size: 7pt; color: #475569; line-height: 1.2; }
+    h1 { font-size: 9.2pt; color: #b45309; margin: 0 0 4px 0; font-weight: 800; text-transform: uppercase; }
+    .badge-internal { background: #fef3c7; border: 1px solid #f59e0b; color: #92400e; font-size: 6.9pt; font-weight: 700; padding: 1.5px 6px; border-radius: 3px; display: inline-block; margin-bottom: 4px; }
+    table.meta { width: 100%; border-collapse: collapse; margin-bottom: 5px; font-size: 7.2pt; }
+    table.meta td { padding: 2.5px 5px; border: 1px solid #cbd5e1; }
+    table.meta td.lbl { background: #f1f5f9; font-weight: 700; width: 15%; color: #334155; }
+    h2 { font-size: 8pt; color: #0f172a; margin: 5px 0 2.5px 0; text-transform: uppercase; border-bottom: 1px solid #cbd5e1; padding-bottom: 1.5px; }
+    table.data { width: 100%; border-collapse: collapse; margin-bottom: 5px; font-size: 6.9pt; }
+    table.data th { background: #0f172a; color: #fff; padding: 3px 4px; text-align: left; }
+    table.data td { padding: 2.3px 4px; border-bottom: 1px solid #e2e8f0; vertical-align: top; }
+    .center { text-align: center; }
+    .right { text-align: right; white-space: nowrap; }
+    .bold { font-weight: 700; }
+    .tot-row { background: #f1f5f9; font-weight: 700; }
+    .rent-box { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 4px 0 6px 0; }
+    .rent-card { border: 1px solid #cbd5e1; border-radius: 4px; padding: 4.5px; text-align: center; background: #f8fafc; }
+    .rent-card.highlight { background: #fef3c7; border-color: #f59e0b; }
+    .rent-card.green { background: #f0fdf4; border-color: #16a34a; }
+    .rent-title { font-size: 6.4pt; text-transform: uppercase; color: #64748b; font-weight: 700; margin-bottom: 1.5px; }
+    .rent-val { font-size: 10pt; font-weight: 800; color: #0f172a; }
+    .rent-sub { font-size: 6.4pt; color: #475569; margin-top: 1px; }
+    .rent-val.green { color: #15803d; }
+    .rent-val.gold { color: #b45309; }
+    .risks { background: #fff7ed; border: 1px solid #fdba74; border-radius: 4px; padding: 5px 8px; font-size: 6.7pt; line-height: 1.22; }
+    .risks ul { margin: 2px 0 0 14px; padding: 0; }
+    .risks li { margin-bottom: 1.2px; }
+    .footer-note { margin-top: 4px; font-size: 6.4pt; color: #64748b; text-align: center; border-top: 1px solid #e2e8f0; padding-top: 2.5px; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="brand-group">
+      <img src="logo-ham.svg" class="logo" alt="HAM">
+      <div>
+        <div class="subbrand">Dixis Recursos y Soluciones S.L. · CIF B57825432</div>
+        <div class="brand">HAM Estructuras Metálicas Menorca</div>
+      </div>
+    </div>
+    <div class="company-info">
+      OFICINA TÉCNICA Y TALLER DE FABRICACIÓN<br>
+      Sant Lluís · Menorca<br>
+      Documento Confidencial de Uso Interno
+    </div>
+  </div>
+
+  <span class="badge-internal">USO INTERNO / NO ENTREGAR AL CLIENTE · ESCANDALLO, MEDICIONES Y RIESGOS</span>
+  <h1>ESTUDIO TÉCNICO INTERNO: P-2026-0067 — PÓRTICO DE REFUERZO (DIOGO REFORMAS)</h1>
+
+  <table class="meta">
+    <tr>
+      <td class="lbl">Cliente</td>
+      <td><strong>Diogo Reformas</strong> (Obra de reforma en Menorca (Illes Balears))</td>
+      <td class="lbl">Expediente</td>
+      <td><strong>P-2026-0067</strong> (PRE-2026-1202-PORT-DIOGO-REFORMAS)</td>
+    </tr>
+    <tr>
+      <td class="lbl">Peso Teórico</td>
+      <td>530,5 kg perfiles (ref. cliente 532 kg) + 36,2 kg placas/cartelas = <strong>566,7 kg</strong></td>
+      <td class="lbl">Ratio Venta</td>
+      <td>4,62 €/kg fab. · 4,94 €/kg puesto obra · 6,32 €/kg llave en mano</td>
+    </tr>
+  </table>
+
+  <h2>1. Medición Física y Despiece Estructural</h2>
+  <table class="data">
+    <thead>
+      <tr>
+        <th class="center">ID</th>
+        <th>Elemento</th>
+        <th class="center">Perfil</th>
+        <th class="right">Total ml</th>
+        <th class="right">Peso Neto</th>
+        <th class="right">Sup. Pintura</th>
+        <th>Mecanizados / Uniones</th>
+        <th class="right">PVP Fab. (€)</th>
+      </tr>
+    </thead>
+    <tbody>
+      
+        <tr>
+          <td class="center bold">PIL-HEB140</td>
+          <td>2 Pilares estructurales HEB 140 (h = 2,50 m) con placas base 250x250x15 mm para amurar y placas superiores 260x220x15 mm</td>
+          <td class="center bold">HEB 140 + Chapa 15 mm</td>
+          <td class="right">5,00 ml</td>
+          <td class="right">204,70 kg</td>
+          <td class="right">4,63 m²</td>
+          <td>4 placas (base + cabeza), cartelas, 8 garras Ø16, 16 taladros Ø18</td>
+          <td class="right bold">1.080,00 €</td>
+        </tr>
+        
+        <tr>
+          <td class="center bold">VIG-2IPN240</td>
+          <td>Viga dintel doble compuesta por 2 perfiles IPN 240 (L = 5,00 m) taladrados cada 50 cm y unidos por tornillería pasante M16</td>
+          <td class="center bold">2 x IPN 240</td>
+          <td class="right">10,00 ml</td>
+          <td class="right">362,00 kg</td>
+          <td class="right">8,74 m²</td>
+          <td>20 taladros Ø18 en alma (paso 50 cm) + 8 en alas + 10 pasantes M16 + 8 M16 cuña DIN 434</td>
+          <td class="right bold">1.540,00 €</td>
+        </tr>
+        
+      <tr class="tot-row">
+        <td colspan="3" class="bold right">TOTALES FÍSICOS DEL PÓRTICO:</td>
+        <td class="right bold">15,00 ml</td>
+        <td class="right bold">566,70 kg</td>
+        <td class="right bold">13,37 m²</td>
+        <td>44 taladros Ø18 + 18 conj. M16 + 8 garras Ø16</td>
+        <td class="right bold">2.620,00 €</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>2. Costes Directos de Materiales, Tornillería, Acabado y Logística</h2>
+  <table class="data">
+    <thead>
+      <tr>
+        <th style="width:58%">Concepto Material / Suministro / Logística</th>
+        <th class="center" style="width:7%">Ud.</th>
+        <th class="right" style="width:11%">Cantidad</th>
+        <th class="right" style="width:11%">Coste Ud.</th>
+        <th class="right" style="width:13%">Coste Total</th>
+      </tr>
+    </thead>
+    <tbody>
+      
+        <tr>
+          <td>Acero laminado HEB 140 S275JR (5,00 ml = 168,50 kg + 5% merma = 177,00 kg)</td>
+          <td class="center">kg</td>
+          <td class="right">177,00</td>
+          <td class="right">1,50 €</td>
+          <td class="right bold">265,50 €</td>
+        </tr>
+        
+        <tr>
+          <td>Acero laminado IPN 240 S275JR (10,00 ml = 362,00 kg + 5% merma = 380,10 kg)</td>
+          <td class="center">kg</td>
+          <td class="right">380,10</td>
+          <td class="right">1,50 €</td>
+          <td class="right bold">570,15 €</td>
+        </tr>
+        
+        <tr>
+          <td>Chapa S275JR e=15/10 mm cortada: 2 placas base 250×250×15, 2 cabeza 260×220×15 y cartelas (36,2 kg + 8% merma)</td>
+          <td class="center">kg</td>
+          <td class="right">39,10</td>
+          <td class="right">2,00 €</td>
+          <td class="right bold">78,20 €</td>
+        </tr>
+        
+        <tr>
+          <td>Garras de anclaje corrugadas Ø16 mm (L = 350 mm) para amurado de placas base</td>
+          <td class="center">ud</td>
+          <td class="right">8,00</td>
+          <td class="right">2,80 €</td>
+          <td class="right bold">22,40 €</td>
+        </tr>
+        
+        <tr>
+          <td>Conjuntos tornillería/varilla pasante M16×200 cal. 8.8 cinc. + tuercas DIN 934 + arandelas DIN 9021 (cosido IPN 240)</td>
+          <td class="center">ud</td>
+          <td class="right">10,00</td>
+          <td class="right">3,80 €</td>
+          <td class="right bold">38,00 €</td>
+        </tr>
+        
+        <tr>
+          <td>Conjuntos tornillo estructural M16×55 cal. 8.8 + tuercas + arandelas en cuña DIN 434 (unión cabeza pilar-IPN)</td>
+          <td class="center">ud</td>
+          <td class="right">8,00</td>
+          <td class="right">3,50 €</td>
+          <td class="right bold">28,00 €</td>
+        </tr>
+        
+        <tr>
+          <td>Imprimación antioxidante epoxi fosfatante 2C de taller + disolvente (13,40 m², sin horno)</td>
+          <td class="center">m²</td>
+          <td class="right">13,40</td>
+          <td class="right">4,00 €</td>
+          <td class="right bold">53,60 €</td>
+        </tr>
+        
+        <tr>
+          <td>Consumibles de taller (hilo MAG, gas mezcla, discos corte/desbaste, brocas Ø18 mm, limpieza)</td>
+          <td class="center">pa</td>
+          <td class="right">1,00</td>
+          <td class="right">55,00 €</td>
+          <td class="right bold">55,00 €</td>
+        </tr>
+        
+        <tr>
+          <td>Porte logístico acopio de perfiles desde proveedor a taller HAM (Menorca)</td>
+          <td class="center">pa</td>
+          <td class="right">1,00</td>
+          <td class="right">70,00 €</td>
+          <td class="right bold">70,00 €</td>
+        </tr>
+        
+        <tr>
+          <td>Transporte de ida en camión a pie de obra en Menorca (material despiezado, 1 viaje)</td>
+          <td class="center">pa</td>
+          <td class="right">1,00</td>
+          <td class="right">120,00 €</td>
+          <td class="right bold">120,00 €</td>
+        </tr>
+        
+        <tr>
+          <td>Consumibles y desplazamiento de montaje en obra (electrodos, mantas ignífugas, spray zinc, furgón)</td>
+          <td class="center">pa</td>
+          <td class="right">1,00</td>
+          <td class="right">90,00 €</td>
+          <td class="right bold">90,00 €</td>
+        </tr>
+        
+      <tr class="tot-row">
+        <td colspan="4" class="bold right">SUBTOTAL MATERIALES, CONSUMIBLES Y LOGÍSTICA:</td>
+        <td class="right bold">1.390,85 €</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>3. Mano de Obra Directa (Taller 12,0 h + Montaje Obra 14,0 h = 26,0 h a 30,00 €/h)</h2>
+  <table class="data">
+    <thead>
+      <tr>
+        <th style="width:58%">Operación</th>
+        <th class="center" style="width:7%">Ud.</th>
+        <th class="right" style="width:11%">Horas</th>
+        <th class="right" style="width:11%">Tarifa €/h</th>
+        <th class="right" style="width:13%">Coste Total</th>
+      </tr>
+    </thead>
+    <tbody>
+      
+        <tr>
+          <td>Oficial 1ª Taller — Replanteo, corte a escuadra de 2×HEB 140 y 2×IPN 240 y preparación de chapas</td>
+          <td class="center">h</td>
+          <td class="right">2,50</td>
+          <td class="right">30,00 €</td>
+          <td class="right bold">75,00 €</td>
+        </tr>
+        
+        <tr>
+          <td>Oficial 1ª Taller — Taladrado de 44 perforaciones Ø18 mm (alma y alas IPN 240 + placas)</td>
+          <td class="center">h</td>
+          <td class="right">3,00</td>
+          <td class="right">30,00 €</td>
+          <td class="right bold">90,00 €</td>
+        </tr>
+        
+        <tr>
+          <td>Oficial 1ª Taller — Armado, escuadrado y soldadura MAG de placas base, placas cabeza, cartelas y garras</td>
+          <td class="center">h</td>
+          <td class="right">4,00</td>
+          <td class="right">30,00 €</td>
+          <td class="right bold">120,00 €</td>
+        </tr>
+        
+        <tr>
+          <td>Oficial 1ª / Ayudante — Limpieza mecánica St 3, imprimación epoxi a pistola (sin horno) y premontaje</td>
+          <td class="center">h</td>
+          <td class="right">2,50</td>
+          <td class="right">30,00 €</td>
+          <td class="right bold">75,00 €</td>
+        </tr>
+        
+        <tr>
+          <td>Equipo Montaje Obra (2 operarios × 7 h) — Presentación, aplomado, cosido M16 y unión atornillada/soldada in situ</td>
+          <td class="center">h</td>
+          <td class="right">14,00</td>
+          <td class="right">30,00 €</td>
+          <td class="right bold">420,00 €</td>
+        </tr>
+        
+      <tr class="tot-row">
+        <td colspan="2" class="bold right">TOTAL HORAS Y COSTE MO:</td>
+        <td class="right bold">26,00 h</td>
+        <td class="right bold">30,00 €/h</td>
+        <td class="right bold">780,00 €</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>4. Rentabilidad y Comparativa de Escenarios</h2>
+  <div class="rent-box">
+    <div class="rent-card">
+      <div class="rent-title">Coste Directo Total</div>
+      <div class="rent-val">2.170,85 €</div>
+      <div class="rent-sub">Sin montaje (Opc. B): 1.660,85 €</div>
+    </div>
+    <div class="rent-card">
+      <div class="rent-title">Venta Base (Sin IVA)</div>
+      <div class="rent-val">3.580,00 €</div>
+      <div class="rent-sub">Sin montaje (Opc. B): 2.800,00 €</div>
+    </div>
+    <div class="rent-card highlight">
+      <div class="rent-title">Beneficio Bruto</div>
+      <div class="rent-val gold">+1.409,15 €</div>
+      <div class="rent-sub">Opc. B: +1.139,15 €</div>
+    </div>
+    <div class="rent-card green">
+      <div class="rent-title">Margen s/ Venta</div>
+      <div class="rent-val green">39.36 %</div>
+      <div class="rent-sub">Opc. B: 40.68 %</div>
+    </div>
+  </div>
+
+  <div class="risks">
+    <strong>5. Hipótesis Técnicas, Puntos de Confirmación con Diogo Reformas y Control de Riesgos:</strong>
+    <ul>
+      <li>Dimensiones y perfiles calculados según datos facilitados por Diogo Reformas (2×HEB 140 de 2,50 m = 168,5 kg teóricos / ~170 kg; 2×IPN 240 de 5,00 m = 362,0 kg). No incluye cálculo estructural ni visado de dirección facultativa.</li><li>Placas base dimensionadas en 250×250×15 mm con 4 garras corrugadas Ø16 mm para amurar en dado/zapata (o taladradas para anclaje químico M16). Confirmar antes de cortar si el cliente prefiere garras soldadas o taladros para varilla química.</li><li>Placas superiores de cabeza de pilar dimensionadas en 260×220×15 mm (cubre el ancho conjunto de 2×IPN 240 = 212 mm con margen para atornillado y cordón perimetral si se suelda in situ).</li><li>Cada viga IPN 240 de 5,00 m pesa 181 kg. El montaje en obra presupone acceso despejado en planta baja o apoyo de medios de elevación/peones de la reforma si hay escaleras o paso estrecho; cualquier grúa externa o acarreo complejo se valoraría aparte.</li><li>El apeo/apuntalamiento provisional de forjados o muros existentes, la demolición, las zapatas/dados de cimentación, el retacado superior con mortero sin retracción y el amurado de albañilería son siempre por cuenta de Diogo Reformas.</li><li>Tratamiento en taller con imprimación epoxi bicomponente (sin horno, norma estricta HAM) apto para interior protegido (C3 insular). Si el pórtico fuera exterior o visto en ambiente marino (C4/C5-M), añadir acabado poliuretano alifático 2C.</li><li>Confirmar antes de fabricación si la altura exacta de 2,50 m de pilares incluye el espesor de las placas base y superior (2×15 mm = 30 mm) o es longitud neta de perfil HEB 140.</li>
+    </ul>
+  </div>
+
+  <div class="footer-note">
+    Estudio Técnico Confidencial · HAM Estructuras Metálicas Menorca · Generado automáticamente el 2 de diciembre de 2026
+  </div>
+</body>
+</html>
