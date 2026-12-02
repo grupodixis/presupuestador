@@ -162,7 +162,7 @@ def create_excel():
             if r % 2 == 0:
                 cell.fill = fill_alt
 
-        ws1.row_dimensions[r].height = 46
+        ws1.row_dimensions[r].height = 52
         curr_row += 1
 
     end_mat_items_row = start_items_row + 5
@@ -172,7 +172,7 @@ def create_excel():
     # Desglose subtotales (Material + Transporte)
     curr_row += 1
     r_sub_mat = curr_row
-    ws1[f"E{r_sub_mat}"] = "SUBTOTAL MATERIAL (12 PERFILES UPN):"
+    ws1[f"E{r_sub_mat}"] = "SUBTOTAL 6 DINTELES UPN (524,92 kg × 4,90 €/kg):"
     ws1.merge_cells(f"E{r_sub_mat}:F{r_sub_mat}")
     ws1[f"E{r_sub_mat}"].font = font_bold
     ws1[f"E{r_sub_mat}"].alignment = Alignment(horizontal="right")
@@ -284,12 +284,12 @@ def create_excel():
     ws1[f"A{curr_row}"].font = font_bold
     curr_row += 1
     cond_texts = [
-        "1. Material: Acero estructural laminado en caliente S275JR (UNE-EN 10025-2), perfiles UPN normalizados según UNE-EN 10365 / DIN 1026-1.",
-        "2. Corte y trazabilidad: Corte recto a medida (±2 mm), desbarbado de cantos, identificación rotulada por pórtico (P-04 a P-25) y flejado.",
-        "3. Acabado base en bruto (negro). Suplemento opcional recomendado en Menorca: limpieza St 3 + imprimación epoxi fosfatante 2C en taller (+240,00 € + IVA; sin horno, norma HAM).",
-        "4. Transporte: 1 viaje de ida en camión a pie de obra en C. de la Muntanya, 159, Son Vitamina, Alaior. No incluye camión pluma/grúa especial ni acarreo interior.",
-        "5. Exclusiones: Taladrado, varillas de cosido, presillas soldadas, montaje en obra, apuntalamientos y trabajos de albañilería (cotizables bajo plano si se requieren).",
-        "6. Fiscalidad: Al entregarse la mercancía en territorio español (Menorca), aplica el 21% de I.V.A. español. Rogamos facilitar Nº TVA intracomunitario FR o NIF para factura.",
+        "1. Material: Acero estructural laminado en caliente S275JR (UNE-EN 10025-2), perfiles UPN normalizados según UNE-EN 10365 / DIN 1026-1, tarifados a 4,90 €/kg neto.",
+        "2. Mecanizado y cosido incluidos: Corte recto a medida (±2 mm), perforaciones pasantes Ø14 mm en alma cada 50 cm (80 taladros) y 40 varillas roscadas M12 cal. 8.8 cincadas con tuercas DIN 934 y arandelas DIN 9021.",
+        "3. Confirmar antes de cortar las varillas M12 si los perfiles van atornillados solidarios espalda con espalda o abrazando muro de fábrica (indicando espesor de muro para longitud de varilla).",
+        "4. Acabado base en bruto (negro). Suplemento opcional recomendado en Menorca: limpieza St 3 + imprimación epoxi fosfatante 2C en taller (+240,00 € + IVA; sin horno, norma HAM).",
+        "5. Transporte: 1 viaje de ida en camión a pie de obra en C. de la Muntanya, 159, Son Vitamina, Alaior. No incluye camión pluma/grúa especial, acarreo interior ni montaje en obra.",
+        "6. Fiscalidad: Entrega en Menorca (España) sujeta al 21% de I.V.A. español. Rogamos facilitar Nº TVA intracomunitario FR o NIF español para factura.",
         f"7. Validez: {p['validez_dias']} días naturales · Plazo: {p['plazo_entrega']} · Pago: {p['forma_pago']}."
     ]
     for c_txt in cond_texts:
@@ -297,25 +297,25 @@ def create_excel():
         ws1[f"A{curr_row}"].font = font_reg
         curr_row += 1
 
-    col_widths_ws1 = {1: 6, 2: 14, 3: 52, 4: 26, 5: 14, 6: 16, 7: 17}
+    col_widths_ws1 = {1: 6, 2: 16, 3: 54, 4: 28, 5: 14, 6: 16, 7: 17}
     for c_idx, w in col_widths_ws1.items():
         ws1.column_dimensions[get_column_letter(c_idx)].width = w
 
     # -------------------------------------------------------------
-    # HOJA 2: DESGLOSE PERFILES POR PÓRTICO
+    # HOJA 2: DESGLOSE DINTELES Y COSIDO M12
     # -------------------------------------------------------------
-    ws_p = wb.create_sheet(title="Desglose Perfiles")
+    ws_p = wb.create_sheet(title="Desglose Dinteles")
     ws_p.views.sheetView[0].showGridLines = True
 
-    ws_p["A1"] = "DESGLOSE DIMENSIONAL Y PONDERAL DE PERFILES UPN — OBRA SON VITAMINA (ALAIOR)"
+    ws_p["A1"] = "DESGLOSE DIMENSIONAL, PESOS, TALADROS c/50 cm Y VARILLAS M12 — SON VITAMINA (ALAIOR)"
     ws_p["A1"].font = font_title
-    ws_p["A2"] = f"{p['codigo']} · Cliente: {c['nombre_fiscal']} · Ref. Arquitecto: {c['arquitecto_contacto']}"
+    ws_p["A2"] = f"{p['codigo']} · Cliente: {c['nombre_fiscal']} · Tarifa venta: 4,90 €/kg neto · Ref.: {c['arquitecto_contacto']}"
     ws_p["A2"].font = font_sub
 
     headers_p = [
-        "Pórtico", "Luz Libre (m)", "Perfil", "Unidades", "Long. Unit. (m)",
-        "Total ml", "Peso (kg/m)", "Peso Unit. (kg)", "Peso Total (kg)",
-        "Sup. (m²/m)", "Sup. Total (m²)", "PVP Unit. (€)", "Importe (€)"
+        "Pórtico", "Luz Libre (m)", "Dintel Doble", "Perfiles", "Long. Ud. (m)",
+        "Total ml", "Peso (kg/m)", "Peso Neto (kg)", "Varillas M12",
+        "Taladros Ø14", "Sup. Pint. (m²)", "PVP (€/kg)", "Importe (€)"
     ]
     for idx, h in enumerate(headers_p, 1):
         cell = ws_p.cell(row=4, column=idx, value=h)
@@ -351,30 +351,32 @@ def create_excel():
         ws_p[f"G{r_p}"] = el["peso_kg_m"]
         ws_p[f"G{r_p}"].number_format = "0.00"
 
-        ws_p[f"H{r_p}"] = f"=ROUND(E{r_p}*G{r_p}, 2)"
-        ws_p[f"H{r_p}"].number_format = "0.00"
+        ws_p[f"H{r_p}"] = f"=ROUND(F{r_p}*G{r_p}, 2)"
+        ws_p[f"H{r_p}"].number_format = "#,##0.00"
+        ws_p[f"H{r_p}"].font = font_bold
 
-        ws_p[f"I{r_p}"] = f"=ROUND(F{r_p}*G{r_p}, 2)"
-        ws_p[f"I{r_p}"].number_format = "#,##0.00"
-        ws_p[f"I{r_p}"].font = font_bold
+        ws_p[f"I{r_p}"] = el["num_varillas_m12"]
+        ws_p[f"I{r_p}"].alignment = Alignment(horizontal="center")
+        ws_p[f"I{r_p}"].number_format = "#,##0"
 
-        ws_p[f"J{r_p}"] = el["superficie_m2_m"]
-        ws_p[f"J{r_p}"].number_format = "0.000"
+        ws_p[f"J{r_p}"] = f"=I{r_p}*2"
+        ws_p[f"J{r_p}"].alignment = Alignment(horizontal="center")
+        ws_p[f"J{r_p}"].number_format = "#,##0"
 
-        ws_p[f"K{r_p}"] = f"=ROUND(F{r_p}*J{r_p}, 2)"
+        ws_p[f"K{r_p}"] = el["superficie_total_m2"]
         ws_p[f"K{r_p}"].number_format = "0.00"
 
-        ws_p[f"L{r_p}"] = el["precio_unitario"]
+        ws_p[f"L{r_p}"] = el["precio_kg"]
         ws_p[f"L{r_p}"].number_format = "#,##0.00 €"
 
-        ws_p[f"M{r_p}"] = f"=ROUND(D{r_p}*L{r_p}, 2)"
+        ws_p[f"M{r_p}"] = f"=ROUND(H{r_p}*L{r_p}, 2)"
         ws_p[f"M{r_p}"].number_format = "#,##0.00 €"
         ws_p[f"M{r_p}"].font = font_bold
 
         for col_idx in range(1, 14):
             cell = ws_p.cell(row=r_p, column=col_idx)
             cell.border = border_thin
-            if col_idx not in [1, 3, 9, 13]:
+            if col_idx not in [1, 3, 8, 13]:
                 cell.font = font_reg
             if r_p % 2 == 0:
                 cell.fill = fill_alt
@@ -388,10 +390,18 @@ def create_excel():
     ws_p[f"D{r_p}"].number_format = "#,##0"
     ws_p[f"F{r_p}"] = f"=SUM(F{start_p}:F{end_p})"
     ws_p[f"F{r_p}"].number_format = "0.00"
+    ws_p[f"H{r_p}"] = f"=SUM(H{start_p}:H{end_p})"
+    ws_p[f"H{r_p}"].number_format = "#,##0.00"
     ws_p[f"I{r_p}"] = f"=SUM(I{start_p}:I{end_p})"
-    ws_p[f"I{r_p}"].number_format = "#,##0.00"
+    ws_p[f"I{r_p}"].alignment = Alignment(horizontal="center")
+    ws_p[f"I{r_p}"].number_format = "#,##0"
+    ws_p[f"J{r_p}"] = f"=SUM(J{start_p}:J{end_p})"
+    ws_p[f"J{r_p}"].alignment = Alignment(horizontal="center")
+    ws_p[f"J{r_p}"].number_format = "#,##0"
     ws_p[f"K{r_p}"] = f"=SUM(K{start_p}:K{end_p})"
     ws_p[f"K{r_p}"].number_format = "0.00"
+    ws_p[f"L{r_p}"] = 4.90
+    ws_p[f"L{r_p}"].number_format = "#,##0.00 €"
     ws_p[f"M{r_p}"] = f"=SUM(M{start_p}:M{end_p})"
     ws_p[f"M{r_p}"].number_format = "#,##0.00 €"
     for col_idx in range(1, 14):
@@ -400,7 +410,7 @@ def create_excel():
         cell.fill = fill_tot
         cell.border = border_total
 
-    col_widths_p = {1: 10, 2: 12, 3: 11, 4: 10, 5: 13, 6: 11, 7: 11, 8: 13, 9: 14, 10: 11, 11: 13, 12: 13, 13: 14}
+    col_widths_p = {1: 10, 2: 12, 3: 13, 4: 9, 5: 12, 6: 10, 7: 11, 8: 13, 9: 12, 10: 12, 11: 12, 12: 11, 13: 14}
     for c_idx, w in col_widths_p.items():
         ws_p.column_dimensions[get_column_letter(c_idx)].width = w
 
@@ -412,13 +422,13 @@ def create_excel():
 
     ws2["A1"] = "ESTUDIO TÉCNICO INTERNO Y ESCANDALLO DE COSTES (USO CONFIDENCIAL)"
     ws2["A1"].font = font_title
-    ws2["A2"] = f"PROYECTO: {p['codigo']} · {p['referencia']} · {c['nombre_fiscal']} (Obra Son Vitamina, Alaior)"
+    ws2["A2"] = f"PROYECTO: {p['codigo']} · {p['referencia']} · {c['nombre_fiscal']} (Tarifa 4,90 €/kg + Cosido M12)"
     ws2["A2"].font = font_sub
 
-    ws2["A4"] = "1. COSTES DIRECTOS DE MATERIALES, MERMAS Y LOGÍSTICA (BASE)"
+    ws2["A4"] = "1. COSTES DIRECTOS DE MATERIALES, TORNILLERÍA M12, MERMAS Y LOGÍSTICA (BASE)"
     ws2["A4"].font = font_sec
 
-    headers_mat = ["Concepto Material / Logística", "Ud.", "Cantidad", "Coste Unit. (€)", "Coste Total (€)"]
+    headers_mat = ["Concepto Material / Tornillería / Logística", "Ud.", "Cantidad", "Coste Unit. (€)", "Coste Total (€)"]
     for idx, h in enumerate(headers_mat, 1):
         cell = ws2.cell(row=5, column=idx, value=h)
         cell.font = font_header
@@ -521,7 +531,7 @@ def create_excel():
 
     # Sección 3: Rentabilidad Base
     curr_row += 2
-    ws2[f"A{curr_row}"] = "3. RENTABILIDAD Y MARGEN COMERCIAL (OPCIÓN B BASE: MATERIAL + TRANSPORTE)"
+    ws2[f"A{curr_row}"] = "3. RENTABILIDAD Y MARGEN COMERCIAL (OPCIÓN B BASE: 4,90 €/kg + TRANSPORTE)"
     ws2[f"A{curr_row}"].font = font_sec
     curr_row += 1
 
@@ -627,7 +637,7 @@ def create_excel():
     ws2[f"E{r_opt_m}"].number_format = "0.00%"
     ws2[f"E{r_opt_m}"].border = border_total
 
-    col_widths_ws2 = {1: 58, 2: 8, 3: 12, 4: 30, 5: 18}
+    col_widths_ws2 = {1: 62, 2: 8, 3: 12, 4: 30, 5: 18}
     for c_idx, w in col_widths_ws2.items():
         ws2.column_dimensions[get_column_letter(c_idx)].width = w
 
@@ -638,7 +648,7 @@ def create_excel():
 
 
 # -------------------------------------------------------------------------
-# 2. GENERACIÓN DE HTML CLIENTE (A4 LIMPIO, SIN MÁRGENES NI COSTES INTERNOS)
+# 2. GENERACIÓN DE HTML CLIENTE (1 PÁGINA A4 LIMPIA)
 # -------------------------------------------------------------------------
 def create_cliente_html():
     p = DATA["proyecto"]
@@ -650,13 +660,18 @@ def create_cliente_html():
     items_html = ""
     for item in DATA["partidas_cliente"]:
         row_cls = ' class="trans-row"' if item["codigo_partida"].startswith("TRANS") else ""
-        # Descripción compacta en cliente para presentación ejecutiva en 1 página A4
         short_desc = item["descripcion"].replace(
-            "Suministro y corte a medida en acero estructural laminado en caliente S275JR (UNE-EN 10025-2) de perfil ",
-            "Acero S275JR · Corte recto a medida de "
+            "Suministro, corte a medida y mecanizado de dintel doble compuesto por ",
+            "S275JR · "
         ).replace(
-            ". Incluye desbarbado de cantos de corte e identificación rotulada para ",
-            " · Desbarbado e identificación "
+            " en acero S275JR), perforados en alma Ø14 mm cada 50 cm (",
+            "), taladro alma Ø14 c/50 cm ("
+        ).replace(
+            ") y atornillados con ",
+            ") + "
+        ).replace(
+            " varillas roscadas M12 cal. 8.8 cincadas, tuercas DIN 934 y arandelas DIN 9021. Identificado ",
+            " varillas M12 8.8 cinc., tuercas y arandelas · Marca "
         )
         items_html += f"""
         <tr{row_cls}>
@@ -690,51 +705,51 @@ def create_cliente_html():
 <html lang="es">
 <head>
   <meta charset="utf-8">
-  <title>Presupuesto {p['codigo']} — Perfiles UPN Obra Son Vitamina · {c['nombre_fiscal']}</title>
+  <title>Presupuesto {p['codigo']} — 6 Dinteles Dobles UPN Taladrados/M12 · {c['nombre_fiscal']}</title>
   <style>
     @page {{ size: A4 portrait; margin: 6.5mm 10mm; }}
     * {{ box-sizing: border-box; }}
-    body {{ font-family: 'Segoe UI', Arial, Helvetica, sans-serif; color: #1e293b; margin: 0; font-size: 7.8pt; line-height: 1.22; background: #fff; }}
+    body {{ font-family: 'Segoe UI', Arial, Helvetica, sans-serif; color: #1e293b; margin: 0; font-size: 7.7pt; line-height: 1.21; background: #fff; }}
     .header {{ display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2.5px solid #0f172a; padding-bottom: 4px; margin-bottom: 5px; }}
     .brand-group {{ display: flex; align-items: center; gap: 10px; }}
     .logo {{ width: 34px; height: 34px; }}
     .subbrand {{ font-size: 7pt; color: #b45309; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; }}
-    .brand {{ font-size: 11.8pt; font-weight: 800; color: #0f172a; margin-top: 1px; }}
+    .brand {{ font-size: 11.6pt; font-weight: 800; color: #0f172a; margin-top: 1px; }}
     .company-info {{ text-align: right; font-size: 7pt; color: #475569; line-height: 1.22; }}
-    h1 {{ font-size: 9.2pt; color: #0f172a; margin: 0 0 4px 0; font-weight: 800; text-transform: uppercase; }}
-    .banner-def {{ background: #f0fdf4; border-left: 3.5px solid #16a34a; padding: 3.5px 8px; font-size: 7.3pt; margin-bottom: 5px; color: #166534; }}
-    table.meta {{ width: 100%; border-collapse: collapse; margin-bottom: 5px; font-size: 7.4pt; }}
+    h1 {{ font-size: 9pt; color: #0f172a; margin: 0 0 4px 0; font-weight: 800; text-transform: uppercase; }}
+    .banner-def {{ background: #f0fdf4; border-left: 3.5px solid #16a34a; padding: 3.5px 8px; font-size: 7.2pt; margin-bottom: 5px; color: #166534; }}
+    table.meta {{ width: 100%; border-collapse: collapse; margin-bottom: 5px; font-size: 7.3pt; }}
     table.meta td {{ padding: 2.2px 5px; border: 1px solid #cbd5e1; }}
     table.meta td.lbl {{ background: #f1f5f9; font-weight: 700; width: 16%; color: #334155; }}
     table.items {{ width: 100%; border-collapse: collapse; margin-bottom: 5px; }}
-    table.items th {{ background: #0f172a; color: #fff; padding: 3.4px 5px; font-size: 7.4pt; text-align: left; }}
-    table.items td {{ padding: 2.6px 5px; border-bottom: 1px solid #cbd5e1; vertical-align: top; font-size: 7.3pt; }}
+    table.items th {{ background: #0f172a; color: #fff; padding: 3.2px 5px; font-size: 7.3pt; text-align: left; }}
+    table.items td {{ padding: 2.5px 5px; border-bottom: 1px solid #cbd5e1; vertical-align: top; font-size: 7.2pt; }}
     table.items tr.trans-row td {{ background: #f8fafc; }}
-    .desc {{ font-size: 6.9pt; color: #475569; margin-top: 1px; line-height: 1.2; display: block; }}
+    .desc {{ font-size: 6.75pt; color: #475569; margin-top: 1px; line-height: 1.18; display: block; }}
     .center {{ text-align: center; }}
     .right {{ text-align: right; }}
     .bold {{ font-weight: 700; }}
-    .code {{ font-family: monospace; font-size: 7.1pt; color: #b45309; font-weight: 600; white-space: nowrap; }}
-    .bottom-grid {{ display: grid; grid-template-columns: 1.22fr 0.78fr; gap: 8px; align-items: start; margin-bottom: 6px; break-inside: avoid; page-break-inside: avoid; }}
-    .opt-box {{ background: #fffbeb; border: 1px solid #f59e0b; border-left: 3.5px solid #b45309; border-radius: 3px; padding: 5px 7px; font-size: 7.2pt; line-height: 1.25; }}
-    .opt-box h4 {{ margin: 0 0 2px 0; font-size: 7.5pt; color: #92400e; text-transform: uppercase; }}
+    .code {{ font-family: monospace; font-size: 7pt; color: #b45309; font-weight: 600; white-space: nowrap; }}
+    .bottom-grid {{ display: grid; grid-template-columns: 1.18fr 0.82fr; gap: 8px; align-items: start; margin-bottom: 5px; break-inside: avoid; page-break-inside: avoid; }}
+    .opt-box {{ background: #fffbeb; border: 1px solid #f59e0b; border-left: 3.5px solid #b45309; border-radius: 3px; padding: 4.5px 7px; font-size: 7.05pt; line-height: 1.22; }}
+    .opt-box h4 {{ margin: 0 0 2px 0; font-size: 7.3pt; color: #92400e; text-transform: uppercase; }}
     table.totals {{ width: 100%; border-collapse: collapse; }}
-    table.totals td {{ padding: 2.8px 6px; border: 1px solid #cbd5e1; font-size: 7.7pt; }}
+    table.totals td {{ padding: 2.5px 6px; border: 1px solid #cbd5e1; font-size: 7.5pt; }}
     table.totals .sub-sep {{ background: #f8fafc; }}
     table.totals .base-row {{ background: #e2e8f0; font-weight: 700; }}
-    table.totals .grand {{ background: #fef3c7; font-weight: 800; font-size: 8.8pt; color: #0f172a; }}
-    h2 {{ font-size: 7.9pt; color: #0f172a; margin: 5px 0 3px 0; text-transform: uppercase; letter-spacing: 0.03em; }}
-    table.mods {{ width: 100%; border-collapse: collapse; margin-bottom: 6px; font-size: 7.2pt; break-inside: avoid; page-break-inside: avoid; }}
-    table.mods th {{ background: #334155; color: #fff; padding: 3px 5px; text-align: left; }}
-    table.mods td {{ padding: 3px 5px; border: 1px solid #cbd5e1; }}
+    table.totals .grand {{ background: #fef3c7; font-weight: 800; font-size: 8.6pt; color: #0f172a; }}
+    h2 {{ font-size: 7.7pt; color: #0f172a; margin: 4px 0 2.5px 0; text-transform: uppercase; letter-spacing: 0.03em; }}
+    table.mods {{ width: 100%; border-collapse: collapse; margin-bottom: 5px; font-size: 7.05pt; break-inside: avoid; page-break-inside: avoid; }}
+    table.mods th {{ background: #334155; color: #fff; padding: 2.8px 5px; text-align: left; }}
+    table.mods td {{ padding: 2.6px 5px; border: 1px solid #cbd5e1; }}
     table.mods tr.mod-base td {{ background: #fef3c7; }}
     table.mods tr.mod-rec td {{ background: #f0fdf4; }}
-    .conds {{ background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 4px; padding: 5px 8px; font-size: 7.1pt; break-inside: avoid; page-break-inside: avoid; }}
-    .conds h3 {{ margin: 0 0 3px 0; font-size: 7.5pt; color: #0f172a; text-transform: uppercase; letter-spacing: 0.04em; }}
+    .conds {{ background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 4px; padding: 4.5px 7px; font-size: 6.95pt; break-inside: avoid; page-break-inside: avoid; }}
+    .conds h3 {{ margin: 0 0 2.5px 0; font-size: 7.3pt; color: #0f172a; text-transform: uppercase; letter-spacing: 0.04em; }}
     .conds-grid {{ display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }}
-    .conds ul {{ margin: 2px 0 0 14px; padding: 0; }}
-    .conds li {{ margin-bottom: 1.5px; }}
-    .footer-note {{ margin-top: 5px; font-size: 6.9pt; color: #64748b; text-align: center; border-top: 1px solid #e2e8f0; padding-top: 3px; }}
+    .conds ul {{ margin: 1.5px 0 0 13px; padding: 0; }}
+    .conds li {{ margin-bottom: 1.2px; }}
+    .footer-note {{ margin-top: 4px; font-size: 6.7pt; color: #64748b; text-align: center; border-top: 1px solid #e2e8f0; padding-top: 2.5px; }}
   </style>
 </head>
 <body>
@@ -754,9 +769,9 @@ def create_cliente_html():
     </div>
   </div>
 
-  <h1>PRESUPUESTO {p['codigo']} — SUMINISTRO DE 12 PERFILES UPN CORTADOS A MEDIDA Y TRANSPORTE A OBRA</h1>
+  <h1>PRESUPUESTO {p['codigo']} — 6 DINTELES DOBLES UPN PERFORADOS C/50 CM, ATORNILLADOS M12 Y TRANSPORTE</h1>
   <div class="banner-def">
-    <strong>ALCANCE:</strong> Suministro de 12 perfiles laminados en caliente UPN (UPN 80, UPN 120 y UPN 140 · 36,88 ml · 524,92 kg netos de acero S275JR), cortados a medida, desbarbados e identificados por pórtico (P-04, P-12, P-20, P-21, P-23 y P-25), y transporte de ida en camión a pie de obra en Son Vitamina (Alaior).
+    <strong>ALCANCE:</strong> Fabricación y suministro de 6 dinteles dobles compuestos por 12 perfiles UPN (UPN 80, 120 y 140 · 36,88 ml · 524,92 kg netos S275JR a <strong>4,90 €/kg</strong>), cortados a medida, perforados en alma Ø14 mm cada 50 cm (80 taladros), atornillados con 40 varillas roscadas M12, tuercas y arandelas cincadas, y transporte a obra en Son Vitamina (Alaior).
   </div>
 
   <table class="meta">
@@ -790,12 +805,12 @@ def create_cliente_html():
     <thead>
       <tr>
         <th class="center" style="width:4%">Nº</th>
-        <th class="center" style="width:13%">Código</th>
+        <th class="center" style="width:14%">Código</th>
         <th style="width:52%">Concepto y Descripción Técnica</th>
         <th class="center" style="width:5%">Ud.</th>
-        <th class="right" style="width:6%">Cant.</th>
-        <th class="right" style="width:10%">Precio (€)</th>
-        <th class="right" style="width:10%">Importe (€)</th>
+        <th class="right" style="width:7%">Cant.</th>
+        <th class="right" style="width:9%">Precio (€)</th>
+        <th class="right" style="width:9%">Importe (€)</th>
       </tr>
     </thead>
     <tbody>
@@ -807,11 +822,11 @@ def create_cliente_html():
     <div class="opt-box">
       <h4>Suplemento Opcional Recomendado — Ambiente Marino Menorca</h4>
       <strong>{opt['concepto']}: +{eur(opt['base_imponible'])} + IVA ({eur(opt['total_iva_inc'])} IVA inc.)</strong><br>
-      {opt['descripcion']} Al tratarse de una obra en Son Vitamina (zona costera de Menorca), recomendamos proteger los perfiles frente a la oxidación prematura antes de su puesta en obra.
+      {opt['descripcion']} Al tratarse de una obra en Son Vitamina (zona costera de Menorca), recomendamos proteger los dinteles frente a la oxidación prematura antes de su puesta en obra.
     </div>
     <table class="totals">
       <tr class="sub-sep">
-        <td class="right">Subtotal Material (12 perfiles UPN):</td>
+        <td class="right">6 Dinteles UPN (524,92 kg × 4,90 €/kg):</td>
         <td class="right bold">{eur(t['subtotal_material'])}</td>
       </tr>
       <tr class="sub-sep">
@@ -837,8 +852,8 @@ def create_cliente_html():
   <table class="mods">
     <thead>
       <tr>
-        <th style="width:43%">Modalidad</th>
-        <th style="width:27%">Alcance Incluido</th>
+        <th style="width:45%">Modalidad</th>
+        <th style="width:25%">Alcance Incluido</th>
         <th class="right" style="width:10%">Base (€)</th>
         <th class="right" style="width:10%">IVA 21% (€)</th>
         <th class="right" style="width:10%">Total (€)</th>
@@ -855,18 +870,19 @@ def create_cliente_html():
       <div>
         <strong>Especificaciones e Incluidos:</strong>
         <ul>
-          <li>Acero laminado en caliente S275JR (UNE-EN 10025-2), perfiles UPN según DIN 1026-1 / UNE-EN 10365.</li>
-          <li>Corte recto a medida en sierra (±2 mm), desbarbado de cantos, identificación rotulada por pórtico y flejado.</li>
-          <li>Transporte de ida en camión a pie de obra en C. de la Muntanya, 159, Son Vitamina (descarga a pie de camión en zona accesible).</li>
-          <li>Acabado base en bruto (negro). Disponible opcionalmente con imprimación antioxidante epoxi 2C en taller (sin horno, norma HAM).</li>
+          <li>Acero estructural laminado en caliente S275JR (UNE-EN 10025-2 / DIN 1026-1) tarifado a 4,90 €/kg neto.</li>
+          <li>Corte recto a medida (±2 mm), taladrado pasante Ø14 mm en alma cada 50 cm (80 taladros) y cosido con 40 varillas roscadas M12 cal. 8.8 cincadas, tuercas DIN 934 y arandelas DIN 9021.</li>
+          <li>Confirmar antes de cortar las varillas M12 la separación entre perfiles/espesor de muro.</li>
+          <li>Transporte de ida en camión a pie de obra en C. de la Muntanya, 159, Son Vitamina (acceso practicable).</li>
         </ul>
       </div>
       <div>
         <strong>Condiciones Comerciales y No Incluidos:</strong>
         <ul>
           <li><strong>Forma de pago:</strong> {p['forma_pago']}.</li>
-          <li><strong>Fiscalidad:</strong> Entrega en Menorca (España) sujeta al 21% de I.V.A. español (rogamos facilitar Nº TVA FR o NIF para facturación).</li>
-          <li><strong>No incluye:</strong> Taladrado de perfiles, varillas de cosido, presillas soldadas, chapas de apoyo, descarga con camión pluma/grúa especial, acarreo interior ni montaje en obra (cotizables bajo plano si se precisan).</li>
+          <li><strong>Acabado:</strong> Base en bruto (negro). Opcional: imprimación epoxi 2C en taller (+240,00 € + IVA; sin horno, criterio HAM).</li>
+          <li><strong>Fiscalidad:</strong> Entrega en Menorca (España) sujeta al 21% de I.V.A. español (facilitar Nº TVA FR o NIF).</li>
+          <li><strong>No incluye:</strong> Descarga con camión pluma/grúa especial, acarreo interior, montaje en obra, apeos ni albañilería.</li>
         </ul>
       </div>
     </div>
@@ -886,7 +902,7 @@ def create_cliente_html():
 
 
 # -------------------------------------------------------------------------
-# 3. GENERACIÓN DE HTML TÉCNICO INTERNO (ESCANDALLO, BARRAS, RIESGOS)
+# 3. GENERACIÓN DE HTML TÉCNICO INTERNO (1 PÁGINA A4)
 # -------------------------------------------------------------------------
 def create_interno_html():
     p = DATA["proyecto"]
@@ -903,13 +919,12 @@ def create_interno_html():
           <td class="center bold">{el['portico']}</td>
           <td class="right">{num(el['luz_libre_m'])} m</td>
           <td class="center bold">{el['tipo_perfil']}</td>
-          <td class="center">{el['unidades']}</td>
           <td class="right">{num(el['longitud_unitaria_m'])} m</td>
           <td class="right">{num(el['total_ml'])} ml</td>
-          <td class="right">{num(el['peso_kg_m'])} kg/m</td>
           <td class="right bold">{num(el['peso_total_kg'])} kg</td>
+          <td class="center">{el['num_varillas_m12']} var. ({el['num_taladros_totales']} tal.)</td>
           <td class="right">{num(el['superficie_total_m2'])} m²</td>
-          <td class="right">{eur(el['precio_unitario'])}</td>
+          <td class="right">{eur(el['precio_kg'])}</td>
           <td class="right bold">{eur(el['importe'])}</td>
         </tr>
         """
@@ -945,43 +960,43 @@ def create_interno_html():
 <html lang="es">
 <head>
   <meta charset="utf-8">
-  <title>Estudio Técnico Interno {p['codigo']} — Perfiles UPN Obra Son Vitamina ({c['nombre_fiscal']})</title>
+  <title>Estudio Técnico Interno {p['codigo']} — 6 Dinteles UPN M12 ({c['nombre_fiscal']})</title>
   <style>
-    @page {{ size: A4 portrait; margin: 7.5mm 10mm; }}
+    @page {{ size: A4 portrait; margin: 6.5mm 9.5mm; }}
     * {{ box-sizing: border-box; }}
-    body {{ font-family: 'Segoe UI', Arial, Helvetica, sans-serif; color: #1e293b; margin: 0; font-size: 7.6pt; line-height: 1.22; background: #fff; }}
-    .header {{ display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2.5px solid #b45309; padding-bottom: 5px; margin-bottom: 5px; }}
-    .brand-group {{ display: flex; align-items: center; gap: 10px; }}
-    .logo {{ width: 34px; height: 34px; }}
-    .subbrand {{ font-size: 7pt; color: #b45309; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; }}
-    .brand {{ font-size: 11.5pt; font-weight: 800; color: #0f172a; margin-top: 1px; }}
-    .company-info {{ text-align: right; font-size: 7pt; color: #475569; line-height: 1.22; }}
-    .badge-internal {{ background: #fef3c7; border: 1px solid #f59e0b; color: #92400e; font-size: 7pt; font-weight: 700; padding: 2px 6px; border-radius: 3px; display: inline-block; margin-bottom: 4px; }}
-    h1 {{ font-size: 9.2pt; color: #b45309; margin: 0 0 4px 0; font-weight: 800; text-transform: uppercase; }}
-    table.meta {{ width: 100%; border-collapse: collapse; margin-bottom: 5px; font-size: 7.3pt; }}
-    table.meta td {{ padding: 2.5px 5px; border: 1px solid #cbd5e1; }}
+    body {{ font-family: 'Segoe UI', Arial, Helvetica, sans-serif; color: #1e293b; margin: 0; font-size: 7.3pt; line-height: 1.18; background: #fff; }}
+    .header {{ display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2.5px solid #b45309; padding-bottom: 4px; margin-bottom: 4px; }}
+    .brand-group {{ display: flex; align-items: center; gap: 9px; }}
+    .logo {{ width: 32px; height: 32px; }}
+    .subbrand {{ font-size: 6.8pt; color: #b45309; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; }}
+    .brand {{ font-size: 11pt; font-weight: 800; color: #0f172a; margin-top: 1px; }}
+    .company-info {{ text-align: right; font-size: 6.8pt; color: #475569; line-height: 1.2; }}
+    .badge-internal {{ background: #fef3c7; border: 1px solid #f59e0b; color: #92400e; font-size: 6.8pt; font-weight: 700; padding: 1.5px 6px; border-radius: 3px; display: inline-block; margin-bottom: 3px; }}
+    h1 {{ font-size: 8.8pt; color: #b45309; margin: 0 0 3.5px 0; font-weight: 800; text-transform: uppercase; }}
+    table.meta {{ width: 100%; border-collapse: collapse; margin-bottom: 4px; font-size: 7pt; }}
+    table.meta td {{ padding: 2px 5px; border: 1px solid #cbd5e1; }}
     table.meta td.lbl {{ background: #f1f5f9; font-weight: 700; width: 15%; color: #334155; }}
-    h2 {{ font-size: 8pt; color: #0f172a; margin: 5px 0 3px 0; text-transform: uppercase; border-bottom: 1px solid #cbd5e1; padding-bottom: 1.5px; }}
-    table.data {{ width: 100%; border-collapse: collapse; margin-bottom: 5px; font-size: 7.2pt; }}
-    table.data th {{ background: #0f172a; color: #fff; padding: 3px 4px; text-align: left; }}
-    table.data td {{ padding: 2.6px 4px; border-bottom: 1px solid #e2e8f0; vertical-align: top; }}
+    h2 {{ font-size: 7.6pt; color: #0f172a; margin: 4.5px 0 2.5px 0; text-transform: uppercase; border-bottom: 1px solid #cbd5e1; padding-bottom: 1px; }}
+    table.data {{ width: 100%; border-collapse: collapse; margin-bottom: 4px; font-size: 6.9pt; }}
+    table.data th {{ background: #0f172a; color: #fff; padding: 2.5px 4px; text-align: left; }}
+    table.data td {{ padding: 2px 4px; border-bottom: 1px solid #e2e8f0; vertical-align: top; }}
     .center {{ text-align: center; }}
     .right {{ text-align: right; }}
     .bold {{ font-weight: 700; }}
     .tot-row {{ background: #f1f5f9; font-weight: 700; }}
-    .rent-box {{ display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 4px 0 6px 0; break-inside: avoid; }}
-    .rent-card {{ border: 1px solid #cbd5e1; border-radius: 4px; padding: 5px; text-align: center; background: #f8fafc; }}
+    .rent-box {{ display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 4px 0 5px 0; break-inside: avoid; }}
+    .rent-card {{ border: 1px solid #cbd5e1; border-radius: 4px; padding: 4.5px; text-align: center; background: #f8fafc; }}
     .rent-card.highlight {{ background: #fef3c7; border-color: #f59e0b; }}
     .rent-card.green {{ background: #f0fdf4; border-color: #16a34a; }}
-    .rent-title {{ font-size: 6.6pt; text-transform: uppercase; color: #64748b; font-weight: 700; margin-bottom: 2px; }}
-    .rent-val {{ font-size: 10pt; font-weight: 800; color: #0f172a; }}
+    .rent-title {{ font-size: 6.4pt; text-transform: uppercase; color: #64748b; font-weight: 700; margin-bottom: 1.5px; }}
+    .rent-val {{ font-size: 9.6pt; font-weight: 800; color: #0f172a; }}
     .rent-val.green {{ color: #15803d; }}
     .rent-val.gold {{ color: #b45309; }}
-    .rent-sub {{ font-size: 6.5pt; color: #475569; margin-top: 1px; }}
-    .notes-box {{ background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 4px; padding: 4px 7px; font-size: 6.9pt; margin-bottom: 5px; break-inside: avoid; }}
-    .notes-box ul {{ margin: 2px 0 0 13px; padding: 0; }}
-    .notes-box li {{ margin-bottom: 1.5px; }}
-    .footer-note {{ margin-top: 4px; font-size: 6.8pt; color: #64748b; text-align: center; border-top: 1px solid #e2e8f0; padding-top: 3px; }}
+    .rent-sub {{ font-size: 6.3pt; color: #475569; margin-top: 1px; }}
+    .notes-box {{ background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 4px; padding: 3.5px 7px; font-size: 6.65pt; margin-bottom: 4px; break-inside: avoid; }}
+    .notes-box ul {{ margin: 1.5px 0 0 12px; padding: 0; }}
+    .notes-box li {{ margin-bottom: 1.2px; }}
+    .footer-note {{ margin-top: 3px; font-size: 6.6pt; color: #64748b; text-align: center; border-top: 1px solid #e2e8f0; padding-top: 2px; }}
   </style>
 </head>
 <body>
@@ -995,13 +1010,12 @@ def create_interno_html():
     </div>
     <div class="company-info">
       OFICINA TÉCNICA Y TALLER DE FABRICACIÓN<br>
-      Sant Lluís · Menorca<br>
-      Documento Confidencial de Uso Interno
+      Sant Lluís · Menorca · Uso Interno Confidencial
     </div>
   </div>
 
-  <span class="badge-internal">USO INTERNO / NO ENTREGAR AL CLIENTE · ESCANDALLO Y ESTUDIO TÉCNICO</span>
-  <h1>ESTUDIO TÉCNICO Y ESCANDALLO: {p['codigo']} — 12 PERFILES UPN OBRA SON VITAMINA (SARL HSP ALICE)</h1>
+  <span class="badge-internal">USO INTERNO / NO ENTREGAR AL CLIENTE · ESCANDALLO Y ESTUDIO TÉCNICO (TARIFA 4,90 €/kg)</span>
+  <h1>ESTUDIO TÉCNICO Y ESCANDALLO: {p['codigo']} — 6 DINTELES DOBLES UPN COSIDOS M12 (SARL HSP ALICE)</h1>
 
   <table class="meta">
     <tr>
@@ -1018,54 +1032,51 @@ def create_interno_html():
     </tr>
   </table>
 
-  <h2>1. Medición Física, Pesos (DIN 1026-1) y PVP por Pórtico</h2>
+  <h2>1. Medición Física, Taladros Ø14 mm c/50 cm, Varillas M12 y Venta a 4,90 €/kg</h2>
   <table class="data">
     <thead>
       <tr>
         <th class="center">Pórtico</th>
         <th class="right">Luz libre</th>
-        <th class="center">Perfil</th>
-        <th class="center">Uds</th>
+        <th class="center">Dintel</th>
         <th class="right">Long. Ud.</th>
         <th class="right">Total ml</th>
-        <th class="right">Peso/m</th>
         <th class="right">Peso Neto</th>
+        <th class="center">Cosido M12 / Taladros</th>
         <th class="right">Sup. Pint.</th>
-        <th class="right">PVP Ud.</th>
+        <th class="right">PVP €/kg</th>
         <th class="right">Importe (€)</th>
       </tr>
     </thead>
     <tbody>
       {elems_html}
       <tr class="tot-row">
-        <td colspan="3" class="right">TOTAL MATERIAL (12 PERFILES UPN):</td>
-        <td class="center">12</td>
-        <td class="right">—</td>
+        <td colspan="4" class="right">TOTAL 6 DINTELES DOBLES (12 PERFILES UPN):</td>
         <td class="right">{num(tot_e['longitud_neta_ml'])} ml</td>
-        <td class="right">3,24 €/kg</td>
         <td class="right">{num(tot_e['peso_neto_kg'])} kg</td>
+        <td class="center">{tot_e['total_varillas_m12']} var. M12 ({tot_e['total_taladros_14mm']} tal.)</td>
         <td class="right">{num(tot_e['superficie_m2'])} m²</td>
-        <td class="right">—</td>
+        <td class="right">4,90 €</td>
         <td class="right">{eur(t['subtotal_material'])}</td>
       </tr>
     </tbody>
   </table>
 
-  <h2>2. Costes Directos de Materiales, Mermas y Logística (Opción B Base)</h2>
+  <h2>2. Costes Directos de Materiales, Tornillería M12, Mermas y Logística (Opción B Base)</h2>
   <table class="data">
     <thead>
       <tr>
-        <th style="width:58%">Concepto Material / Logística</th>
+        <th style="width:60%">Concepto Material / Tornillería / Logística</th>
         <th class="center" style="width:7%">Ud.</th>
         <th class="right" style="width:11%">Cantidad</th>
-        <th class="right" style="width:12%">Coste Unit.</th>
-        <th class="right" style="width:12%">Coste Total</th>
+        <th class="right" style="width:11%">Coste Unit.</th>
+        <th class="right" style="width:11%">Coste Total</th>
       </tr>
     </thead>
     <tbody>
       {mat_rows_html}
       <tr class="tot-row">
-        <td colspan="4" class="right">SUBTOTAL MATERIALES, MERMAS Y LOGÍSTICA:</td>
+        <td colspan="4" class="right">SUBTOTAL MATERIALES, TORNILLERÍA M12 Y LOGÍSTICA:</td>
         <td class="right">{eur(tot_e['coste_materiales_y_logistica'])}</td>
       </tr>
     </tbody>
@@ -1075,11 +1086,11 @@ def create_interno_html():
   <table class="data">
     <thead>
       <tr>
-        <th style="width:58%">Operación de Taller</th>
+        <th style="width:60%">Operación de Fabricación en Taller</th>
         <th class="center" style="width:7%">Ud.</th>
         <th class="right" style="width:11%">Horas</th>
-        <th class="right" style="width:12%">Tarifa (€/h)</th>
-        <th class="right" style="width:12%">Coste Total</th>
+        <th class="right" style="width:11%">Tarifa (€/h)</th>
+        <th class="right" style="width:11%">Coste Total</th>
       </tr>
     </thead>
     <tbody>
@@ -1093,17 +1104,17 @@ def create_interno_html():
     </tbody>
   </table>
 
-  <h2>4. Resumen de Rentabilidad y Escenario con Imprimación Opcional</h2>
+  <h2>4. Resumen de Rentabilidad (Base 4,90 €/kg + Transporte y Escenario Opción C con Imprimación)</h2>
   <div class="rent-box">
     <div class="rent-card">
       <div class="rent-title">Coste Directo Base</div>
       <div class="rent-val">{eur(tot_e['coste_directo_total'])}</div>
-      <div class="rent-sub">Mat.+Corte: 1.052,24 € · Porte: 110,00 €</div>
+      <div class="rent-sub">Fabr.: 1.288,24 € · Porte: 110,00 €</div>
     </div>
     <div class="rent-card">
       <div class="rent-title">Venta Base (Sin IVA)</div>
       <div class="rent-val">{eur(tot_e['precio_venta_total'])}</div>
-      <div class="rent-sub">Mat.: 1.700,00 € · Porte: 180,00 €</div>
+      <div class="rent-sub">Dint.: 2.572,11 € · Porte: 180,00 €</div>
     </div>
     <div class="rent-card highlight">
       <div class="rent-title">Beneficio Bruto Base</div>
@@ -1122,7 +1133,7 @@ def create_interno_html():
     <ul>{barras_html}</ul>
   </div>
 
-  <h2>6. Supuestos Técnicos, Fiscalidad y Riesgos de Control</h2>
+  <h2>6. Supuestos Técnicos, Fiscalidad y Puntos de Control</h2>
   <div class="notes-box">
     <ul>{riesgos_html}</ul>
   </div>
@@ -1184,20 +1195,22 @@ def create_readme():
 - **Fecha:** {p['fecha']}
 - **Validez:** {p['validez_dias']} días naturales
 - **Plazo de Entrega:** {p['plazo_entrega']}
+- **Tarifa de venta aplicada:** **4,90 €/kg neto** (con taladrado c/50 cm y cosido M12 incluido)
 
 ---
 
-## Alcance Técnico Solicitado
-Suministro de **12 perfiles metálicos laminados en caliente UPN** (acero estructural S275JR según UNE-EN 10025-2 / DIN 1026-1), cortados a medida en taller, desbarbados, identificados por pórtico y transportados a pie de obra en Son Vitamina (Alaior):
-- **P-21:** 2 UPN 80 de 1.830 mm (3,66 ml · 31,62 kg)
-- **P-12:** 2 UPN 120 de 2.420 mm (4,84 ml · 64,86 kg)
-- **P-04:** 2 UPN 120 de 4.930 mm (9,86 ml · 132,12 kg)
-- **P-23:** 2 UPN 140 de 2.200 mm (4,40 ml · 70,40 kg)
-- **P-25:** 2 UPN 140 de 3.520 mm (7,04 ml · 112,64 kg)
-- **P-20:** 2 UPN 140 de 3.540 mm (7,08 ml · 113,28 kg)
+## Alcance Técnico
+Fabricación y suministro de **6 dinteles dobles** compuestos por **12 perfiles metálicos UPN** (acero S275JR según UNE-EN 10025-2 / DIN 1026-1), cortados a medida, perforados en alma Ø14 mm cada 50 cm (**80 taladros**), atornillados solidariamente con **40 varillas roscadas M12 calidad 8.8 cincadas**, tuercas DIN 934 y arandelas anchas DIN 9021, identificados por pórtico y transportados a obra en Son Vitamina (Alaior):
+- **P-21:** 2×UPN 80 de 1.830 mm (3,66 ml · 31,62 kg · 4 varillas M12 / 8 taladros) → **154,94 €**
+- **P-12:** 2×UPN 120 de 2.420 mm (4,84 ml · 64,86 kg · 5 varillas M12 / 10 taladros) → **317,81 €**
+- **P-04:** 2×UPN 120 de 4.930 mm (9,86 ml · 132,12 kg · 10 varillas M12 / 20 taladros) → **647,39 €**
+- **P-23:** 2×UPN 140 de 2.200 mm (4,40 ml · 70,40 kg · 5 varillas M12 / 10 taladros) → **344,96 €**
+- **P-25:** 2×UPN 140 de 3.520 mm (7,04 ml · 112,64 kg · 8 varillas M12 / 16 taladros) → **551,94 €**
+- **P-20:** 2×UPN 140 de 3.540 mm (7,08 ml · 113,28 kg · 8 varillas M12 / 16 taladros) → **555,07 €**
 
 - **Longitud neta total:** {num(tot_e['longitud_neta_ml'])} ml
 - **Peso neto total:** {num(tot_e['peso_neto_kg'])} kg
+- **Taladros Ø14 mm / Varillas M12:** {tot_e['total_taladros_14mm']} taladros · {tot_e['total_varillas_m12']} conjuntos M12
 - **Superficie total de tratamiento (si se opta por imprimación):** {num(tot_e['superficie_m2'])} m²
 
 ---
@@ -1206,21 +1219,21 @@ Suministro de **12 perfiles metálicos laminados en caliente UPN** (acero estruc
 
 | Nº | Código | Concepto | Cant. | Ud. | Precio (€) | Importe (€) |
 |:--:|:--:|---|:--:|:--:|---:|---:|
-{rows_md}| | | **Subtotal Material (12 perfiles UPN):** | | | | **{eur(t['subtotal_material'])}** |
+{rows_md}| | | **Subtotal 6 Dinteles UPN (524,92 kg × 4,90 €/kg):** | | | | **{eur(t['subtotal_material'])}** |
 | | | **Transporte a Obra (Son Vitamina, Alaior):** | | | | **{eur(t['subtotal_transporte'])}** |
 | | | **BASE IMPONIBLE TOTAL:** | | | | **{eur(t['base_imponible'])}** |
 | | | **I.V.A. (21%):** | | | | **{eur(t['iva_importe'])}** |
 | | | **TOTAL PRESUPUESTO (I.V.A. Inc.):** | | | | **{eur(t['total_presupuesto'])}** |
 
 ### Modalidades Alternativas
-- **Opción A (Solo material, recogida en taller Sant Lluís):** 1.700,00 € + IVA = **2.057,00 €**
-- **Opción B (Base: Material + Transporte a Son Vitamina):** 1.880,00 € + IVA = **2.274,80 €**
-- **Opción C (Recomendada Menorca: Material + Imprimación Epoxi 2C sin horno + Transporte):** 2.120,00 € + IVA = **2.565,20 €** (Suplemento imprimación: +240,00 € + IVA)
+- **Opción A (Solo fabricación en taller, recogida en Sant Lluís):** 2.572,11 € + IVA = **3.112,25 €**
+- **Opción B (Base: 6 Dinteles taladrados/atornillados M12 + Transporte):** 2.752,11 € + IVA = **3.330,05 €**
+- **Opción C (Recomendada Menorca: + Imprimación Epoxi 2C sin horno + Transporte):** 2.992,11 € + IVA = **3.620,45 €** (Suplemento imprimación: +240,00 € + IVA)
 
 ---
 
 ## Escandallo Interno y Rentabilidad (Uso Confidencial)
-- **Coste Directo Materiales, Mermas y Logística:** {eur(tot_e['coste_materiales_y_logistica'])}
+- **Coste Directo Materiales, Tornillería M12, Mermas y Logística:** {eur(tot_e['coste_materiales_y_logistica'])}
 - **Coste Mano de Obra Taller ({num(tot_e['horas_totales'])} h a 30,00 €/h):** {eur(tot_e['coste_mano_obra'])}
 - **Coste Directo Total Base:** **{eur(tot_e['coste_directo_total'])}**
 - **Precio Venta Base (Sin IVA):** **{eur(tot_e['precio_venta_total'])}**
@@ -1258,38 +1271,38 @@ def create_email_draft():
     email_md = f"""# Propuesta de Email para el Cliente
 
 **Para:** {c['email']}  
-**Asunto:** Presupuesto {p['codigo']} — Suministro de 12 Perfiles UPN Cortados a Medida y Transporte · Obra Son Vitamina (Alaior)  
+**Asunto:** Presupuesto {p['codigo']} — 6 Dinteles Dobles UPN Taladrados c/50 cm, Atornillados M12 y Transporte · Obra Son Vitamina (Alaior)  
 **Adjuntos:** `presupuesto-cliente.pdf`
 
 ---
 
 Buenos días Carlos,
 
-En atención a su solicitud, le adjuntamos nuestro presupuesto formal **{p['codigo']}** a nombre de **SARL HSP ALICE** para el suministro de los **12 perfiles metálicos laminados UPN** (acero estructural S275JR), cortados a medida, desbarbados e identificados por pórtico, junto con el transporte a pie de obra en **C. de la Muntanya, 159, Son Vitamina (Alaior)**.
+En atención a su solicitud, le adjuntamos nuestro presupuesto formal **{p['codigo']}** a nombre de **SARL HSP ALICE** para la fabricación y suministro de los **6 dinteles metálicos dobles en perfiles laminados UPN** (12 perfiles en acero estructural S275JR), **cortados a medida, perforados en alma cada 50 cm (Ø14 mm) y atornillados solidariamente con varillas roscadas M12, tuercas y arandelas cincadas**, junto con el transporte a pie de obra en **C. de la Muntanya, 159, Son Vitamina (Alaior)**.
 
-### Resumen del Suministro (12 perfiles · 36,88 ml · 524,92 kg netos):
-- **P-21:** 2 UPN 80 de 1.830 mm — 110,00 € (55,00 €/ud)
-- **P-12:** 2 UPN 120 de 2.420 mm — 210,00 € (105,00 €/ud)
-- **P-04:** 2 UPN 120 de 4.930 mm — 430,00 € (215,00 €/ud)
-- **P-23:** 2 UPN 140 de 2.200 mm — 230,00 € (115,00 €/ud)
-- **P-25:** 2 UPN 140 de 3.520 mm — 360,00 € (180,00 €/ud)
-- **P-20:** 2 UPN 140 de 3.540 mm — 360,00 € (180,00 €/ud)
+### Resumen de Dinteles Dobles (524,92 kg netos a 4,90 €/kg · 80 taladros · 40 conjuntos M12):
+- **P-21:** 2×UPN 80 de 1.830 mm (31,62 kg · 4 varillas M12) — **154,94 €**
+- **P-12:** 2×UPN 120 de 2.420 mm (64,86 kg · 5 varillas M12) — **317,81 €**
+- **P-04:** 2×UPN 120 de 4.930 mm (132,12 kg · 10 varillas M12) — **647,39 €**
+- **P-23:** 2×UPN 140 de 2.200 mm (70,40 kg · 5 varillas M12) — **344,96 €**
+- **P-25:** 2×UPN 140 de 3.520 mm (112,64 kg · 8 varillas M12) — **551,94 €**
+- **P-20:** 2×UPN 140 de 3.540 mm (113,28 kg · 8 varillas M12) — **555,07 €**
 
 ### Resumen Económico:
-- **Material cortado a medida (12 perfiles UPN):** **1.700,00 €**
+- **Fabricación y suministro 6 dinteles dobles UPN taladrados y atornillados M12 (524,92 kg × 4,90 €/kg):** **2.572,11 €**
 - **Transporte de ida en camión a pie de obra (Son Vitamina, Alaior):** **180,00 €**
 - **Base Imponible Total:** **{eur(t['base_imponible'])}**
 - **I.V.A. (21%):** {eur(t['iva_importe'])}
 - **Total Presupuesto (I.V.A. incluido):** **{eur(t['total_presupuesto'])}**
 
 ### Suplemento Opcional Recomendado (Ambiente Marino de Menorca):
-- **Imprimación antioxidante epoxi fosfatante 2C en taller (con preparación mecánica St 3, secado al aire):** **+240,00 € + IVA** (+290,40 € IVA inc.), quedando la opción completa con imprimación y transporte en **2.120,00 € + IVA (2.565,20 € IVA inc.)**.
+- **Imprimación antioxidante epoxi fosfatante 2C en taller (preparación mecánica St 3, secado al aire):** **+240,00 € + IVA** (+290,40 € IVA inc.), quedando la opción completa con imprimación y transporte en **2.992,11 € + IVA (3.620,45 € IVA inc.)**.
 
 ### Notas Técnicas y Administrativas:
-- **Plazo de entrega estimado:** {p['plazo_entrega']}.
+- **Plazo de fabricación y entrega:** {p['plazo_entrega']}.
 - **Validez de la oferta:** {p['validez_dias']} días naturales · **Forma de pago:** {p['forma_pago']}.
-- Si además precisaran algún mecanizado en taller (taladrado de almas para cosido con varillas roscadas o soldadura de presillas entre parejas de UPN), indíquennos el detalle y se lo valoramos de inmediato.
-- Para la emisión de la factura definitiva a nombre de SARL HSP ALICE (al ser una entrega en Menorca sujeta al 21% de IVA español), les agradeceríamos facilitarnos el **Nº de IVA intracomunitario (TVA FR...)** o NIF español de la sociedad al confirmar el pedido.
+- Antes de cortar las varillas roscadas M12, le agradeceríamos confirmarnos la **separación exacta entre perfiles / espesor del muro** (para determinar si van atornillados espalda contra espalda o abrazando muro de fábrica) y si prefieren recibirlos premontados o despiezados con su tornillería para facilitar la manipulación en obra.
+- Para la facturación a nombre de SARL HSP ALICE (entrega en Menorca sujeta al 21% de IVA español), rogamos facilitarnos el **Nº de IVA intracomunitario (TVA FR...)** o NIF español al confirmar el pedido.
 
 Quedamos a su entera disposición para cualquier consulta o ajuste.
 
@@ -1318,4 +1331,4 @@ if __name__ == "__main__":
     convert_html_to_pdf(int_html, os.path.join(BASE_DIR, "presupuesto-interno-tecnico.pdf"))
     create_readme()
     create_email_draft()
-    print("[FIN] Todos los documentos de P-2026-0069 generados correctamente.")
+    print("[FIN] Todos los documentos de P-2026-0069 actualizados correctamente.")

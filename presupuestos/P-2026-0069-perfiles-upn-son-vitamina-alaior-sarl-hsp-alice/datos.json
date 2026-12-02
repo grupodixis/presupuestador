@@ -2,10 +2,10 @@
   "proyecto": {
     "codigo": "P-2026-0069",
     "referencia": "PRE-2026-1202-UPN-SONVITAMINA-HSP-ALICE",
-    "titulo": "Suministro de 12 Perfiles Metálicos UPN Cortados a Medida y Transporte a Obra — Obra Son Vitamina (Alaior)",
+    "titulo": "Fabricación y Suministro de 6 Dinteles Dobles en Perfiles UPN (12 perfiles) Taladrados cada 50 cm, Atornillados con Varilla M12 y Transporte a Obra — Son Vitamina (Alaior)",
     "fecha": "2 de diciembre de 2026",
     "validez_dias": 30,
-    "plazo_entrega": "3 - 5 días laborables desde confirmación de pedido",
+    "plazo_entrega": "4 - 6 días laborables desde confirmación de pedido",
     "forma_pago": "100% a la aceptación del presupuesto",
     "lugar_entrega": "C. de la Muntanya, 159, Son Vitamina, Alaior (Menorca, Illes Balears)"
   },
@@ -40,10 +40,12 @@
   },
   "especificaciones_tecnicas": {
     "normativa_acero": "Acero estructural laminado en caliente S275JR según UNE-EN 10025-2 y perfiles UPN normalizados según UNE-EN 10365 / DIN 1026-1",
-    "corte_y_marcado": "Corte recto a medida en sierra de taller con desbarbado de cantos, identificación rotulada de cada perfil por pórtico (P-04, P-12, P-20, P-21, P-23, P-25) y flejado para transporte",
-    "acabado_base": "Acero laminado en bruto (negro) sin imprimación ni mecanizados adicionales (según alcance solicitado)",
+    "precio_venta_kg": 4.90,
+    "perforaciones_y_cosido": "Perforaciones pasantes de Ø14 mm en el alma de ambos perfiles UPN a paso e = 50 cm (80 taladros en total) y cosido/atornillado solidario mediante 40 conjuntos de varilla roscada M12 calidad 8.8 cincada, tuercas hexagonales DIN 934 y arandelas anchas DIN 9021",
+    "corte_y_marcado": "Corte recto a medida en sierra de taller (±2 mm) con desbarbado de cantos, identificación rotulada de cada dintel por pórtico (P-04, P-12, P-20, P-21, P-23, P-25) y preparación para transporte",
+    "acabado_base": "Acero laminado en bruto (negro) sin imprimación (opcionalmente imprimado en taller)",
     "acabado_opcional_menorca": "Opcional recomendado (ambiente costero Menorca): limpieza mecánica Grado St 3 + desengrasado e imprimación antioxidante epoxi fosfatante bicomponente aplicada a pistola en taller (secado al aire, sin horno según criterio estricto HAM)",
-    "tolerancias_fabricacion": "UNE-EN 1090-2 (tolerancias de corte longitudinal ±2 mm)",
+    "tolerancias_fabricacion": "UNE-EN 1090-2 (Clase de Ejecución EXC2)",
     "transporte": "Carga en taller HAM (Pol. Ind. Sant Lluís) y transporte de ida en camión hasta pie de obra en C. de la Muntanya, 159, Son Vitamina (Alaior), con acceso practicable para vehículo de transporte",
     "fiscalidad_iva": "Entrega de bienes en territorio español (Menorca, Illes Balears) sin expedición intracomunitaria: operación sujeta al 21% de I.V.A. español (solicitar Nº TVA intracomunitario FR o NIF español para emisión de factura definitiva)"
   },
@@ -51,7 +53,7 @@
     {
       "portico": "P-21",
       "luz_libre_m": 1.23,
-      "tipo_perfil": "UPN 80",
+      "tipo_perfil": "2×UPN 80",
       "unidades": 2,
       "longitud_unitaria_m": 1.83,
       "longitud_mm": 1830,
@@ -61,13 +63,16 @@
       "peso_total_kg": 31.62,
       "superficie_m2_m": 0.312,
       "superficie_total_m2": 1.14,
-      "precio_unitario": 55.00,
-      "importe": 110.00
+      "paso_taladros_cm": 50,
+      "num_varillas_m12": 4,
+      "num_taladros_totales": 8,
+      "precio_kg": 4.90,
+      "importe": 154.94
     },
     {
       "portico": "P-12",
       "luz_libre_m": 1.82,
-      "tipo_perfil": "UPN 120",
+      "tipo_perfil": "2×UPN 120",
       "unidades": 2,
       "longitud_unitaria_m": 2.42,
       "longitud_mm": 2420,
@@ -77,13 +82,16 @@
       "peso_total_kg": 64.86,
       "superficie_m2_m": 0.434,
       "superficie_total_m2": 2.10,
-      "precio_unitario": 105.00,
-      "importe": 210.00
+      "paso_taladros_cm": 50,
+      "num_varillas_m12": 5,
+      "num_taladros_totales": 10,
+      "precio_kg": 4.90,
+      "importe": 317.81
     },
     {
       "portico": "P-04",
       "luz_libre_m": 4.33,
-      "tipo_perfil": "UPN 120",
+      "tipo_perfil": "2×UPN 120",
       "unidades": 2,
       "longitud_unitaria_m": 4.93,
       "longitud_mm": 4930,
@@ -93,13 +101,16 @@
       "peso_total_kg": 132.12,
       "superficie_m2_m": 0.434,
       "superficie_total_m2": 4.28,
-      "precio_unitario": 215.00,
-      "importe": 430.00
+      "paso_taladros_cm": 50,
+      "num_varillas_m12": 10,
+      "num_taladros_totales": 20,
+      "precio_kg": 4.90,
+      "importe": 647.39
     },
     {
       "portico": "P-23",
       "luz_libre_m": 1.60,
-      "tipo_perfil": "UPN 140",
+      "tipo_perfil": "2×UPN 140",
       "unidades": 2,
       "longitud_unitaria_m": 2.20,
       "longitud_mm": 2200,
@@ -109,13 +120,16 @@
       "peso_total_kg": 70.40,
       "superficie_m2_m": 0.489,
       "superficie_total_m2": 2.15,
-      "precio_unitario": 115.00,
-      "importe": 230.00
+      "paso_taladros_cm": 50,
+      "num_varillas_m12": 5,
+      "num_taladros_totales": 10,
+      "precio_kg": 4.90,
+      "importe": 344.96
     },
     {
       "portico": "P-25",
       "luz_libre_m": 2.92,
-      "tipo_perfil": "UPN 140",
+      "tipo_perfil": "2×UPN 140",
       "unidades": 2,
       "longitud_unitaria_m": 3.52,
       "longitud_mm": 3520,
@@ -125,13 +139,16 @@
       "peso_total_kg": 112.64,
       "superficie_m2_m": 0.489,
       "superficie_total_m2": 3.44,
-      "precio_unitario": 180.00,
-      "importe": 360.00
+      "paso_taladros_cm": 50,
+      "num_varillas_m12": 8,
+      "num_taladros_totales": 16,
+      "precio_kg": 4.90,
+      "importe": 551.94
     },
     {
       "portico": "P-20",
       "luz_libre_m": 2.94,
-      "tipo_perfil": "UPN 140",
+      "tipo_perfil": "2×UPN 140",
       "unidades": 2,
       "longitud_unitaria_m": 3.54,
       "longitud_mm": 3540,
@@ -141,76 +158,79 @@
       "peso_total_kg": 113.28,
       "superficie_m2_m": 0.489,
       "superficie_total_m2": 3.46,
-      "precio_unitario": 180.00,
-      "importe": 360.00
+      "paso_taladros_cm": 50,
+      "num_varillas_m12": 8,
+      "num_taladros_totales": 16,
+      "precio_kg": 4.90,
+      "importe": 555.07
     }
   ],
   "partidas_cliente": [
     {
       "num": "01",
-      "codigo_partida": "UPN080-1830",
-      "concepto": "Perfil metálico laminado UPN 80 cortado a 1.830 mm (Pórtico P-21 · Luz libre 1,23 m)",
-      "descripcion": "Suministro y corte a medida en acero estructural laminado en caliente S275JR (UNE-EN 10025-2) de perfil UPN 80 de 1,83 m de longitud unitaria (total 3,66 ml · 31,62 kg netos). Incluye desbarbado de cantos de corte e identificación rotulada para Pórtico P-21.",
-      "unidad": "ud",
-      "cantidad": 2.0,
-      "precio_unitario": 55.00,
-      "importe": 110.00
+      "codigo_partida": "DIN-P21-UPN80",
+      "concepto": "Dintel doble P-21: 2×UPN 80 de 1.830 mm taladrado c/50 cm y atornillado M12 (luz 1,23 m)",
+      "descripcion": "Suministro, corte a medida y mecanizado de dintel doble compuesto por 2 perfiles UPN 80 de 1,83 m (3,66 ml · 31,62 kg en acero S275JR), perforados en alma Ø14 mm cada 50 cm (8 taladros) y atornillados con 4 varillas roscadas M12 cal. 8.8 cincadas, tuercas DIN 934 y arandelas DIN 9021. Identificado P-21.",
+      "unidad": "kg",
+      "cantidad": 31.62,
+      "precio_unitario": 4.90,
+      "importe": 154.94
     },
     {
       "num": "02",
-      "codigo_partida": "UPN120-2420",
-      "concepto": "Perfil metálico laminado UPN 120 cortado a 2.420 mm (Pórtico P-12 · Luz libre 1,82 m)",
-      "descripcion": "Suministro y corte a medida en acero estructural laminado en caliente S275JR (UNE-EN 10025-2) de perfil UPN 120 de 2,42 m de longitud unitaria (total 4,84 ml · 64,86 kg netos). Incluye desbarbado de cantos de corte e identificación rotulada para Pórtico P-12.",
-      "unidad": "ud",
-      "cantidad": 2.0,
-      "precio_unitario": 105.00,
-      "importe": 210.00
+      "codigo_partida": "DIN-P12-UPN120",
+      "concepto": "Dintel doble P-12: 2×UPN 120 de 2.420 mm taladrado c/50 cm y atornillado M12 (luz 1,82 m)",
+      "descripcion": "Suministro, corte a medida y mecanizado de dintel doble compuesto por 2 perfiles UPN 120 de 2,42 m (4,84 ml · 64,86 kg en acero S275JR), perforados en alma Ø14 mm cada 50 cm (10 taladros) y atornillados con 5 varillas roscadas M12 cal. 8.8 cincadas, tuercas DIN 934 y arandelas DIN 9021. Identificado P-12.",
+      "unidad": "kg",
+      "cantidad": 64.86,
+      "precio_unitario": 4.90,
+      "importe": 317.81
     },
     {
       "num": "03",
-      "codigo_partida": "UPN120-4930",
-      "concepto": "Perfil metálico laminado UPN 120 cortado a 4.930 mm (Pórtico P-04 · Luz libre 4,33 m)",
-      "descripcion": "Suministro y corte a medida en acero estructural laminado en caliente S275JR (UNE-EN 10025-2) de perfil UPN 120 de 4,93 m de longitud unitaria (total 9,86 ml · 132,12 kg netos). Incluye desbarbado de cantos de corte e identificación rotulada para Pórtico P-04.",
-      "unidad": "ud",
-      "cantidad": 2.0,
-      "precio_unitario": 215.00,
-      "importe": 430.00
+      "codigo_partida": "DIN-P04-UPN120",
+      "concepto": "Dintel doble P-04: 2×UPN 120 de 4.930 mm taladrado c/50 cm y atornillado M12 (luz 4,33 m)",
+      "descripcion": "Suministro, corte a medida y mecanizado de dintel doble compuesto por 2 perfiles UPN 120 de 4,93 m (9,86 ml · 132,12 kg en acero S275JR), perforados en alma Ø14 mm cada 50 cm (20 taladros) y atornillados con 10 varillas roscadas M12 cal. 8.8 cincadas, tuercas DIN 934 y arandelas DIN 9021. Identificado P-04.",
+      "unidad": "kg",
+      "cantidad": 132.12,
+      "precio_unitario": 4.90,
+      "importe": 647.39
     },
     {
       "num": "04",
-      "codigo_partida": "UPN140-2200",
-      "concepto": "Perfil metálico laminado UPN 140 cortado a 2.200 mm (Pórtico P-23 · Luz libre 1,60 m)",
-      "descripcion": "Suministro y corte a medida en acero estructural laminado en caliente S275JR (UNE-EN 10025-2) de perfil UPN 140 de 2,20 m de longitud unitaria (total 4,40 ml · 70,40 kg netos). Incluye desbarbado de cantos de corte e identificación rotulada para Pórtico P-23.",
-      "unidad": "ud",
-      "cantidad": 2.0,
-      "precio_unitario": 115.00,
-      "importe": 230.00
+      "codigo_partida": "DIN-P23-UPN140",
+      "concepto": "Dintel doble P-23: 2×UPN 140 de 2.200 mm taladrado c/50 cm y atornillado M12 (luz 1,60 m)",
+      "descripcion": "Suministro, corte a medida y mecanizado de dintel doble compuesto por 2 perfiles UPN 140 de 2,20 m (4,40 ml · 70,40 kg en acero S275JR), perforados en alma Ø14 mm cada 50 cm (10 taladros) y atornillados con 5 varillas roscadas M12 cal. 8.8 cincadas, tuercas DIN 934 y arandelas DIN 9021. Identificado P-23.",
+      "unidad": "kg",
+      "cantidad": 70.40,
+      "precio_unitario": 4.90,
+      "importe": 344.96
     },
     {
       "num": "05",
-      "codigo_partida": "UPN140-3520",
-      "concepto": "Perfil metálico laminado UPN 140 cortado a 3.520 mm (Pórtico P-25 · Luz libre 2,92 m)",
-      "descripcion": "Suministro y corte a medida en acero estructural laminado en caliente S275JR (UNE-EN 10025-2) de perfil UPN 140 de 3,52 m de longitud unitaria (total 7,04 ml · 112,64 kg netos). Incluye desbarbado de cantos de corte e identificación rotulada para Pórtico P-25.",
-      "unidad": "ud",
-      "cantidad": 2.0,
-      "precio_unitario": 180.00,
-      "importe": 360.00
+      "codigo_partida": "DIN-P25-UPN140",
+      "concepto": "Dintel doble P-25: 2×UPN 140 de 3.520 mm taladrado c/50 cm y atornillado M12 (luz 2,92 m)",
+      "descripcion": "Suministro, corte a medida y mecanizado de dintel doble compuesto por 2 perfiles UPN 140 de 3,52 m (7,04 ml · 112,64 kg en acero S275JR), perforados en alma Ø14 mm cada 50 cm (16 taladros) y atornillados con 8 varillas roscadas M12 cal. 8.8 cincadas, tuercas DIN 934 y arandelas DIN 9021. Identificado P-25.",
+      "unidad": "kg",
+      "cantidad": 112.64,
+      "precio_unitario": 4.90,
+      "importe": 551.94
     },
     {
       "num": "06",
-      "codigo_partida": "UPN140-3540",
-      "concepto": "Perfil metálico laminado UPN 140 cortado a 3.540 mm (Pórtico P-20 · Luz libre 2,94 m)",
-      "descripcion": "Suministro y corte a medida en acero estructural laminado en caliente S275JR (UNE-EN 10025-2) de perfil UPN 140 de 3,54 m de longitud unitaria (total 7,08 ml · 113,28 kg netos). Incluye desbarbado de cantos de corte e identificación rotulada para Pórtico P-20.",
-      "unidad": "ud",
-      "cantidad": 2.0,
-      "precio_unitario": 180.00,
-      "importe": 360.00
+      "codigo_partida": "DIN-P20-UPN140",
+      "concepto": "Dintel doble P-20: 2×UPN 140 de 3.540 mm taladrado c/50 cm y atornillado M12 (luz 2,94 m)",
+      "descripcion": "Suministro, corte a medida y mecanizado de dintel doble compuesto por 2 perfiles UPN 140 de 3,54 m (7,08 ml · 113,28 kg en acero S275JR), perforados en alma Ø14 mm cada 50 cm (16 taladros) y atornillados con 8 varillas roscadas M12 cal. 8.8 cincadas, tuercas DIN 934 y arandelas DIN 9021. Identificado P-20.",
+      "unidad": "kg",
+      "cantidad": 113.28,
+      "precio_unitario": 4.90,
+      "importe": 555.07
     },
     {
       "num": "07",
       "codigo_partida": "TRANS-SONVIT",
       "concepto": "Transporte de ida en camión a pie de obra en Son Vitamina (Alaior)",
-      "descripcion": "Carga flejada en taller HAM (Pol. Ind. Sant Lluís) y transporte de ida en camión hasta pie de obra en C. de la Muntanya, 159, Son Vitamina, Alaior (lote completo de 12 perfiles UPN, peso neto 524,92 kg, longitud máxima 4,93 m). Descarga a pie de camión en zona accesible.",
+      "descripcion": "Carga en taller HAM (Pol. Ind. Sant Lluís) y transporte de ida en camión hasta pie de obra en C. de la Muntanya, 159, Son Vitamina, Alaior (6 dinteles dobles UPN = 12 perfiles, 524,92 kg netos + lote de 40 varillas M12, tuercas y arandelas, L máx. 4,93 m). Descarga a pie de camión en zona accesible.",
       "unidad": "pa",
       "cantidad": 1.0,
       "precio_unitario": 180.00,
@@ -232,34 +252,34 @@
   ],
   "modalidades_contratacion": [
     {
-      "opcion": "Opción A — Solo suministro y corte (recogida en taller HAM, Sant Lluís)",
-      "incluye": "Partidas 01 a 06 (12 perfiles UPN)",
-      "base_imponible": 1700.00,
-      "iva": 357.00,
-      "total_iva_inc": 2057.00
+      "opcion": "Opción A — Solo fabricación en taller (recogida en Sant Lluís)",
+      "incluye": "Partidas 01 a 06 (6 dinteles dobles a 4,90 €/kg)",
+      "base_imponible": 2572.11,
+      "iva": 540.14,
+      "total_iva_inc": 3112.25
     },
     {
-      "opcion": "Opción B (Base solicitada) — Suministro cortado a medida + Transporte a obra",
-      "incluye": "Partidas 01 a 07 (12 perfiles + porte Son Vitamina)",
-      "base_imponible": 1880.00,
-      "iva": 394.80,
-      "total_iva_inc": 2274.80
+      "opcion": "Opción B (Base solicitada) — 6 Dinteles UPN taladrados/atornillados M12 + Transporte",
+      "incluye": "Partidas 01 a 07 (6 dinteles + porte Son Vitamina)",
+      "base_imponible": 2752.11,
+      "iva": 577.94,
+      "total_iva_inc": 3330.05
     },
     {
-      "opcion": "Opción C (Recomendada Menorca) — Suministro + Imprimación Epoxi + Transporte",
+      "opcion": "Opción C (Recomendada Menorca) — 6 Dinteles + Imprimación Epoxi 2C + Transporte",
       "incluye": "Partidas 01 a 07 + Suplemento Imprimación Antioxidante",
-      "base_imponible": 2120.00,
-      "iva": 445.20,
-      "total_iva_inc": 2565.20
+      "base_imponible": 2992.11,
+      "iva": 628.34,
+      "total_iva_inc": 3620.45
     }
   ],
   "totales_economicos": {
-    "subtotal_material": 1700.00,
+    "subtotal_material": 2572.11,
     "subtotal_transporte": 180.00,
-    "base_imponible": 1880.00,
+    "base_imponible": 2752.11,
     "iva_porcentaje": 21,
-    "iva_importe": 394.80,
-    "total_presupuesto": 2274.80
+    "iva_importe": 577.94,
+    "total_presupuesto": 3330.05
   },
   "escandallo_interno": {
     "resumen_materiales": [
@@ -271,7 +291,7 @@
         "coste_total": 52.17
       },
       {
-        "concepto": "Acero laminado UPN 120 S275JR (14,70 ml = 196,98 kg + 10% merma por barras 4,93 m = 216,68 kg)",
+        "concepto": "Acero laminado UPN 120 S275JR (14,70 ml = 196,98 kg + 10% merma barras 4,93 m = 216,68 kg)",
         "unidad": "kg",
         "cantidad": 216.68,
         "coste_unitario": 1.50,
@@ -285,21 +305,42 @@
         "coste_total": 480.05
       },
       {
-        "concepto": "Consumibles de taller (sierra cinta, taladrina, discos desbaste, rotulado por pórtico, flejado)",
-        "unidad": "pa",
-        "cantidad": 1.00,
-        "coste_unitario": 25.00,
-        "coste_total": 25.00
+        "concepto": "Varillas roscadas M12 calidad 8.8 cincadas cortadas a medida L=200-250 mm (cosido c/50 cm)",
+        "unidad": "ud",
+        "cantidad": 40.00,
+        "coste_unitario": 1.00,
+        "coste_total": 40.00
       },
       {
-        "concepto": "Porte logístico acopio de perfiles desde almacenista a taller HAM (Sant Lluís)",
+        "concepto": "Tuercas hexagonales DIN 934 M12 cincadas (2 uds por varilla)",
+        "unidad": "ud",
+        "cantidad": 80.00,
+        "coste_unitario": 0.12,
+        "coste_total": 9.60
+      },
+      {
+        "concepto": "Arandelas anchas DIN 9021 M12 cincadas (2 uds por varilla)",
+        "unidad": "ud",
+        "cantidad": 80.00,
+        "coste_unitario": 0.08,
+        "coste_total": 6.40
+      },
+      {
+        "concepto": "Consumibles taller (sierra cinta, brocas HSS Ø14 mm, taladrina, discos desbaste, rotulado, flejado)",
+        "unidad": "pa",
+        "cantidad": 1.00,
+        "coste_unitario": 40.00,
+        "coste_total": 40.00
+      },
+      {
+        "concepto": "Porte logístico acopio perfiles desde almacenista a taller HAM (Sant Lluís)",
         "unidad": "pa",
         "cantidad": 1.00,
         "coste_unitario": 65.00,
         "coste_total": 65.00
       },
       {
-        "concepto": "Transporte de ida en camión a pie de obra en Son Vitamina, Alaior (lote 525 kg, L máx. 4,93 m)",
+        "concepto": "Transporte de ida en camión a pie de obra en Son Vitamina, Alaior (lote 525 kg + tornillería)",
         "unidad": "pa",
         "cantidad": 1.00,
         "coste_unitario": 110.00,
@@ -308,7 +349,7 @@
     ],
     "resumen_mano_obra": [
       {
-        "concepto": "Oficial 1ª Taller — Recepción, verificación y replanteo de 12 perfiles (6 pórticos)",
+        "concepto": "Oficial 1ª Taller — Recepción, verificación y replanteo de 6 dinteles dobles (12 perfiles UPN)",
         "horas": 0.50,
         "tarifa_hora": 30.00,
         "coste_total": 15.00
@@ -320,7 +361,19 @@
         "coste_total": 60.00
       },
       {
-        "concepto": "Oficial 1ª / Ayudante — Marcado por pórtico (P-04 a P-25), flejado y carga en camión",
+        "concepto": "Oficial 1ª Taller — Replanteo y taladrado pasante de 80 perforaciones Ø14 mm en alma c/50 cm",
+        "horas": 3.50,
+        "tarifa_hora": 30.00,
+        "coste_total": 105.00
+      },
+      {
+        "concepto": "Oficial 1ª Taller — Corte de 40 varillas M12, ensamblado y atornillado con tuercas y arandelas",
+        "horas": 2.00,
+        "tarifa_hora": 30.00,
+        "coste_total": 60.00
+      },
+      {
+        "concepto": "Oficial 1ª / Ayudante — Marcado por pórtico (P-04 a P-25), comprobación y carga en camión",
         "horas": 1.00,
         "tarifa_hora": 30.00,
         "coste_total": 30.00
@@ -331,32 +384,35 @@
       "peso_con_merma_kg": 571.49,
       "longitud_neta_ml": 36.88,
       "superficie_m2": 16.57,
-      "coste_materiales_y_logistica": 1057.24,
-      "coste_mano_obra": 105.00,
-      "horas_totales": 3.50,
-      "coste_directo_sin_transporte": 1052.24,
-      "coste_directo_total": 1162.24,
-      "precio_venta_material": 1700.00,
+      "total_varillas_m12": 40,
+      "total_taladros_14mm": 80,
+      "precio_venta_kg": 4.90,
+      "coste_materiales_y_logistica": 1128.24,
+      "coste_mano_obra": 270.00,
+      "horas_totales": 9.00,
+      "coste_directo_sin_transporte": 1288.24,
+      "coste_directo_total": 1398.24,
+      "precio_venta_material": 2572.11,
       "precio_venta_transporte": 180.00,
-      "precio_venta_total": 1880.00,
-      "margen_bruto_euros": 717.76,
-      "margen_bruto_porcentaje": 38.18,
-      "coste_directo_opcion_c": 1303.64,
-      "precio_venta_opcion_c": 2120.00,
-      "margen_bruto_opcion_c_euros": 816.36,
-      "margen_bruto_opcion_c_pct": 38.51
+      "precio_venta_total": 2752.11,
+      "margen_bruto_euros": 1353.87,
+      "margen_bruto_porcentaje": 49.19,
+      "coste_directo_opcion_c": 1539.64,
+      "precio_venta_opcion_c": 2992.11,
+      "margen_bruto_opcion_c_euros": 1452.47,
+      "margen_bruto_opcion_c_pct": 48.54
     },
     "optimizacion_barras": [
       "UPN 80 (2 × 1,83 m = 3,66 ml): 1 barra comercial de 6,00 m → sobrante aprovechable de 2,34 m en taller.",
-      "UPN 120 (2 × 4,93 m + 2 × 2,42 m = 14,70 ml): 3 barras de 6,00 m (2 barras para los 4,93 m con despuntes de 1,07 m c/u + 1 barra para ambos 2,42 m con sobrante de 1,16 m) o 1 barra de 12 m (4,93 + 2,42 + 2,42 = 9,77 m, sobrante 2,23 m) + 1 barra de 6 m (4,93 m, sobrante 1,07 m). Total bruto 18,00 ml; merma imputada 10% al aprovechar sobrantes en stock.",
-      "UPN 140 (2 × 3,54 m + 2 × 3,52 m + 2 × 2,20 m = 18,52 ml): encaje óptimo en 2 barras de 12 m (12 m: 3,54+3,54+3,52 = 10,60 m, sobrante 1,40 m; 12 m: 3,52+2,20+2,20 = 7,92 m, sobrante 4,08 m reutilizable) o 4 barras de 6 m (2×[3,54+2,20=5,74 m] + 2×3,52 m). Merma imputada 8%."
+      "UPN 120 (2 × 4,93 m + 2 × 2,42 m = 14,70 ml): 3 barras de 6,00 m (2 barras para los 4,93 m + 1 barra para ambos 2,42 m) o 1×12 m (4,93+2,42+2,42 = 9,77 m) + 1×6 m (4,93 m). Total bruto 18,00 ml; merma imputada 10%.",
+      "UPN 140 (2 × 3,54 m + 2 × 3,52 m + 2 × 2,20 m = 18,52 ml): encaje óptimo en 2 barras de 12 m (3,54+3,54+3,52 = 10,60 m; 3,52+2,20+2,20 = 7,92 m) o 4 barras de 6 m (2×[3,54+2,20=5,74 m] + 2×3,52 m). Merma imputada 8%."
     ],
     "supuestos_y_riesgos": [
-      "El correo de Carlos Sendra solicita exclusivamente suministro de 12 perfiles UPN cortados a medida y transporte a obra en Son Vitamina (Alaior). No incluye taladrado de almas, varillas de cosido, presillas soldadas, chapas de reparto ni montaje en obra.",
-      "Son Vitamina se ubica junto a la costa sur de Alaior (ambiente marino C4/C5-M en Menorca). Aunque los cargaderos suelen quedar empotrados/revestidos en fábrica, se ofrece como opción clara la imprimación antioxidante epoxi fosfatante 2C en taller (+240,00 € + IVA, sin horno según criterio estricto HAM).",
-      "Cliente francés (SARL HSP ALICE, París, SIRET 508 765 252 00012): al entregarse la mercancía en Menorca (España), no procede exención por entrega intracomunitaria y debe repercutirse el 21% de I.V.A. español. Solicitar Nº de IVA intracomunitario (TVA FR...) o NIF español al confirmar el pedido para facturación.",
-      "El porte presupuestado (180,00 € + IVA) cubre un viaje de ida en camión desde Sant Lluís hasta pie de obra accesible en C. de la Muntanya, 159 (Son Vitamina). Los perfiles más pesados son los UPN 120 de 4,93 m (66,1 kg/ud) y UPN 140 de 3,54 m (56,6 kg/ud), manejables entre 2 operarios o descarga manual a pie de camión; si la obra exige descarga con camión pluma/grúa o acarreo interior, se cotizará suplemento.",
-      "Confirmar antes de cortar si el acero requerido es estándar S275JR o si el proyecto estructural exige S355JR, así como si las parejas de UPN requieren taladrado para cosido con varilla roscada o soldadura de presillas antes del envío."
+      "Tarifa fijada por gerencia: 4,90 €/kg neto de acero laminado S275JR (524,92 kg × 4,90 €/kg = 2.572,11 €), incluyendo corte a medida, perforaciones pasantes Ø14 mm en alma cada 50 cm (80 taladros) y 40 conjuntos de varilla roscada M12 cal. 8.8 cincada con tuercas DIN 934 y arandelas DIN 9021.",
+      "Confirmar con Carlos Sendra antes de cortar las varillas M12 la longitud exacta necesaria según espesor de muro/separación entre almas (si los UPN van espalda contra espalda directamente atornillados en taller o abrazando muro de fábrica en obra con varillas pasantes L=200-350 mm).",
+      "Son Vitamina se ubica junto a la costa sur de Alaior (ambiente marino C4/C5-M). Se mantiene como suplemento opcional claro la imprimación antioxidante epoxi fosfatante 2C en taller (+240,00 € + IVA, sin horno según norma HAM).",
+      "Cliente francés (SARL HSP ALICE, París, SIRET 508 765 252 00012): entrega en Menorca (España) sujeta al 21% de I.V.A. español. Solicitar Nº TVA intracomunitario FR o NIF español al confirmar el pedido.",
+      "Transporte de ida a pie de obra en C. de la Muntanya, 159 (180,00 € + IVA). Si los dinteles se entregan atornillados solidarios, el dintel P-04 pesa 132,1 kg (o 66,1 kg por perfil suelto); conviene enviarlos premontados o despiezados con su lote de varillas M12 según medios de descarga en obra."
     ]
   }
 }
