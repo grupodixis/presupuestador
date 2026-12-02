@@ -1,5 +1,6 @@
-# P-2026-0068 — Puerta de Cochera 3 Hojas (Aluminio RPT vs PVC) · Cristina Llabrés
+# P-2026-0068 — ALUFAC · Puerta de Cochera 3 Hojas (Aluminio RPT vs PVC) · Cristina Llabrés
 
+- **Marca:** ALUFAC (Dixis Recursos y Soluciones S.L. · `www.alufac.es` · `info@alufac.es`)
 - **Código:** `P-2026-0068`
 - **Referencia solicitud correo:** `PRE-2026-0013` (28/11/2026)
 - **Fecha emisión:** 02/12/2026

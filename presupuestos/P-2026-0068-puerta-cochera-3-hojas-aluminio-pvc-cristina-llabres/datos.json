@@ -24,8 +24,8 @@
   "emisor": {
     "razon_social": "Dixis Recursos y Soluciones S.L.",
     "cif": "B57825432",
-    "marca_comercial": "HAM Estructuras Metálicas Menorca",
-    "submarca": "Carpintería Exterior · Aluminio y PVC · Menorca",
+    "marca_comercial": "ALUFAC",
+    "submarca": "Carpintería de aluminio, PVC y cerramientos · Menorca",
     "domicilio": "Av. Circunval·lació, 11, Polígono Industrial de Sant Lluís",
     "codigo_postal": "07710",
     "localidad": "Sant Lluís",
@@ -33,9 +33,9 @@
     "contacto": "Pablo Sebastián Sánchez Arnoletto",
     "telefono": "+34 971 35 20 18",
     "movil": "+34 669 769 541",
-    "email": "info@hamenorca.com",
+    "email": "info@alufac.es",
     "email_directo": "pablo@dixis.es",
-    "web": "https://www.hamenorca.com"
+    "web": "https://www.alufac.es"
   },
   "medidas_orientativas": {
     "ancho_total_mm": 2390,

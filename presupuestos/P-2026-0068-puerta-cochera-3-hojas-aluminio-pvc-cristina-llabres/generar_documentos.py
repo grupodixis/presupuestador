@@ -29,11 +29,11 @@ def create_excel():
     wb = Workbook()
 
     NAVY = "0F172A"
-    GOLD = "B45309"
+    GOLD = "0284C7"
     FOREST = "1E4631"
     SLATE_LIGHT = "F8FAFC"
     SUBHEADER_FILL = "E2E8F0"
-    TOTAL_FILL = "FEF3C7"
+    TOTAL_FILL = "E0F2FE"
     GREEN_LIGHT = "DCFCE7"
     GREEN_DARK = "15803D"
 
@@ -75,9 +75,9 @@ def create_excel():
     ws1.title = "Presupuesto Cliente"
     ws1.views.sheetView[0].showGridLines = True
 
-    ws1["A1"] = "HAM ESTRUCTURAS METÁLICAS MENORCA · CARPINTERÍA EXTERIOR"
+    ws1["A1"] = "ALUFAC — CARPINTERÍA DE ALUMINIO, PVC Y CERRAMIENTOS · MENORCA"
     ws1["A1"].font = font_title
-    ws1["A2"] = "DIXIS RECURSOS Y SOLUCIONES S.L. · CIF: B57825432 · Av. Circunval·lació 11, 07710 Sant Lluís (Menorca)"
+    ws1["A2"] = "DIXIS RECURSOS Y SOLUCIONES S.L. · CIF: B57825432 · Av. Circunval·lació 11, 07710 Sant Lluís (Menorca) · www.alufac.es"
     ws1["A2"].font = font_sub
 
     ws1["A4"] = f"PRESUPUESTO ORIENTATIVO: {p['codigo']} · Ref. Solicitud: {p['referencia']}"
@@ -254,7 +254,7 @@ def create_excel():
     conds = [
         "1. Presupuesto orientativo calculado sobre medidas aproximadas (2.390 × 2.050 mm). Incluye visita técnica de medición definitiva sin coste adicional al confirmar interés.",
         "2. Coordinación de obra: La toma de medidas definitiva debe realizarse una vez definida la cota exacta del nuevo ensolado del porche (+3 cm) para asegurar holgura y cierre perfecto.",
-        "3. Recomendación técnica HAM: Para puertas de cochera de 3 hojas (1+2 plegables) en Menorca, recomendamos Aluminio RPT Qualicoat Seaside (Opción A) por su mayor rigidez, menor peso por hoja y ausencia de dilataciones en tonos oscuros.",
+        "3. Recomendación técnica ALUFAC: Para puertas de cochera de 3 hojas (1+2 plegables) en Menorca, recomendamos Aluminio RPT Qualicoat Seaside (Opción A) por su mayor rigidez, menor peso por hoja y ausencia de dilataciones en tonos oscuros.",
         "4. Exclusiones: Trabajos de albañilería/ensolado del porche, saneamiento de mochetas dañadas al retirar el marco antiguo, pintura de paramentos o permisos municipales si procedieran.",
         "5. Condiciones comerciales: Validez 30 días naturales · Forma de pago: 100% a la aceptación del presupuesto · Plazo fabricación: 4-6 semanas desde medición definitiva · Garantía oficial según normativa vigente."
     ]
@@ -406,10 +406,10 @@ def puerta_svg():
         # Title
         parts.append(f'<text x="{x0 + 122}" y="15" font-family="Segoe UI, Arial" font-size="9.5" font-weight="800" fill="#0f172a" text-anchor="middle">{title}</text>')
         # Top width dimension
-        parts.append(f'<line x1="{x0}" y1="26" x2="{x0+244}" y2="26" stroke="#b45309" stroke-width="1"/>')
-        parts.append(f'<line x1="{x0}" y1="22" x2="{x0}" y2="30" stroke="#b45309" stroke-width="1"/>')
-        parts.append(f'<line x1="{x0+244}" y1="22" x2="{x0+244}" y2="30" stroke="#b45309" stroke-width="1"/>')
-        parts.append(f'<text x="{x0+122}" y="23.5" font-family="Segoe UI, Arial" font-size="7.5" font-weight="700" fill="#b45309" text-anchor="middle">Ancho total ≈ 2.390 mm (790 + 800 + 790 mm)</text>')
+        parts.append(f'<line x1="{x0}" y1="26" x2="{x0+244}" y2="26" stroke="#0284c7" stroke-width="1"/>')
+        parts.append(f'<line x1="{x0}" y1="22" x2="{x0}" y2="30" stroke="#0284c7" stroke-width="1"/>')
+        parts.append(f'<line x1="{x0+244}" y1="22" x2="{x0+244}" y2="30" stroke="#0284c7" stroke-width="1"/>')
+        parts.append(f'<text x="{x0+122}" y="23.5" font-family="Segoe UI, Arial" font-size="7.5" font-weight="700" fill="#0369a1" text-anchor="middle">Ancho total ≈ 2.390 mm (790 + 800 + 790 mm)</text>')
         # Outer frame
         parts.append(f'<rect x="{x0}" y="{y0}" width="244" height="{h_door}" fill="#0f291d" rx="1"/>')
         # Upper guide rail indicator
@@ -534,19 +534,19 @@ def create_cliente_html():
 <html lang="es">
 <head>
   <meta charset="utf-8">
-  <title>Presupuesto {p['codigo']} ({p['referencia']}) — Puerta Cochera 3 Hojas · {c['nombre_fiscal']}</title>
+  <title>ALUFAC · Presupuesto {p['codigo']} ({p['referencia']}) — Puerta Cochera 3 Hojas · {c['nombre_fiscal']}</title>
   <style>
     @page {{ size: A4 portrait; margin: 6mm 9mm; }}
     * {{ box-sizing: border-box; }}
     body {{ font-family: 'Segoe UI', Arial, Helvetica, sans-serif; color: #1e293b; margin: 0; font-size: 7.4pt; line-height: 1.2; background: #fff; }}
-    .header {{ display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2.5px solid #0f172a; padding-bottom: 4px; margin-bottom: 4.5px; }}
-    .brand-group {{ display: flex; align-items: center; gap: 9px; }}
-    .logo {{ width: 34px; height: 34px; filter: brightness(0) saturate(100%); }}
-    .subbrand {{ font-size: 6.8pt; color: #b45309; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; }}
-    .brand {{ font-size: 11pt; font-weight: 800; color: #0f172a; margin-top: 1px; }}
+    .header {{ display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2.5px solid #0284c7; padding-bottom: 4px; margin-bottom: 4.5px; }}
+    .brand-group {{ display: flex; flex-direction: column; align-items: flex-start; gap: 1px; }}
+    .logo {{ height: 32px; width: auto; display: block; }}
+    .subbrand {{ font-size: 6.9pt; color: #0369a1; font-weight: 700; letter-spacing: 0.02em; }}
     .company-info {{ text-align: right; font-size: 6.8pt; color: #475569; line-height: 1.18; }}
+    .company-info strong {{ color: #0f172a; }}
     h1 {{ font-size: 9pt; color: #0f172a; margin: 0 0 3.5px 0; font-weight: 800; text-transform: uppercase; }}
-    .banner-ori {{ background: #fffbeb; border-left: 3.5px solid #d97706; padding: 3px 7px; font-size: 7pt; margin-bottom: 4.5px; color: #92400e; }}
+    .banner-ori {{ background: #f0f9ff; border-left: 3.5px solid #0284c7; padding: 3px 7px; font-size: 7pt; margin-bottom: 4.5px; color: #0c4a6e; }}
     table.meta {{ width: 100%; border-collapse: collapse; margin-bottom: 4.5px; font-size: 7pt; }}
     table.meta td {{ padding: 2px 5px; border: 1px solid #cbd5e1; }}
     table.meta td.lbl {{ background: #f1f5f9; font-weight: 700; width: 14.5%; color: #334155; }}
@@ -555,23 +555,23 @@ def create_cliente_html():
     table.items th {{ background: #0f172a; color: #fff; padding: 3px 4.5px; font-size: 7.1pt; text-align: left; }}
     table.items td {{ padding: 2.8px 4.5px; border-bottom: 1px solid #cbd5e1; vertical-align: top; font-size: 6.9pt; }}
     table.items tr.row-rec td {{ background: #f0fdf4; }}
-    table.items tr.row-opt td {{ background: #fffbeb; }}
+    table.items tr.row-opt td {{ background: #f0f9ff; }}
     .desc {{ font-size: 6.35pt; color: #475569; margin-top: 1px; line-height: 1.15; display: block; }}
     .center {{ text-align: center; }}
     .right {{ text-align: right; white-space: nowrap; }}
     .bold {{ font-weight: 700; }}
-    .code {{ font-family: monospace; font-size: 6.6pt; color: #b45309; font-weight: 600; white-space: nowrap; }}
+    .code {{ font-family: monospace; font-size: 6.6pt; color: #0369a1; font-weight: 700; white-space: nowrap; }}
     .sec-title {{ font-size: 7.5pt; font-weight: 800; color: #0f172a; text-transform: uppercase; margin: 3px 0 2.5px 0; letter-spacing: 0.03em; }}
     table.comp {{ width: 100%; border-collapse: collapse; font-size: 6.9pt; margin-bottom: 3px; }}
-    table.comp th {{ background: #334155; color: #fff; padding: 2.8px 4.5px; text-align: left; }}
+    table.comp th {{ background: #0369a1; color: #fff; padding: 2.8px 4.5px; text-align: left; }}
     table.comp td {{ padding: 2.8px 4.5px; border: 1px solid #cbd5e1; }}
     table.comp tr.opt-rec td {{ background: #f0fdf4; }}
-    table.comp tr.opt-hl td {{ background: #fef3c7; }}
+    table.comp tr.opt-hl td {{ background: #e0f2fe; }}
     .grand-cell {{ color: #0f172a; font-size: 7.4pt; }}
-    .badge-rec {{ display: inline-block; background: #15803d; color: #fff; font-size: 5.5pt; padding: 0.5px 3.5px; border-radius: 2px; font-weight: 700; vertical-align: middle; margin-left: 3px; }}
-    .note-pvc {{ font-size: 6.45pt; color: #1e4631; background: #f8fafc; border: 1px dashed #94a3b8; padding: 2.5px 6px; margin-bottom: 4.5px; border-radius: 3px; }}
+    .badge-rec {{ display: inline-block; background: #0284c7; color: #fff; font-size: 5.5pt; padding: 0.5px 3.5px; border-radius: 2px; font-weight: 700; vertical-align: middle; margin-left: 3px; }}
+    .note-pvc {{ font-size: 6.45pt; color: #0c4a6e; background: #f8fafc; border: 1px dashed #94a3b8; padding: 2.5px 6px; margin-bottom: 4.5px; border-radius: 3px; }}
     .conds {{ background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 4px; padding: 4px 6.5px; font-size: 6.45pt; line-height: 1.18; }}
-    .conds h3 {{ margin: 0 0 2px 0; font-size: 7pt; color: #0f172a; text-transform: uppercase; letter-spacing: 0.04em; }}
+    .conds h3 {{ margin: 0 0 2px 0; font-size: 7pt; color: #0369a1; text-transform: uppercase; letter-spacing: 0.04em; }}
     .conds-grid {{ display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 8px; }}
     .conds ul {{ margin: 1px 0 0 12px; padding: 0; }}
     .conds li {{ margin-bottom: 1px; }}
@@ -581,17 +581,14 @@ def create_cliente_html():
 <body>
   <div class="header">
     <div class="brand-group">
-      <img src="logo-ham.svg" class="logo" alt="HAM">
-      <div>
-        <div class="subbrand">{e['razon_social']} · CIF {e['cif']}</div>
-        <div class="brand">{e['marca_comercial']}</div>
-      </div>
+      <img src="logo-alufac.svg" class="logo" alt="ALUFAC">
+      <div class="subbrand">{e['submarca']}</div>
     </div>
     <div class="company-info">
-      {e['domicilio']}<br>
-      {e['codigo_postal']} {e['localidad']} ({e['provincia']})<br>
-      Tel: {e['telefono']} · Móvil/WhatsApp: {e['movil']}<br>
-      {e['email']} · {e['web']}
+      <strong>{e['razon_social']}</strong> · CIF {e['cif']}<br>
+      {e['domicilio']}, {e['codigo_postal']} {e['localidad']} ({e['provincia']})<br>
+      Tel / WhatsApp: <strong>{e['movil']}</strong> · Fijo: {e['telefono']}<br>
+      <strong>{e['email']}</strong> · {e['web']}
     </div>
   </div>
 
@@ -692,7 +689,7 @@ def create_cliente_html():
   </div>
 
   <div class="footer-note">
-    Documento emitido por {e['razon_social']} · {e['marca_comercial']} · CIF {e['cif']} · Tel: {e['telefono']} · WhatsApp: {e['movil']} · {e['web']}
+    Documento emitido por <strong>{e['marca_comercial']}</strong> ({e['submarca']}) · {e['razon_social']} · CIF {e['cif']} · Tel / WhatsApp: {e['movil']} · {e['email']} · {e['web']}
   </div>
 </body>
 </html>"""
@@ -759,7 +756,7 @@ def create_interno_html():
     .title {{ font-size: 10.5pt; font-weight: 800; color: #991b1b; }}
     .badge {{ background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; padding: 2px 7px; border-radius: 3px; font-weight: 700; font-size: 7pt; }}
     .meta {{ background: #f8fafc; border: 1px solid #cbd5e1; padding: 4px 7px; margin-bottom: 6px; font-size: 7.1pt; border-radius: 3px; }}
-    h2 {{ font-size: 7.8pt; color: #0f172a; border-left: 3px solid #b45309; padding-left: 5px; margin: 6px 0 3px 0; text-transform: uppercase; }}
+    h2 {{ font-size: 7.8pt; color: #0f172a; border-left: 3px solid #0284c7; padding-left: 5px; margin: 6px 0 3px 0; text-transform: uppercase; }}
     table {{ width: 100%; border-collapse: collapse; margin-bottom: 4px; font-size: 7pt; }}
     th {{ background: #0f172a; color: #fff; padding: 2.8px 5px; text-align: left; }}
     td {{ padding: 2.5px 5px; border-bottom: 1px solid #cbd5e1; }}
@@ -778,7 +775,7 @@ def create_interno_html():
       <div class="title">ESTUDIO TÉCNICO INTERNO Y ESCANDALLO — {p['codigo']}</div>
       <div style="font-size:7pt;color:#475569;">Ref. correo: {p['referencia']} · {c['nombre_fiscal']} (DNI {c['nif']}) · {c['direccion_obra']}</div>
     </div>
-    <div class="badge">USO INTERNO HAM / DIXIS — NO ENVIAR AL CLIENTE</div>
+    <div class="badge">USO INTERNO ALUFAC / DIXIS — NO ENVIAR AL CLIENTE</div>
   </div>
 
   <div class="meta">

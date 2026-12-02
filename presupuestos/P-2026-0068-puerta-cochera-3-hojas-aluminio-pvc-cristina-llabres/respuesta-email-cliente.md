@@ -1,7 +1,7 @@
 # Proposta d'Enviament per a la Clienta (Correu electrònic i WhatsApp)
 
 **Per a:** Cristina Llabrés Llambías (`cristina.llab@gmail.com` · Tel: `600 637 443`)  
-**Assumpte:** Re: Pressupost porta batent cotxeria [PRE-2026-0013] — Pressupost orientatiu P-2026-0068 (Alumini RPT / PVC)  
+**Assumpte:** Re: Pressupost porta batent cotxeria [PRE-2026-0013] — Pressupost orientatiu ALUFAC P-2026-0068 (Alumini RPT / PVC)  
 **Adjunt:** `presupuesto-cliente.pdf`
 
 ---
@@ -10,7 +10,7 @@
 
 Hola Cristina,
 
-Moltes gràcies per fer-nos arribar les vostres dades i les fotografies de la porta de la cotxeria.
+Moltes gràcies per fer-nos arribar les vostres dades i les fotografies de la porta de la cotxeria. Com que es tracta de fusteria exterior d'alumini o PVC, vos passam la proposta a través d'**ALUFAC**, la nostra divisió especialitzada en carpinteria d'alumini i PVC a Menorca (Dixis Recursos y Soluciones S.L.).
 
 Tal com ens comentàveu, vos adjuntam el **pressupost orientatiu P-2026-0068** (Ref. **PRE-2026-0013**) calculat sobre les mides aproximades que ens heu passat (**~239 × 205 cm** un cop enrajolat el porxo amb els +3 cm) i mantenint l'estil tradicional de **3 ventalls (1 batent + 2 plegables tipus llibret)** amb dueles verticals en verd fosc menorquí (RAL 6009 o el color que trieu).
 
@@ -39,16 +39,16 @@ Quedam a la vostra disposició per a qualsevol dubte o per concertar la visita t
 Una salutació,
 
 **Pablo Sebastián Sánchez Arnoletto**  
-HAM Estructuras Metálicas Menorca · Dixis Recursos y Soluciones S.L.  
+**ALUFAC** — Carpinteria d'alumini, PVC i tancaments · Menorca (Dixis Recursos y Soluciones S.L.)  
 Av. Circunval·lació, 11 · Polígon Industrial de Sant Lluís  
-Tel: +34 971 35 20 18 · WhatsApp: +34 669 769 541  
-info@hamenorca.com · https://www.hamenorca.com
+Tel / WhatsApp: +34 669 769 541 · Fix: +34 971 35 20 18  
+info@alufac.es · https://www.alufac.es
 
 ---
 
 ## Versió Curta WhatsApp (al `600 637 443`)
 
-Hola Cristina! Som en Pablo de **HAM (Sant Lluís)**. T'hem enviat per correu el pressupost orientatiu **P-2026-0068 (Ref. PRE-2026-0013)** per a la porta de cotxeria de 3 ventalls a Es Castell (~239×205 cm, tot inclòs: retirada de la porta de fusta, fabricació, transport i muntatge):
+Hola Cristina! Som en Pablo d'**ALUFAC** (Sant Lluís, la nostra divisió d'alumini i PVC). T'hem enviat per correu el pressupost orientatiu **P-2026-0068 (Ref. PRE-2026-0013)** per a la porta de cotxeria de 3 ventalls a Es Castell (~239×205 cm, tot inclòs: retirada de la porta de fusta, fabricació, transport i muntatge):
 
 - **Alumini RPT lacat marí RAL 6009 (Recomanada):**
   - Cega: **3.800 € + IVA** (4.598,00 €)
