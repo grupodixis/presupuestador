@@ -10,10 +10,11 @@
     "lugar_entrega": "Obra en Menorca (Illes Balears) — Transporte de ida en camión incluido"
   },
   "cliente": {
-    "nombre_fiscal": "Diogo Reformas",
+    "nombre_fiscal": "Diogo Glecio Lima Silva",
     "nombre_comercial": "Diogo Reformas",
-    "nif": "Pendiente de facilitar para facturación",
-    "domicilio": "Menorca (Illes Balears)",
+    "nif": "X7084365-C",
+    "domicilio": "Carrer des Cap Negre, nº 16, POIMA",
+    "codigo_postal": "07714",
     "referencia_contacto": "Diogo Reformas",
     "destino_obra": "Obra de reforma en Menorca (Illes Balears)"
   },

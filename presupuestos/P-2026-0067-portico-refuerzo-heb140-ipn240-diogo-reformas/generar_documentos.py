@@ -82,8 +82,8 @@ def create_excel():
     ws1["A4"].font = font_sec
 
     meta_rows = [
-        ("Cliente:", c["nombre_fiscal"], "Fecha:", p["fecha"]),
-        ("Destino Obra:", c["destino_obra"], "Validez:", f"{p['validez_dias']} días naturales"),
+        ("Cliente Fiscal:", f"{c['nombre_fiscal']} ({c['nombre_comercial']}) · NIE: {c['nif']}", "Fecha:", p["fecha"]),
+        ("Domicilio:", f"{c['domicilio']}, {c['codigo_postal']} (Menorca)", "Validez:", f"{p['validez_dias']} días naturales"),
         ("Alcance Técnico:", "Pórtico refuerzo obra: 2×HEB 140 (2,5 m) + 2×IPN 240 (5,0 m) + placas", "Plazo Entrega:", p["plazo_entrega"]),
         ("Tratamiento:", "Limpieza St 3 + Imprimación epoxi 2C taller (sin horno, norma HAM)", "Forma de Pago:", p["forma_pago"])
     ]
@@ -661,14 +661,14 @@ def create_cliente_html():
 
   <table class="meta">
     <tr>
-      <td class="lbl">Cliente</td>
-      <td><strong>{c['nombre_fiscal']}</strong></td>
+      <td class="lbl">Cliente Fiscal</td>
+      <td><strong>{c['nombre_fiscal']}</strong> ({c['nombre_comercial']}) · NIE: <strong>{c['nif']}</strong></td>
       <td class="lbl">Presupuesto Nº</td>
       <td><strong>{p['codigo']}</strong></td>
     </tr>
     <tr>
-      <td class="lbl">Destino / Obra</td>
-      <td>{c['destino_obra']}</td>
+      <td class="lbl">Domicilio</td>
+      <td>{c['domicilio']}, {c['codigo_postal']} (Menorca)</td>
       <td class="lbl">Referencia</td>
       <td><strong>{p['referencia']}</strong></td>
     </tr>
@@ -895,7 +895,7 @@ def create_interno_html():
   <table class="meta">
     <tr>
       <td class="lbl">Cliente</td>
-      <td><strong>{c['nombre_fiscal']}</strong> ({c['destino_obra']})</td>
+      <td><strong>{c['nombre_fiscal']}</strong> ({c['nombre_comercial']}) · NIE: {c['nif']} · {c['domicilio']}, {c['codigo_postal']}</td>
       <td class="lbl">Expediente</td>
       <td><strong>{p['codigo']}</strong> ({p['referencia']})</td>
     </tr>
@@ -1061,7 +1061,8 @@ def create_readme():
 ## Datos Generales
 - **Código de Proyecto:** {p['codigo']}
 - **Referencia:** {p['referencia']}
-- **Cliente:** {c['nombre_fiscal']}
+- **Cliente:** {c['nombre_fiscal']} ({c['nombre_comercial']}) · NIE: {c['nif']}
+- **Domicilio:** {c['domicilio']}, {c['codigo_postal']} (Menorca)
 - **Destino Obra:** {c['destino_obra']}
 - **Fecha:** {p['fecha']}
 - **Validez:** {p['validez_dias']} días naturales
@@ -1133,7 +1134,7 @@ def create_email_draft():
 
     email_md = f"""# Propuesta de Envío para el Cliente (Email / WhatsApp)
 
-**Para:** {c['nombre_fiscal']}  
+**Para:** {c['nombre_fiscal']} ({c['nombre_comercial']} · NIE: {c['nif']})  
 **Asunto:** Presupuesto {p['codigo']} — Pórtico de Refuerzo de Obra (2×HEB 140 + 2×IPN 240) · HAM Estructuras Metálicas  
 **Adjunto:** `presupuesto-cliente.pdf`
 
@@ -1141,7 +1142,7 @@ def create_email_draft():
 
 ## Versión Email
 
-Hola equipo de **{c['nombre_fiscal']}**,
+Hola **{c['nombre_fiscal']}** ({c['nombre_comercial']}),
 
 Adjuntamos el presupuesto **{p['codigo']}** correspondiente a la fabricación en nuestro taller de Sant Lluís del **pórtico metálico de refuerzo de obra** compuesto por:
 

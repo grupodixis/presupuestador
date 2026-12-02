@@ -1,6 +1,6 @@
 # Propuesta de Envío para el Cliente (Email / WhatsApp)
 
-**Para:** Diogo Reformas  
+**Para:** Diogo Glecio Lima Silva (Diogo Reformas · NIE: X7084365-C)  
 **Asunto:** Presupuesto P-2026-0067 — Pórtico de Refuerzo de Obra (2×HEB 140 + 2×IPN 240) · HAM Estructuras Metálicas  
 **Adjunto:** `presupuesto-cliente.pdf`
 
@@ -8,7 +8,7 @@
 
 ## Versión Email
 
-Hola equipo de **Diogo Reformas**,
+Hola **Diogo Glecio Lima Silva** (Diogo Reformas),
 
 Adjuntamos el presupuesto **P-2026-0067** correspondiente a la fabricación en nuestro taller de Sant Lluís del **pórtico metálico de refuerzo de obra** compuesto por:
 

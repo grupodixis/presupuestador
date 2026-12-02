@@ -3,7 +3,8 @@
 ## Datos Generales
 - **Código de Proyecto:** P-2026-0067
 - **Referencia:** PRE-2026-1202-PORT-DIOGO-REFORMAS
-- **Cliente:** Diogo Reformas
+- **Cliente:** Diogo Glecio Lima Silva (Diogo Reformas) · NIE: X7084365-C
+- **Domicilio:** Carrer des Cap Negre, nº 16, POIMA, 07714 (Menorca)
 - **Destino Obra:** Obra de reforma en Menorca (Illes Balears)
 - **Fecha:** 2 de diciembre de 2026
 - **Validez:** 30 días naturales
