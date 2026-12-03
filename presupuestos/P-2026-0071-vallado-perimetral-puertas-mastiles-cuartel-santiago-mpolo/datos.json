@@ -11,7 +11,7 @@
     "fecha_iso": "2026-12-03",
     "validez_dias": 30,
     "plazo_entrega": "1 - 2 semanas para vallado y puertas desde confirmación + 2 - 3 semanas para mástiles galvanizados en caliente (UNE-EN ISO 1461) · Montaje en obra: 1 semana",
-    "forma_pago": "100% a la aceptación del presupuesto (o hitos acordados por certificación de montaje y desmontaje)",
+    "forma_pago": "100% a la aceptación del presupuesto (o hitos acordados por certificación de suministro y montaje)",
     "lugar_obra": "Cuartel de Santiago — Maó / Mahón (Menorca, Illes Balears)"
   },
   "cliente": {
@@ -47,19 +47,19 @@
       "num": "01",
       "capitulo": "02 · VALLADO PERIMETRAL",
       "codigo_partida": "02.01",
-      "concepto": "Alquiler durante 9 meses de valla metálica prefabricada h=1,80 m con chapa ciega y soportes tipo omega cada 2 m",
-      "descripcion": "Ref. proyecto D1803.0080 / D1803.0090. Alquiler durante 9 meses de vallado perimetral metálico prefabricado de 1,80 m de altura formado por chapa ciega galvanizada perfilada y soportes/postes tipo omega galvanizados cada 2,00 m con correas horizontales de rigidización y fijación con tornillería autoperforante galvanizada. Incluye p.p. de apertura de pozos en terreno excavable normal, hormigonado de empotramiento, montaje completo, desmontaje al finalizar el periodo de 9 meses y retirada del material metálico. Prórroga a partir del 10.º mes: 1,50 €/ml·mes + IVA.",
+      "concepto": "Suministro y montaje de valla metálica prefabricada h=1,80 m con chapa ciega y soportes tipo omega cada 2 m",
+      "descripcion": "Ref. proyecto D1803.0080 / D1803.0090. Suministro en propiedad y montaje de vallado perimetral metálico prefabricado de 1,80 m de altura formado por chapa ciega galvanizada perfilada y soportes/postes tipo omega galvanizados cada 2,00 m con correas horizontales de rigidización y fijación con tornillería autoperforante galvanizada. Incluye p.p. de apertura de pozos en terreno excavable normal, hormigonado de empotramiento y montaje completo en obra. No incluye desmontaje ni retirada posterior.",
       "unidad": "ml",
       "cantidad": 180.00,
       "precio_unitario": 90.00,
       "importe": 16200.00,
-      "coste_unitario": 49.94,
-      "coste_total": 8990.00,
-      "margen_euros": 7210.00,
-      "margen_pct": 44.51,
+      "coste_unitario": 45.28,
+      "coste_total": 8150.00,
+      "margen_euros": 8050.00,
+      "margen_pct": 49.69,
       "mediciones": [
         {
-          "detalle": "Vallado perimetral chapa ciega h=1,80 m + soportes omega c/2 m (alquiler 9 meses, 91 postes)",
+          "detalle": "Suministro y montaje vallado perimetral chapa ciega h=1,80 m + soportes omega c/2 m (91 postes)",
           "uds": 1,
           "largo": 180.000,
           "factor": 1.000,
@@ -178,11 +178,11 @@
       },
       {
         "partida": "02.01",
-        "concepto": "Transporte local camión Sant Lluís ↔ Maó Cuartel de Santiago (ida montaje + retirada desmontaje 9 meses)",
+        "concepto": "Transporte local ida camión Sant Lluís → Maó Cuartel de Santiago (material vallado despiezado)",
         "unidad": "viaje",
-        "cantidad": 2.00,
+        "cantidad": 1.00,
         "coste_unitario": 140.00,
-        "coste_total": 280.00
+        "coste_total": 140.00
       },
       {
         "partida": "02.02",
@@ -315,14 +315,6 @@
         "coste_total": 1960.00
       },
       {
-        "partida": "02.01",
-        "concepto": "MO Desmontaje Maó — Desmontaje completo 180 ml chapa/omegas, extracción/corte postes y carga a los 9 meses",
-        "tipo": "Montaje",
-        "horas": 20.00,
-        "tarifa_hora": 35.00,
-        "coste_total": 700.00
-      },
-      {
         "partida": "02.02",
         "concepto": "MO Taller — Fabricación 2 hojas 2,50×1,80 m, postes 80×80×3, bisagras, chapa ciega, cerrojo, pasadores y zinc frío",
         "tipo": "Taller",
@@ -372,20 +364,20 @@
       }
     ],
     "totales_escandallo": {
-      "coste_materiales_logistica": 8275.00,
+      "coste_materiales_logistica": 8135.00,
       "horas_taller": 32.00,
       "coste_mo_taller": 960.00,
-      "horas_montaje": 96.00,
-      "coste_mo_montaje": 3360.00,
-      "horas_totales": 128.00,
-      "coste_mo_total": 4320.00,
-      "coste_directo_total": 12595.00,
+      "horas_montaje": 76.00,
+      "coste_mo_montaje": 2660.00,
+      "horas_totales": 108.00,
+      "coste_mo_total": 3620.00,
+      "coste_directo_total": 11755.00,
       "precio_venta_total": 24460.00,
-      "margen_bruto_euros": 11865.00,
-      "margen_bruto_porcentaje": 48.51
+      "margen_bruto_euros": 12705.00,
+      "margen_bruto_porcentaje": 51.94
     },
     "alertas_tecnicas_y_riesgos": [
-      "TARIFAS CONFIRMADAS POR DIRECCIÓN (02.01 → 90 €/ml · 02.02 → 4.500 € · 02.03 → 1.280 € · 03.02 → 620 €/ud): Con la tarifa fijada de 90,00 €/ml en la partida 02.01 (16.200,00 €), el escandallo imputa el 100% del material metálico nuevo a fondo perdido (340 m² chapa ciega + 91 postes omega + 360 ml correas = 5.420 € + pozos/portes/MO = 8.990 € coste directo total), eliminando cualquier riesgo de amortización o deterioro en obra. Todo material recuperado al desmontaje a los 9 meses supone valor residual adicional para HAM.",
+      "MODALIDAD Y TARIFAS CONFIRMADAS POR DIRECCIÓN (02.01 → Suministro y montaje en propiedad a 90 €/ml sin desmontaje · 02.02 → 4.500 € · 02.03 → 1.280 € · 03.02 → 620 €/ud): La partida 02.01 se oferta expresamente como suministro y montaje de valla metálica en propiedad (no alquiler) y sin desmontaje ni retirada final. El escandallo imputa el 100% del material nuevo (340 m² chapa ciega + 91 postes omega + 360 ml correas = 5.420 € + pozos/transporte de ida/MO montaje = 8.150 € coste directo total → margen +8.050 € / 49,69%).",
       "TERRENO EN APERTURA DE POZOS (02.01 — 91 POZOS): Valorado para terreno normal excavable con ahoyadora mecánica o martillo eléctrico ligero. En el entorno urbano/histórico del Cuartel de Santiago (Maó) podría existir pavimento de hormigón/asfalto, piedra dura o restos de cimentaciones antiguas; si se requiriera corte de pavimento, compresor pesado o cambio a sistema sobre placas atornilladas/bloques de hormigón prefabricados, se recalculará tras visita de replanteo.",
       "PUERTAS 02.02 (5,00 m) Y 02.03 (1,00 m) — EFECTO VELA EN MENORCA: El proyecto no acota la altura de las puertas; se presupuestan a h=1,80 m coincidente con el vallado 02.01. Al ser de chapa ciega (alta carga de viento/tramontana), la puerta vehicular de 5,00 m (2 hojas de 2,50 m) lleva pilares reforzados 80×80×3 mm empotrados 60 cm en hormigón y doble pasador al suelo.",
       "PARTIDA 03.02 (4 MÁSTILES 100×100×4 mm, h=4,50 m): En barras estándar de 6 m sale 1 mástil por barra (sobran 1,50 m/barra → 24 ml vs 18 ml netos). Pedir a Ferros Puig en barras de 12 m o corte exacto a medida + galvanizado en caliente UNE-EN ISO 1461 (o valorar tubo pregalvanizado 100×100×4 mm con placa soldada y zinc rico en frío si hubiera urgencia de plazo). Se excluyen las 4 zapatas de hormigón (obra civil de MPolo) y el panel del cartel (partida 03.03, no incluida en esta oferta).",
@@ -393,22 +385,22 @@
     ],
     "proveedores_a_confirmar": [
       "Ferros Puig / almacenista estructural: confirmación de precio y plazo de suministro para 18-24 ml de tubo estructural cuadrado SHS 100×100×4 mm S275JRH (en largos de 12 m o cortado a 4,50 m) + galvanizado en caliente UNE-EN ISO 1461 de 4 mástiles con placas 300×300×12 mm puestos en Menorca.",
-      "Proveedor chapa perfilada y perfiles omega (ej. Hiansa / Paneles Navarro / almacén local Menorca): cotización de 340 m² de chapa grecada galvanizada e=0,50-0,60 mm cortada a 1,80 m + 91 postes tipo omega galvanizados L=2,30 m + 360 ml correas ligeras galvanizadas (y consultar disponibilidad de valla ciega prefabricada de alquiler en Menorca como alternativa comparativa)."
+      "Proveedor chapa perfilada y perfiles omega (ej. Hiansa / Paneles Navarro / almacén local Menorca): cotización de 340 m² de chapa grecada galvanizada e=0,50-0,60 mm cortada a 1,80 m + 91 postes tipo omega galvanizados L=2,30 m + 360 ml correas ligeras galvanizadas."
     ]
   },
   "condiciones_cliente": {
     "incluidos": [
-      "Alquiler durante 9 meses de 180,00 ml de valla metálica prefabricada h=1,80 m de chapa ciega galvanizada con soportes tipo omega cada 2 m, apertura de pozos en terreno normal, hormigonado, montaje inicial, desmontaje al finalizar los 9 meses y retirada del vallado.",
+      "Suministro en propiedad y montaje de 180,00 ml de valla metálica prefabricada h=1,80 m de chapa ciega galvanizada con soportes tipo omega cada 2 m, apertura de pozos en terreno excavable normal, hormigonado y montaje completo en obra.",
       "Suministro, fabricación e instalación llave en mano de 1 puerta vehicular abatible de 5,00×1,80 m (2 hojas, postes 80×80×3, cerrojo, pasadores al suelo y candado) y 1 puerta peatonal de 1,00×1,80 m (postes 60×60×2 y cerradura con bombín y llaves).",
       "Suministro, fabricación, galvanizado en caliente (UNE-EN ISO 1461), pernos M16 galvanizados con plantillas y montaje/aplomado de 4 mástiles de tubo 100×100×4 mm (h=4,50 m) con placa de anclaje 300×300×12 mm.",
-      "Transporte hasta pie de obra en Cuartel de Santiago (Maó, Menorca), replanteo conjunto con el contratista, tornillería galvanizada y medios auxiliares ligeros propios."
+      "Transporte de ida hasta pie de obra en Cuartel de Santiago (Maó, Menorca), replanteo conjunto con el contratista, tornillería galvanizada y medios auxiliares ligeros propios."
     ],
     "no_incluidos": [
+      "Desmontaje, retirada o gestión de residuos del vallado perimetral (02.01) una vez finalizada la obra (suministro ofertado en propiedad del cliente, no en alquiler).",
       "Obra civil de cimentación (excavación, ferralla y hormigonado) de las 4 zapatas para los mástiles de carteles de obra (partida 03.02); HAM entregará las plantillas y pernos de anclaje con antelación.",
       "Suministro y colocación de paneles/vinilos de carteles de anuncio de obra (partida 03.03) ni señalización adicional no detallada en las 4 partidas ofertadas.",
       "Picado de roca dura, demolición/reposición de pavimentos asfaltados u hormigonados especiales o desvío de servicios enterrados en la apertura de pozos del vallado (sujeto a replanteo in situ).",
-      "Licencias municipales de ocupación de vía pública, permisos de obra, acometida eléctrica/agua de obra, contenedores de residuos ajenos y seguridad y salud general de obra.",
-      "Prórrogas de alquiler del vallado 02.01 por encima de los 9 meses contratados (facturables aparte a razón de 1,50 €/ml·mes + IVA)."
+      "Licencias municipales de ocupación de vía pública, permisos de obra, acometida eléctrica/agua de obra, contenedores de residuos ajenos y seguridad y salud general de obra."
     ]
   }
 }

@@ -11,7 +11,7 @@ Buenos días,
 En atención a su solicitud para la **Obra Cuartel de Santiago (Maó)**, les adjuntamos nuestro presupuesto **P-2026-0071** correspondiente a las partidas solicitadas del **Capítulo 02 (Vallado Perimetral)** y **Capítulo 03 (Mástiles soporte de carteles de obra)**:
 
 ### Resumen Económico por Partida:
-- **02.01 — Alquiler durante 9 meses de valla metálica prefabricada h=1,80 m** con chapa ciega y soportes tipo omega cada 2 m, inc. apertura de pozos, montaje y desmontaje (`180,00 ml × 90,00 €/ml`): **16.200,00 €**
+- **02.01 — Suministro y montaje de valla metálica prefabricada h=1,80 m** con chapa ciega y soportes tipo omega cada 2 m, inc. apertura de pozos y montaje en obra, sin desmontaje (`180,00 ml × 90,00 €/ml`): **16.200,00 €**
 - **02.02 — Puerta de acceso de vehículos de 5,00 m** (2 hojas × 2,50×1,80 m), chapa ciega galvanizada sobre bastidor metálico, postes, pasadores, cerrojo y candado (`1,00 Ud × 4.500,00 €`): **4.500,00 €**
 - **02.03 — Puerta peatonal de 1,00 m** (1,00×1,80 m), chapa ciega galvanizada sobre bastidor metálico, postes y cerradura (`1,00 Ud × 1.280,00 €`): **1.280,00 €**
 - **03.02 — Mástil de tubo de acero galvanizado en caliente 100×100×4 mm, h=4,50 m**, con placa de anclaje 300×300×12 mm y pernos M16 galvanizados (`4,00 Ud × 620,00 €/ud`): **2.480,00 €**
@@ -21,7 +21,7 @@ En atención a su solicitud para la **Obra Cuartel de Santiago (Maó)**, les adj
 **Total Presupuesto (I.V.A. incluido):** **29.596,60 €**
 
 ### Observaciones importantes:
-1. **Modalidad vallado 02.01 (Alquiler 9 meses):** El precio ofertado de 90,00 €/ml corresponde al alquiler durante 9 meses con apertura de pozos en terreno excavable normal, hormigonado, montaje completo y desmontaje/retirada final por nuestra parte (prórroga a partir del 10.º mes: 1,50 €/ml·mes + IVA).
+1. **Partida 02.01 (Suministro en propiedad, sin desmontaje):** La partida del vallado perimetral se oferta como **suministro de valla metálica en propiedad y montaje** (no en modalidad de alquiler), incluyendo apertura de pozos en terreno excavable normal, hormigonado y colocación completa, sin incluir desmontaje ni retirada final.
 2. **Mástiles 03.02:** Entregamos con antelación las plantillas de replanteo y los 16 pernos M16 galvanizados para su colocación en las zapatas de obra civil que ejecuten en obra. No incluye los paneles de los carteles (03.03); si desean que los incorporemos, consúltennos.
 
 Quedamos a su entera disposición para visitar el emplazamiento, replantear el trazado del vallado o ajustar cualquier detalle.

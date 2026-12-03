@@ -213,7 +213,7 @@ def create_excel():
     ws1[f"A{curr_row}"].font = font_sec
     curr_row += 1
     notas_cli = [
-        "1. Partida 02.01 (Alquiler 9 meses de vallado ciego h=1,80 m): El precio de 90,00 €/ml incluye el suministro de valla metálica prefabricada con chapa ciega galvanizada y soportes tipo omega c/2 m, apertura de pozos en terreno excavable normal, hormigonado, montaje completo, desmontaje a los 9 meses y retirada del material. Prórroga mensual a partir del 10.º mes: 1,50 €/ml·mes + IVA.",
+        "1. Partida 02.01 (Suministro y montaje de valla metálica h=1,80 m): Ofertada como suministro en propiedad del cliente (no en alquiler) con chapa ciega galvanizada y soportes tipo omega c/2 m, apertura de pozos en terreno excavable normal, hormigonado y montaje completo en obra. No incluye desmontaje ni retirada posterior.",
         "2. Partidas 02.02 y 02.03 (Puertas de acceso): Presupuestadas a 1,80 m de altura (alineadas con el vallado), íntegramente en acero galvanizado con postes reforzados empotrados en hormigón, herrajes de exterior, cerrojo + candado (vehicular 5,00 m) y cerradura con bombín y 3 llaves (peatonal 1,00 m).",
         "3. Partida 03.02 (4 Mástiles 100×100×4 mm, h=4,50 m): Acero S275JRH galvanizado en caliente (UNE-EN ISO 1461) con placas base 300×300×12 mm, tapas superiores estancas y 16 pernos M16 galvanizados con plantillas de replanteo. Obra civil de las 4 zapatas de hormigón y panel del cartel (03.03) no incluidos.",
         "4. Ambiente Menorca y acabados: Solución completa en acero galvanizado apta para intemperie en Menorca. No se presupuesta pintura al horno; cualquier acabado opcional en RAL se ejecutaría mediante imprimación epoxi + esmalte poliuretano 2C de exterior.",
@@ -365,7 +365,7 @@ def create_excel():
     ws2[f"A{curr_row}"].font = font_sec
     curr_row += 1
 
-    headers_mo = ["Partida", "Operación de Taller / Montaje y Desmontaje en Obra", "Tipo", "Horas", "Tarifa (€/h)", "Coste Total (€)"]
+    headers_mo = ["Partida", "Operación de Taller / Montaje en Obra", "Tipo", "Horas", "Tarifa (€/h)", "Coste Total (€)"]
     for idx, h in enumerate(headers_mo, 1):
         cell = ws2.cell(row=curr_row, column=idx, value=h)
         cell.font = font_header
@@ -457,10 +457,10 @@ def create_excel():
 
     # Bloque nota tarifas confirmadas
     curr_row += 2
-    ws2[f"A{curr_row}"] = "NOTA ESTRATÉGICA PARTIDA 02.01 (100% MATERIAL NUEVO CUBIERTO A 90,00 €/ML):"
+    ws2[f"A{curr_row}"] = "NOTA ESTRATÉGICA PARTIDA 02.01 (SUMINISTRO Y MONTAJE EN PROPIEDAD A 90,00 €/ML, SIN DESMONTAJE):"
     ws2[f"A{curr_row}"].font = font_sub
     curr_row += 1
-    ws2[f"A{curr_row}"] = "Con las tarifas confirmadas (02.01: 90,00 €/ml · 02.02: 4.500,00 € · 02.03: 1.280,00 € · 03.02: 620,00 €/ud), el escandallo imputa el 100% del material nuevo del vallado a fondo perdido (coste directo 8.990 € en 02.01 → 49,94 €/ml), asegurando un margen bruto global de +11.865,00 € (48,51% s/venta) más el valor residual del material recuperado al desmontaje."
+    ws2[f"A{curr_row}"] = "Con las tarifas confirmadas (02.01: 90,00 €/ml suministro y montaje sin desmontaje · 02.02: 4.500,00 € · 02.03: 1.280,00 € · 03.02: 620,00 €/ud), el escandallo imputa el 100% del material nuevo del vallado y únicamente el transporte de ida + MO de montaje (coste directo 8.150 € en 02.01 → 45,28 €/ml), obteniendo un margen bruto global de +12.705,00 € (51,94% s/venta)."
     ws2.merge_cells(f"A{curr_row}:J{curr_row}")
     ws2[f"A{curr_row}"].font = font_reg
     ws2[f"A{curr_row}"].fill = fill_warn
@@ -578,7 +578,7 @@ def create_cliente_html():
 
   <h1>PRESUPUESTO {p['codigo']} — VALLADO PERIMETRAL, PUERTAS DE ACCESO Y MÁSTILES · OBRA CUARTEL DE SANTIAGO (MAÓ)</h1>
   <div class="banner-def">
-    <strong>ALCANCE:</strong> Ejecución llave en mano de las partidas metálicas solicitadas para la <strong>Obra Cuartel de Santiago (Maó, Menorca)</strong>: alquiler durante 9 meses de vallado perimetral ciego h=1,80 m con montaje y desmontaje (<strong>02.01</strong>), puerta vehicular 5,00 m de 2 hojas (<strong>02.02</strong>), puerta peatonal 1,00 m (<strong>02.03</strong>) y 4 mástiles de acero galvanizado en caliente 100×100×4 mm h=4,50 m con placa de anclaje y pernos (<strong>03.02</strong>).
+    <strong>ALCANCE:</strong> Ejecución llave en mano de las partidas metálicas solicitadas para la <strong>Obra Cuartel de Santiago (Maó, Menorca)</strong>: suministro y montaje de valla metálica prefabricada h=1,80 m de chapa ciega con soportes omega (<strong>02.01</strong>), puerta vehicular 5,00 m de 2 hojas (<strong>02.02</strong>), puerta peatonal 1,00 m (<strong>02.03</strong>) y 4 mástiles de acero galvanizado en caliente 100×100×4 mm h=4,50 m con placa de anclaje y pernos (<strong>03.02</strong>).
   </div>
 
   <table class="meta">
@@ -628,7 +628,7 @@ def create_cliente_html():
   <div class="bottom-grid">
     <div class="opt-box">
       <h4>Observaciones Técnicas y Condiciones de Suministro</h4>
-      <strong>1. Modalidad partida 02.01 (Alquiler 9 meses):</strong> Incluye suministro de valla metálica prefabricada h=1,80 m con chapa ciega galvanizada y soportes omega c/2 m, apertura de pozos en terreno excavable normal, hormigonado, montaje inicial, desmontaje a los 9 meses y retirada del material metálico. Prórroga mensual desde el 10.º mes: <strong>1,50 €/ml·mes + IVA</strong>.<br>
+      <strong>1. Modalidad partida 02.01 (Suministro y montaje en propiedad):</strong> Se oferta expresamente como <strong>suministro de valla metálica</strong> (no alquiler), incluyendo chapa ciega galvanizada h=1,80 m, soportes tipo omega c/2 m, correas horizontales, apertura de pozos en terreno excavable normal, hormigonado y montaje completo en obra. <strong>No incluye desmontaje ni retirada posterior.</strong><br>
       <strong>2. Puertas 02.02 y 02.03:</strong> Dimensionadas a h=1,80 m coincidente con el vallado, con postes reforzados en hormigón frente a cargas de viento (efecto vela en Menorca) y herrajes completos.<br>
       <strong>3. Mástiles 03.02 y protección corrosión:</strong> Galvanizado en caliente por inmersión (UNE-EN ISO 1461) y pernos M16 galvanizados aptos para intemperie en Menorca. Entregamos plantillas y pernos previamente para su embebido en zapatas de obra civil.
     </div>
@@ -890,12 +890,12 @@ def create_interno_html():
 
   <div class="page-break"></div>
 
-  <h2>3. Mano de Obra Directa (Taller 30,00 €/h · Montaje/Desmontaje Maó 35,00 €/h)</h2>
+  <h2>3. Mano de Obra Directa (Taller 30,00 €/h · Montaje Obra Maó 35,00 €/h)</h2>
   <table class="data">
     <thead>
       <tr>
         <th class="center" style="width:9%">Partida</th>
-        <th style="width:55%">Operación de Fabricación en Taller / Montaje y Desmontaje en Obra</th>
+        <th style="width:55%">Operación de Fabricación en Taller / Montaje en Obra</th>
         <th class="center" style="width:8%">Tipo</th>
         <th class="right" style="width:9%">Horas</th>
         <th class="right" style="width:9%">Tarifa</th>
@@ -993,7 +993,7 @@ def create_readme():
 ## Escandallo Interno y Rentabilidad (Uso Confidencial)
 - **Materiales (100% nuevo), Galvanizado en Caliente, Herrajes, Hormigón Pozos y Portes:** {eur(tot_e['coste_materiales_logistica'])}
 - **Mano de Obra Taller ({num(tot_e['horas_taller'])} h a 30,00 €/h):** {eur(tot_e['coste_mo_taller'])}
-- **Mano de Obra Montaje/Desmontaje Maó ({num(tot_e['horas_montaje'])} h a 35,00 €/h):** {eur(tot_e['coste_mo_montaje'])}
+- **Mano de Obra Montaje Maó ({num(tot_e['horas_montaje'])} h a 35,00 €/h):** {eur(tot_e['coste_mo_montaje'])}
 - **Coste Directo Total:** **{eur(tot_e['coste_directo_total'])}**
 - **Base Imponible Venta:** **{eur(tot_e['precio_venta_total'])}**
 - **Beneficio Bruto:** **+{eur(tot_e['margen_bruto_euros'])}** (**{num(tot_e['margen_bruto_porcentaje'])}%** s/venta)
@@ -1001,7 +1001,7 @@ def create_readme():
 ---
 
 ## Alertas Técnicas Clave
-1. **Partida 02.01 (Alquiler 9 meses a 90,00 €/ml):** Cubre el 100% del material metálico nuevo a fondo perdido (`340 m²` chapa ciega + 91 postes omega + correas + pozos + montaje + desmontaje). Prórroga mensual a partir del 10.º mes: `1,50 €/ml·mes + IVA`.
+1. **Partida 02.01 (Suministro y montaje en propiedad a 90,00 €/ml, sin desmontaje):** Ofertada como suministro de valla metálica nueva (`340 m²` chapa ciega + 91 postes omega + correas + pozos + montaje), excluyendo expresamente desmontaje y retirada posterior.
 2. **Partidas 02.02 y 02.03 (Puertas vehicular 5,00 m a 4.500 € y peatonal 1,00 m a 1.280 €):** Dimensionadas a `h=1,80 m` en acero galvanizado con postes reforzados en hormigón (efecto vela en Menorca).
 3. **Partida 03.02 (4 Mástiles 100×100×4 mm, h=4,50 m a 620 €/ud):** Acero S275JRH galvanizado en caliente UNE-EN ISO 1461 con placa base `300×300×12 mm` y 4 pernos M16 galvanizados/ud. Excluye obra civil de zapatas y panel del cartel (`03.03`).
 
@@ -1046,7 +1046,7 @@ Buenos días,
 En atención a su solicitud para la **Obra Cuartel de Santiago (Maó)**, les adjuntamos nuestro presupuesto **{p['codigo']}** correspondiente a las partidas solicitadas del **Capítulo 02 (Vallado Perimetral)** y **Capítulo 03 (Mástiles soporte de carteles de obra)**:
 
 ### Resumen Económico por Partida:
-- **02.01 — Alquiler durante 9 meses de valla metálica prefabricada h=1,80 m** con chapa ciega y soportes tipo omega cada 2 m, inc. apertura de pozos, montaje y desmontaje (`180,00 ml × 90,00 €/ml`): **16.200,00 €**
+- **02.01 — Suministro y montaje de valla metálica prefabricada h=1,80 m** con chapa ciega y soportes tipo omega cada 2 m, inc. apertura de pozos y montaje en obra, sin desmontaje (`180,00 ml × 90,00 €/ml`): **16.200,00 €**
 - **02.02 — Puerta de acceso de vehículos de 5,00 m** (2 hojas × 2,50×1,80 m), chapa ciega galvanizada sobre bastidor metálico, postes, pasadores, cerrojo y candado (`1,00 Ud × 4.500,00 €`): **4.500,00 €**
 - **02.03 — Puerta peatonal de 1,00 m** (1,00×1,80 m), chapa ciega galvanizada sobre bastidor metálico, postes y cerradura (`1,00 Ud × 1.280,00 €`): **1.280,00 €**
 - **03.02 — Mástil de tubo de acero galvanizado en caliente 100×100×4 mm, h=4,50 m**, con placa de anclaje 300×300×12 mm y pernos M16 galvanizados (`4,00 Ud × 620,00 €/ud`): **2.480,00 €**
@@ -1056,7 +1056,7 @@ En atención a su solicitud para la **Obra Cuartel de Santiago (Maó)**, les adj
 **Total Presupuesto (I.V.A. incluido):** **{eur(t['total_presupuesto'])}**
 
 ### Observaciones importantes:
-1. **Modalidad vallado 02.01 (Alquiler 9 meses):** El precio ofertado de 90,00 €/ml corresponde al alquiler durante 9 meses con apertura de pozos en terreno excavable normal, hormigonado, montaje completo y desmontaje/retirada final por nuestra parte (prórroga a partir del 10.º mes: 1,50 €/ml·mes + IVA).
+1. **Partida 02.01 (Suministro en propiedad, sin desmontaje):** La partida del vallado perimetral se oferta como **suministro de valla metálica en propiedad y montaje** (no en modalidad de alquiler), incluyendo apertura de pozos en terreno excavable normal, hormigonado y colocación completa, sin incluir desmontaje ni retirada final.
 2. **Mástiles 03.02:** Entregamos con antelación las plantillas de replanteo y los 16 pernos M16 galvanizados para su colocación en las zapatas de obra civil que ejecuten en obra. No incluye los paneles de los carteles (03.03); si desean que los incorporemos, consúltennos.
 
 Quedamos a su entera disposición para visitar el emplazamiento, replantear el trazado del vallado o ajustar cualquier detalle.
