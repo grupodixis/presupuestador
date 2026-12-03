@@ -14,30 +14,30 @@
 
 | Nº | Código | Concepto | Medición | Ud. | Precio (€) | Importe (€) |
 |:--:|:--:|---|--:|:--:|--:|--:|
-| 01 | 02.01 | Alquiler durante 9 meses de valla metálica prefabricada h=1,80 m con chapa ciega y soportes tipo omega cada 2 m | 180,00 | ml | 48,00 € | 8.640,00 € |
-| 02 | 02.02 | Puerta de acceso de vehículos de 5,00 m, dos hojas, de chapa ciega sobre bastidor metálico, con cerrojo y candado | 1,00 | Ud | 1.950,00 € | 1.950,00 € |
-| 03 | 02.03 | Puerta peatonal de 1,00 m de chapa ciega sobre bastidor, con cerradura | 1,00 | Ud | 850,00 € | 850,00 € |
+| 01 | 02.01 | Alquiler durante 9 meses de valla metálica prefabricada h=1,80 m con chapa ciega y soportes tipo omega cada 2 m | 180,00 | ml | 90,00 € | 16.200,00 € |
+| 02 | 02.02 | Puerta de acceso de vehículos de 5,00 m, dos hojas, de chapa ciega sobre bastidor metálico, con cerrojo y candado | 1,00 | Ud | 4.500,00 € | 4.500,00 € |
+| 03 | 02.03 | Puerta peatonal de 1,00 m de chapa ciega sobre bastidor, con cerradura | 1,00 | Ud | 1.280,00 € | 1.280,00 € |
 | 04 | 03.02 | Mástil de tubo de acero galvanizado 100×100×4 mm, h=4,50 m, con placa de anclaje y pernos | 4,00 | Ud | 620,00 € | 2.480,00 € |
-| | | **BASE IMPONIBLE TOTAL:** | | | | **13.920,00 €** |
-| | | **I.V.A. (21%):** | | | | **2.923,20 €** |
-| | | **TOTAL PRESUPUESTO (I.V.A. Inc.):** | | | | **16.843,20 €** |
+| | | **BASE IMPONIBLE TOTAL:** | | | | **24.460,00 €** |
+| | | **I.V.A. (21%):** | | | | **5.136,60 €** |
+| | | **TOTAL PRESUPUESTO (I.V.A. Inc.):** | | | | **29.596,60 €** |
 
 ---
 
 ## Escandallo Interno y Rentabilidad (Uso Confidencial)
-- **Materiales, Amortización Vallado, Galvanizado en Caliente, Herrajes, Hormigón Pozos y Portes:** 5.565,00 €
+- **Materiales (100% nuevo), Galvanizado en Caliente, Herrajes, Hormigón Pozos y Portes:** 8.275,00 €
 - **Mano de Obra Taller (32,00 h a 30,00 €/h):** 960,00 €
 - **Mano de Obra Montaje/Desmontaje Maó (96,00 h a 35,00 €/h):** 3.360,00 €
-- **Coste Directo Total:** **9.885,00 €**
-- **Base Imponible Venta:** **13.920,00 €**
-- **Beneficio Bruto:** **+4.035,00 €** (**28,99%** s/venta)
+- **Coste Directo Total:** **12.595,00 €**
+- **Base Imponible Venta:** **24.460,00 €**
+- **Beneficio Bruto:** **+11.865,00 €** (**48,51%** s/venta)
 
 ---
 
 ## Alertas Técnicas Clave
-1. **Partida 02.01 (Alquiler 9 meses vs. Compra):** Presupuestado a `48,00 €/ml` en modalidad alquiler 9 meses (amortización 50% del acero recuperable por HAM al desmontaje). Prórroga mensual a partir del 10.º mes: `1,50 €/ml·mes + IVA`. Opción compra definitiva para el cliente (sin recuperación): `+16,00 €/ml` (`64,00 €/ml` → `11.520,00 € + IVA`).
-2. **Partidas 02.02 y 02.03 (Puertas vehicular 5,00 m y peatonal 1,00 m):** Dimensionadas a `h=1,80 m` en acero galvanizado con postes reforzados en hormigón (efecto vela en Menorca).
-3. **Partida 03.02 (4 Mástiles 100×100×4 mm, h=4,50 m):** Acero S275JRH galvanizado en caliente UNE-EN ISO 1461 con placa base `300×300×12 mm` y 4 pernos M16 galvanizados/ud. Excluye obra civil de zapatas y panel del cartel (`03.03`).
+1. **Partida 02.01 (Alquiler 9 meses a 90,00 €/ml):** Cubre el 100% del material metálico nuevo a fondo perdido (`340 m²` chapa ciega + 91 postes omega + correas + pozos + montaje + desmontaje). Prórroga mensual a partir del 10.º mes: `1,50 €/ml·mes + IVA`.
+2. **Partidas 02.02 y 02.03 (Puertas vehicular 5,00 m a 4.500 € y peatonal 1,00 m a 1.280 €):** Dimensionadas a `h=1,80 m` en acero galvanizado con postes reforzados en hormigón (efecto vela en Menorca).
+3. **Partida 03.02 (4 Mástiles 100×100×4 mm, h=4,50 m a 620 €/ud):** Acero S275JRH galvanizado en caliente UNE-EN ISO 1461 con placa base `300×300×12 mm` y 4 pernos M16 galvanizados/ud. Excluye obra civil de zapatas y panel del cartel (`03.03`).
 
 ---
 
