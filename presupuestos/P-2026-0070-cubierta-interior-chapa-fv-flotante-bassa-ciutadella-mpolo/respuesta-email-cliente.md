@@ -11,19 +11,20 @@ Buenos días Gabriela,
 En respuesta a su correo y tras revisar los planos de la caseta de inversores y baterías (**Planos 08A y 08B**) junto con las mediciones del **Subcapítulo 2.5.1.2.- Cubierta interior de chapa** (*Instal·lació FV Flotant Bassa Ciutadella*, Exp. IP 245.03), le adjuntamos nuestro presupuesto **P-2026-0070** llave en mano (suministro, fabricación, galvanizado en caliente, transporte a Ciutadella y montaje en obra).
 
 ### Resumen Económico por Partida (Subcapítulo 2.5.1.2):
-- **2.5.1.2.1 — Pilares con uniones atornilladas** (S275J0H galv. caliente, placas y anclajes · 1.246,40 kg × 9,80 €/kg): **12.214,72 €**
+- **2.5.1.2.1 — Pilares con uniones atornilladas** (S275J0H galv. caliente, placas y pernos galv. · 1.246,40 kg × 9,50 €/kg): **11.840,80 €**
 - **2.5.1.2.2 — Estructura metálica ligera autoportante cubierta central** (S235JRC galv., 7 kg/m² · 103,20 m² × 62,00 €/m²): **6.398,40 €**
-- **2.5.1.2.3 — Estructura metálica ligera autoportante cubierta perimetral s/muro** (S235JRC galv. · 12,24 m² × 132,00 €/m²): **1.615,68 €**
+- **2.5.1.2.3 — Estructura metálica ligera autoportante cubierta perimetral s/muro** (S235JRC galv. · 12,24 m² × 128,00 €/m²): **1.566,72 €**
 - **2.5.1.2.4 — Cubierta plana autoportante chapa grecada galv. prelacada blanca e=1,00 mm h=200 mm** (115,44 m² × 90,00 €/m²): **10.389,60 €**
-- **2.5.1.2.5 — Plancha metálica aislamiento inversores e=0,6 mm mate s/omegas galv. 85 mm** (16,00 m² × 122,00 €/m²): **1.952,00 €**
+- **2.5.1.2.5 — Plancha metálica aislamiento inversores e=0,6 mm mate s/omegas galv. 85 mm** (16,00 m² × 120,00 €/m²): **1.920,00 €**
 
-**Base Imponible Total:** **32.570,40 €**  
-**I.V.A. (21%):** 6.839,78 €  
-**Total Presupuesto (I.V.A. incluido):** **39.410,18 €**
+**Base Imponible Total:** **32.115,52 €**  
+**I.V.A. (21%):** 6.744,26 €  
+**Total Presupuesto (I.V.A. incluido):** **38.859,78 €**
 
-### Dos observaciones técnicas importantes tras estudiar el Plano 08A:
-1. **Partida 2.5.1.2.5 (Separadores metálicos inversor-batería):** Hemos presupuestado los **16,00 m²** que constan en el estado de mediciones del proyecto. No obstante, en la Vista B-B' del Plano 08A se indica *"Plancha metálica 1,00×1,65 m para separación física inversor-batería"*, lo que para los 16 inversores supondría **26,40 m²** reales. Conforme al criterio de medición de obra del proyecto, se liquidará la superficie finalmente ejecutada al precio unitario ofertado (122,00 €/m²).
-2. **Partida 2.5.1.2.4 (Perfil autoportante h=200 mm, e=1,00 mm):** Está valorada estrictamente con el perfil autoportante de 200 mm de canto indicado en proyecto (material fabricado bajo pedido con plazo aprox. de 3-4 semanas). Si la Dirección Facultativa autorizara sustituirlo por chapa grecada estándar de 42/52 mm (ya que apoya sobre las correas de la partida 2.5.1.2.2 con luces reducidas), podríamos presentarles una alternativa más económica y ágil en plazo.
+### Observaciones técnicas importantes tras estudiar el Plano 08A:
+1. **Tornillería y anclajes:** La totalidad de la tornillería (estructural, autoperforantes con arandela EPDM y fijación de planchas) y anclajes a solera y muros se presupuestan íntegramente en **acero galvanizado**.
+2. **Partida 2.5.1.2.5 (Separadores metálicos inversor-batería):** Hemos presupuestado los **16,00 m²** que constan en el estado de mediciones del proyecto. No obstante, en la Vista B-B' del Plano 08A se indica *"Plancha metálica 1,00×1,65 m para separación física inversor-batería"*, lo que para los 16 inversores supondría **26,40 m²** reales. Conforme al criterio de medición de obra del proyecto, se liquidará la superficie finalmente ejecutada al precio unitario ofertado (120,00 €/m²).
+3. **Partida 2.5.1.2.4 (Perfil autoportante h=200 mm, e=1,00 mm):** Está valorada estrictamente con el perfil autoportante de 200 mm de canto indicado en proyecto (material fabricado bajo pedido con plazo aprox. de 3-4 semanas). Si la Dirección Facultativa autorizara sustituirlo por chapa grecada estándar de 42/52 mm (ya que apoya sobre las correas de la partida 2.5.1.2.2 con luces reducidas), podríamos presentarles una alternativa más económica y ágil en plazo.
 
 Quedamos a su entera disposición para comentar cualquier detalle técnico o ajustar la oferta según las necesidades de la licitación/obra.
 

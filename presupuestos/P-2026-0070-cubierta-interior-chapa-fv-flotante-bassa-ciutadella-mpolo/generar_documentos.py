@@ -216,7 +216,7 @@ def create_excel():
         "1. Alcance: Suministro completo, fabricación, galvanizado en caliente (2.5.1.2.1), transporte a Menorca/Ciutadella y montaje llave en mano del Subcapítulo 2.5.1.2 (Planos 08A y 08B).",
         "2. Nota medición partida 2.5.1.2.5: Se presupuesta la medición oficial de proyecto (16,00 m²). En el Plano 08A (Vista B-B') las 16 planchas de separación inversor-batería se acotan de 1,00×1,65 m (26,40 m²); la medición final se certificará según superficie realmente ejecutada al precio unitario ofertado.",
         "3. Nota perfil cubierta partida 2.5.1.2.4: Valorado conforme a proyecto en chapa grecada autoportante galv. prelacada blanca e=1,00 mm, h=200 mm, ancho 910 mm (material bajo pedido a fábrica peninsular). Disponible alternativa técnica optimizada previa aprobación de D.F.",
-        "4. Ambiente Menorca: Galvanizado en caliente UNE-EN ISO 1461 en pilares, conformado galvanizado en estructura de cubierta, chapa prelacada y anclajes/tornillería inoxidables adecuados a ambiente insular.",
+        "4. Ambiente Menorca y tornillería: Estructura íntegramente galvanizada en caliente (UNE-EN ISO 1461) / conformado galvanizado / chapa prelacada, con la totalidad de la tornillería y anclajes en acero galvanizado (sin par galvánico).",
         "5. Exclusiones: Obra civil (soleras, bancadas, muros de bloque, zunchos, falsa cubierta de teja), puntos singulares/remates de cubierta, instalación eléctrica/fijación de inversores y baterías, ensayos externos y licencias.",
         f"6. Validez: {p['validez_dias']} días naturales · Forma de pago: {p['forma_pago']}."
     ]
@@ -314,7 +314,7 @@ def create_excel():
     ws_m[f"A{rm}"] = "ALERTA TÉCNICA DE MEDICIÓN (PLANO 08A — VISTA B-B'):"
     ws_m[f"A{rm}"].font = font_sub
     rm += 1
-    ws_m[f"A{rm}"] = "En el Plano 08A (Vista B-B') se indica: 'Plancha metálica 1,00×1,65 m para separación física inversor-batería'. Para los 16 inversores instalados en la caseta, esto supone 16 × 1,65 m² = 26,40 m² reales frente a los 16,00 m² que figuran en las mediciones de proyecto (+10,40 m²). Si se ejecutaran 26,40 m² al precio unitario de 122,00 €/m², dicha partida sumaría 3.220,80 € + IVA (+1.268,80 € + IVA)."
+    ws_m[f"A{rm}"] = "En el Plano 08A (Vista B-B') se indica: 'Plancha metálica 1,00×1,65 m para separación física inversor-batería'. Para los 16 inversores instalados en la caseta, esto supone 16 × 1,65 m² = 26,40 m² reales frente a los 16,00 m² que figuran en las mediciones de proyecto (+10,40 m²). Si se ejecutaran 26,40 m² al precio unitario de 120,00 €/m², dicha partida sumaría 3.168,00 € + IVA (+1.248,00 € + IVA)."
     ws_m.merge_cells(f"A{rm}:I{rm}")
     ws_m[f"A{rm}"].font = font_reg
     ws_m[f"A{rm}"].fill = fill_warn
@@ -707,9 +707,9 @@ def create_cliente_html():
   <div class="bottom-grid">
     <div class="opt-box">
       <h4>Observaciones Técnicas de Medición y Suministro (Planos 08A / 08B)</h4>
-      <strong>1. Criterio de medición partida 2.5.1.2.5:</strong> Ofertada conforme a la medición oficial de proyecto (<strong>16,00 m²</strong>). En el Plano 08A (Vista B-B') se acotan 16 planchas de separación inversor-batería de <strong>1,00×1,65 m (26,40 m²)</strong>; en obra se certificará la superficie realmente ejecutada al precio unitario ofertado (122,00 €/m²).<br>
+      <strong>1. Criterio de medición partida 2.5.1.2.5:</strong> Ofertada conforme a la medición oficial de proyecto (<strong>16,00 m²</strong>). En el Plano 08A (Vista B-B') se acotan 16 planchas de separación inversor-batería de <strong>1,00×1,65 m (26,40 m²)</strong>; en obra se certificará la superficie realmente ejecutada al precio unitario ofertado (120,00 €/m²).<br>
       <strong>2. Perfil cubierta partida 2.5.1.2.4:</strong> Presupuestado estrictamente según proyecto (chapa grecada autoportante h=200 mm, e=1,00 mm, ancho 910 mm, prelacada blanca, fabricación bajo pedido). Si la D.F. aprobara chapa grecada estándar 42/52 mm sobre las correas previstas, podemos emitir alternativa optimizada en plazo y coste.<br>
-      <strong>3. Ambiente marino Menorca:</strong> Solución íntegramente galvanizada en caliente / prelacada con tornillería y anclajes inoxidables aptos para alta corrosión insular.
+      <strong>3. Tornillería y acabado galvanizado:</strong> Solución íntegramente galvanizada en caliente / conformado galvanizado / chapa prelacada, con la totalidad de la tornillería y anclajes en acero galvanizado (no inoxidable).
     </div>
     <table class="totals">
       <tr class="base-row">
@@ -1083,7 +1083,7 @@ def create_readme():
 ---
 
 ## Alertas Técnicas Clave Detectadas en Planos 08A / 08B
-1. **Partida 2.5.1.2.5 (16,00 m² vs 26,40 m²):** El Plano 08A (Vista B-B') acota 16 planchas de separación inversor-batería de `1,00 × 1,65 m = 26,40 m²`, frente a los `16,00 m²` medidos en proyecto. Ofertado sobre 16,00 m² oficiales (122,00 €/m²), certificable por superficie real ejecutada.
+1. **Partida 2.5.1.2.5 (16,00 m² vs 26,40 m²):** El Plano 08A (Vista B-B') acota 16 planchas de separación inversor-batería de `1,00 × 1,65 m = 26,40 m²`, frente a los `16,00 m²` medidos en proyecto. Ofertado sobre 16,00 m² oficiales (120,00 €/m²), certificable por superficie real ejecutada. Toda la tornillería y anclajes del presupuesto son en acero galvanizado.
 2. **Partida 2.5.1.2.4 (Perfil autoportante h=200 mm e=1,00 mm):** Material especial de gran canto bajo pedido a fábrica peninsular; validar plazo/precio real con fabricante (y valorar alternativa chapa grecada estándar 42/52 mm si la D.F. lo autorizase).
 3. **Partida 2.5.1.2.1 (Galvanizado en caliente + pesaje en báscula):** 72 piezas (40 pilares cubierta + 32 soportes inversores) con placas base y 288 anclajes a hormigón; confirmar cotización de galvanizado en caliente UNE-EN ISO 1461 en península.
 
@@ -1128,19 +1128,20 @@ Buenos días Gabriela,
 En respuesta a su correo y tras revisar los planos de la caseta de inversores y baterías (**Planos 08A y 08B**) junto con las mediciones del **Subcapítulo 2.5.1.2.- Cubierta interior de chapa** (*Instal·lació FV Flotant Bassa Ciutadella*, Exp. IP 245.03), le adjuntamos nuestro presupuesto **{p['codigo']}** llave en mano (suministro, fabricación, galvanizado en caliente, transporte a Ciutadella y montaje en obra).
 
 ### Resumen Económico por Partida (Subcapítulo 2.5.1.2):
-- **2.5.1.2.1 — Pilares con uniones atornilladas** (S275J0H galv. caliente, placas y anclajes · 1.246,40 kg × 9,80 €/kg): **12.214,72 €**
+- **2.5.1.2.1 — Pilares con uniones atornilladas** (S275J0H galv. caliente, placas y pernos galv. · 1.246,40 kg × 9,50 €/kg): **11.840,80 €**
 - **2.5.1.2.2 — Estructura metálica ligera autoportante cubierta central** (S235JRC galv., 7 kg/m² · 103,20 m² × 62,00 €/m²): **6.398,40 €**
-- **2.5.1.2.3 — Estructura metálica ligera autoportante cubierta perimetral s/muro** (S235JRC galv. · 12,24 m² × 132,00 €/m²): **1.615,68 €**
+- **2.5.1.2.3 — Estructura metálica ligera autoportante cubierta perimetral s/muro** (S235JRC galv. · 12,24 m² × 128,00 €/m²): **1.566,72 €**
 - **2.5.1.2.4 — Cubierta plana autoportante chapa grecada galv. prelacada blanca e=1,00 mm h=200 mm** (115,44 m² × 90,00 €/m²): **10.389,60 €**
-- **2.5.1.2.5 — Plancha metálica aislamiento inversores e=0,6 mm mate s/omegas galv. 85 mm** (16,00 m² × 122,00 €/m²): **1.952,00 €**
+- **2.5.1.2.5 — Plancha metálica aislamiento inversores e=0,6 mm mate s/omegas galv. 85 mm** (16,00 m² × 120,00 €/m²): **1.920,00 €**
 
 **Base Imponible Total:** **{eur(t['base_imponible'])}**  
 **I.V.A. (21%):** {eur(t['iva_importe'])}  
 **Total Presupuesto (I.V.A. incluido):** **{eur(t['total_presupuesto'])}**
 
-### Dos observaciones técnicas importantes tras estudiar el Plano 08A:
-1. **Partida 2.5.1.2.5 (Separadores metálicos inversor-batería):** Hemos presupuestado los **16,00 m²** que constan en el estado de mediciones del proyecto. No obstante, en la Vista B-B' del Plano 08A se indica *"Plancha metálica 1,00×1,65 m para separación física inversor-batería"*, lo que para los 16 inversores supondría **26,40 m²** reales. Conforme al criterio de medición de obra del proyecto, se liquidará la superficie finalmente ejecutada al precio unitario ofertado (122,00 €/m²).
-2. **Partida 2.5.1.2.4 (Perfil autoportante h=200 mm, e=1,00 mm):** Está valorada estrictamente con el perfil autoportante de 200 mm de canto indicado en proyecto (material fabricado bajo pedido con plazo aprox. de 3-4 semanas). Si la Dirección Facultativa autorizara sustituirlo por chapa grecada estándar de 42/52 mm (ya que apoya sobre las correas de la partida 2.5.1.2.2 con luces reducidas), podríamos presentarles una alternativa más económica y ágil en plazo.
+### Observaciones técnicas importantes tras estudiar el Plano 08A:
+1. **Tornillería y anclajes:** La totalidad de la tornillería (estructural, autoperforantes con arandela EPDM y fijación de planchas) y anclajes a solera y muros se presupuestan íntegramente en **acero galvanizado**.
+2. **Partida 2.5.1.2.5 (Separadores metálicos inversor-batería):** Hemos presupuestado los **16,00 m²** que constan en el estado de mediciones del proyecto. No obstante, en la Vista B-B' del Plano 08A se indica *"Plancha metálica 1,00×1,65 m para separación física inversor-batería"*, lo que para los 16 inversores supondría **26,40 m²** reales. Conforme al criterio de medición de obra del proyecto, se liquidará la superficie finalmente ejecutada al precio unitario ofertado (120,00 €/m²).
+3. **Partida 2.5.1.2.4 (Perfil autoportante h=200 mm, e=1,00 mm):** Está valorada estrictamente con el perfil autoportante de 200 mm de canto indicado en proyecto (material fabricado bajo pedido con plazo aprox. de 3-4 semanas). Si la Dirección Facultativa autorizara sustituirlo por chapa grecada estándar de 42/52 mm (ya que apoya sobre las correas de la partida 2.5.1.2.2 con luces reducidas), podríamos presentarles una alternativa más económica y ágil en plazo.
 
 Quedamos a su entera disposición para comentar cualquier detalle técnico o ajustar la oferta según las necesidades de la licitación/obra.
 
