@@ -1,0 +1,475 @@
+{
+  "proyecto": {
+    "codigo": "P-2026-0070",
+    "referencia": "PRE-2026-1203-FV-FLOTANTE-CIUTADELLA-MPOLO",
+    "titulo": "Subcapítulo 2.5.1.2 — Cubierta Interior de Chapa, Pilares Galvanizados y Soportes de Inversores · Instalación FV Flotante Bassa de Ciutadella",
+    "proyecto_oficial": "INSTAL·LACIÓ FV FLOTANT BASSA CIUTADELLA (Presupuesto parcial nº 2 · FASE 2 - INSTALACIÓN FOTOVOLTAICA)",
+    "expediente_proyecto": "IP 245.03 (Planos IP 245.02 / IP 275.02 · Planos 08A y 08B — Detalle Caseta)",
+    "promotor": "Institut Balear de la Energia (IBE)",
+    "ingenieria": "INTI Energia Projectes S.L. (Antoni Bibiloni Noguera · Antoni Bisbal Palou)",
+    "subcapitulo": "2.5.1.2.- Cubierta interior de chapa",
+    "fecha": "3 de diciembre de 2026",
+    "fecha_iso": "2026-12-03",
+    "validez_dias": 30,
+    "plazo_entrega": "4 - 5 semanas de fabricación y suministro (condicionado a plazo de laminación del perfil h=200 mm y galvanizado en caliente) + 2 semanas de montaje en obra",
+    "forma_pago": "100% a la aceptación del presupuesto (o hitos acordados por certificación de suministro y montaje)",
+    "lugar_obra": "Polígono 12, Parcela 133 — Bassa de Ciutadella de Menorca (Illes Balears)"
+  },
+  "cliente": {
+    "nombre_fiscal": "M. Polo, S.L.",
+    "nombre_comercial": "MPolo S.L.",
+    "domicilio": "C/ S'Olivar, 2",
+    "codigo_postal": "07714",
+    "poblacion": "Mahón (Menorca)",
+    "provincia": "Illes Balears",
+    "contacto": "Gabriela Palacios Pérez",
+    "email": "gpalacios@mpolo.es",
+    "telefono_movil": "650 324 455",
+    "telefono_oficina": "971 365 010",
+    "web": "www.mpolo.es"
+  },
+  "emisor": {
+    "razon_social": "Dixis Recursos y Soluciones S.L.",
+    "cif": "B57825432",
+    "marca_comercial": "HAM Estructuras Metálicas Menorca",
+    "domicilio": "Av. Circunval·lació, 11, Polígono Industrial de Sant Lluís",
+    "codigo_postal": "07710",
+    "localidad": "Sant Lluís",
+    "provincia": "Illes Balears",
+    "contacto": "Pablo Sebastián Sánchez Arnoletto",
+    "telefono": "+34 971 35 20 18",
+    "movil": "+34 669 769 541",
+    "email": "pablo@dixis.es",
+    "email_admon": "administracion@dixis.es",
+    "web": "https://www.hamenorca.com"
+  },
+  "partidas_cliente": [
+    {
+      "num": "01",
+      "codigo_partida": "2.5.1.2.1",
+      "concepto": "Pilares con uniones atornilladas (Acero S275J0H galvanizado en caliente, placas y pernos galvanizados)",
+      "descripcion": "Acero UNE-EN 10210-1 S275J0H en pilares y soportes formados por piezas simples de perfiles huecos laminados en caliente (cuadrado/rectangular/redondo, ~7,60 kg/m), acabado galvanizado en caliente por inmersión (UNE-EN ISO 1461), colocados con uniones atornilladas en obra hasta 3 m de altura. Incluye placas base de anclaje a solera de hormigón, pernos/anclajes galvanizados, tornillería estructural galvanizada, cortes, despuntes, piezas especiales, casquillos, replanteo, nivelación, aplomado y montaje completo de 40 pilares de cubierta (2,50 m) y 32 montantes de estructura soporte para 16 inversores (2,00 m).",
+      "unidad": "kg",
+      "cantidad": 1246.40,
+      "precio_unitario": 9.50,
+      "importe": 11840.80,
+      "coste_unitario": 6.53,
+      "coste_total": 8138.40,
+      "margen_euros": 3702.40,
+      "margen_pct": 31.27,
+      "mediciones": [
+        {
+          "detalle": "Pilares cubierta (8 bancadas × 5 pilares)",
+          "uds": 40,
+          "largo": 2.500,
+          "ancho_o_kgm": 7.600,
+          "unidad_factor": "kg/m",
+          "parcial": 760.000
+        },
+        {
+          "detalle": "Estructura inversores (16 inversores × 2 montantes)",
+          "uds": 32,
+          "largo": 2.000,
+          "ancho_o_kgm": 7.600,
+          "unidad_factor": "kg/m",
+          "parcial": 486.400
+        }
+      ]
+    },
+    {
+      "num": "02",
+      "codigo_partida": "2.5.1.2.2",
+      "concepto": "Estructura metálica ligera autoportante de cubierta central fijada sobre pilares según planos",
+      "descripcion": "Estructura metálica ligera autoportante de cubierta inclinada sobre espacio no habitable formada por acero UNE-EN 10162 S235JRC en perfiles conformados en frío de las series L, U, C o Z, acabado galvanizado, con una cuantía nominal de acero de 7 kg/m² (~722,40 kg netos). Incluye correas, tornillería galvanizada, cortes, despuntes, piezas especiales, casquillos, elementos auxiliares de montaje, replanteo, izado, aplomado y resolución definitiva de uniones atornilladas sobre las 4 cubiertas centrales (4 × 6,00 × 4,30 m). No incluye pilares.",
+      "unidad": "m²",
+      "cantidad": 103.20,
+      "precio_unitario": 62.00,
+      "importe": 6398.40,
+      "coste_unitario": 42.43,
+      "coste_total": 4379.00,
+      "margen_euros": 2019.40,
+      "margen_pct": 31.56,
+      "mediciones": [
+        {
+          "detalle": "Cubierta plana sobre pilares a instalar (4 módulos centrales)",
+          "uds": 4,
+          "largo": 6.000,
+          "ancho_o_kgm": 4.300,
+          "unidad_factor": "m",
+          "parcial": 103.200
+        }
+      ]
+    },
+    {
+      "num": "03",
+      "codigo_partida": "2.5.1.2.3",
+      "concepto": "Estructura metálica ligera autoportante de cubierta perimetral fijada sobre muro existente según planos",
+      "descripcion": "Estructura metálica ligera autoportante de cubierta inclinada sobre espacio no habitable formada por acero UNE-EN 10162 S235JRC en perfiles conformados en frío de las series L, U, C o Z, acabado galvanizado, cuantía de proyecto 7 kg/m², para las 2 viseras/cubiertas perimetrales sobre muros testeros de cuadros AC y DC (2 × 6,80 × 0,90 m). Incluye ménsulas/escuadras de fijación a muro de bloque/zuncho con anclajes químicos y varilla galvanizada, correas, tornillería galvanizada, cortes, despuntes, casquillos, replanteo y montaje en obra.",
+      "unidad": "m²",
+      "cantidad": 12.24,
+      "precio_unitario": 128.00,
+      "importe": 1566.72,
+      "coste_unitario": 87.01,
+      "coste_total": 1065.00,
+      "margen_euros": 501.72,
+      "margen_pct": 32.02,
+      "mediciones": [
+        {
+          "detalle": "Cubierta perimetral en muros testeros (cuadros AC y DC)",
+          "uds": 2,
+          "largo": 6.800,
+          "ancho_o_kgm": 0.900,
+          "unidad_factor": "m",
+          "parcial": 12.240
+        }
+      ]
+    },
+    {
+      "num": "04",
+      "codigo_partida": "2.5.1.2.4",
+      "concepto": "Cubierta plana autoportante, simple, de perfiles autoportantes de chapa metálica según planos",
+      "descripcion": "Cubierta plana autoportante simple de perfiles autoportantes de chapa de acero galvanizado prelacado de forma grecada, color blanco o claro, de 1,00 mm de espesor, 910 mm de anchura útil y 200 mm de altura de perfil, fijados mecánicamente a la estructura soporte. Incluye elementos de fijación galvanizados a estructura, tornillos autoperforantes rosca-chapa galvanizados para cosido de solapes entre perfiles, tornillos autoperforantes galvanizados con arandelas de sellado EPDM, tensores/cables si aplican, replanteo, izado, nivelación y fijación definitiva. No incluye estructura soporte ni resolución de puntos singulares.",
+      "unidad": "m²",
+      "cantidad": 115.44,
+      "precio_unitario": 90.00,
+      "importe": 10389.60,
+      "coste_unitario": 60.88,
+      "coste_total": 7027.60,
+      "margen_euros": 3362.00,
+      "margen_pct": 32.36,
+      "mediciones": [
+        {
+          "detalle": "Cubierta plana sobre pilares a instalar (4 módulos centrales)",
+          "uds": 4,
+          "largo": 6.000,
+          "ancho_o_kgm": 4.300,
+          "unidad_factor": "m",
+          "parcial": 103.200
+        },
+        {
+          "detalle": "Cubierta plana sobre muro existente (2 viseras perimetrales)",
+          "uds": 2,
+          "largo": 6.800,
+          "ancho_o_kgm": 0.900,
+          "unidad_factor": "m",
+          "parcial": 12.240
+        }
+      ]
+    },
+    {
+      "num": "05",
+      "codigo_partida": "2.5.1.2.5",
+      "concepto": "Plancha metálica aislamiento inversores (Chapa mate 0,6 mm sobre omegas galvanizadas 85 mm)",
+      "descripcion": "Revestimiento de separación física inversor-batería con chapa metálica de 0,6 mm de espesor, acabado mate (con remate/plegado perimetral de seguridad), fijada con tornillería de acero galvanizado sobre subestructura soporte formada por perfiles omega de acero galvanizado de 85 mm de anchura cada 600 mm, con tornillos y anclajes mecánicos galvanizados. Incluye preparación de soporte, replanteo, corte, colocación, fijación y encuentros. Medición conforme a proyecto (16,00 m²; certificable en obra según superficie realmente ejecutada; ver nota sobre cota 1,00×1,65 m en Plano 08A).",
+      "unidad": "m²",
+      "cantidad": 16.00,
+      "precio_unitario": 120.00,
+      "importe": 1920.00,
+      "coste_unitario": 81.50,
+      "coste_total": 1304.00,
+      "margen_euros": 616.00,
+      "margen_pct": 32.08,
+      "mediciones": [
+        {
+          "detalle": "Separación física inversor-batería (medición proyecto; Plano 08A acota 16 uds × 1,00 × 1,65 m = 26,40 m²)",
+          "uds": 16,
+          "largo": 1.000,
+          "ancho_o_kgm": 1.000,
+          "unidad_factor": "m",
+          "parcial": 16.000
+        }
+      ]
+    }
+  ],
+  "totales_economicos": {
+    "base_imponible": 32115.52,
+    "iva_porcentaje": 21,
+    "iva_importe": 6744.26,
+    "total_presupuesto": 38859.78
+  },
+  "escandallo_interno": {
+    "materiales_y_logistica": [
+      {
+        "partida": "2.5.1.2.1",
+        "concepto": "Perfil hueco laminado en caliente S275J0H (~7,60 kg/m · 1.246,40 kg + 10% merma)",
+        "unidad": "kg",
+        "cantidad": 1371.04,
+        "coste_unitario": 1.80,
+        "coste_total": 2467.87
+      },
+      {
+        "partida": "2.5.1.2.1",
+        "concepto": "Chapa 10 mm S275JR (72 placas base, 40 placas cabeza, casquillos y soportes + 10%)",
+        "unidad": "kg",
+        "cantidad": 203.50,
+        "coste_unitario": 1.50,
+        "coste_total": 305.25
+      },
+      {
+        "partida": "2.5.1.2.1",
+        "concepto": "Galvanizado en caliente por inmersión UNE-EN ISO 1461 (pilares + placas soldados)",
+        "unidad": "kg",
+        "cantidad": 1432.00,
+        "coste_unitario": 0.85,
+        "coste_total": 1217.20
+      },
+      {
+        "partida": "2.5.1.2.1",
+        "concepto": "Transporte marítimo Barcelona → Menorca (pilares galvanizados y placas)",
+        "unidad": "kg",
+        "cantidad": 1500.00,
+        "coste_unitario": 0.25,
+        "coste_total": 375.00
+      },
+      {
+        "partida": "2.5.1.2.1",
+        "concepto": "Anclajes a solera de hormigón M12 en acero galvanizado (72 placas × 4 pernos)",
+        "unidad": "ud",
+        "cantidad": 288.00,
+        "coste_unitario": 1.35,
+        "coste_total": 388.80
+      },
+      {
+        "partida": "2.5.1.2.1",
+        "concepto": "Tornillería estructural uniones cal. 8.8 galvanizada + consumibles taller (hilo, discos, brocas)",
+        "unidad": "pa",
+        "cantidad": 1.00,
+        "coste_unitario": 224.28,
+        "coste_total": 224.28
+      },
+      {
+        "partida": "2.5.1.2.1",
+        "concepto": "Transporte local ida camión Sant Lluís → Ciutadella (estructura desmontada) y desplazamientos",
+        "unidad": "pa",
+        "cantidad": 1.00,
+        "coste_unitario": 170.00,
+        "coste_total": 170.00
+      },
+      {
+        "partida": "2.5.1.2.2",
+        "concepto": "Perfiles conformados en frío galvanizados C/Z/U/L S235JRC (722,4 kg + 10% puesto Menorca)",
+        "unidad": "kg",
+        "cantidad": 794.64,
+        "coste_unitario": 2.20,
+        "coste_total": 1748.21
+      },
+      {
+        "partida": "2.5.1.2.2",
+        "concepto": "Casquillos, escuadras galvanizadas, tornillería galvanizada de uniones y consumibles",
+        "unidad": "pa",
+        "cantidad": 1.00,
+        "coste_unitario": 320.79,
+        "coste_total": 320.79
+      },
+      {
+        "partida": "2.5.1.2.2",
+        "concepto": "Medios auxiliares elevación (camión pluma / torre móvil a 2,70 m) y p.p. porte local",
+        "unidad": "pa",
+        "cantidad": 1.00,
+        "coste_unitario": 450.00,
+        "coste_total": 450.00
+      },
+      {
+        "partida": "2.5.1.2.3",
+        "concepto": "Perfiles conformados galvanizados S235JRC + 12 ménsulas en voladizo (~125 kg con merma)",
+        "unidad": "kg",
+        "cantidad": 125.00,
+        "coste_unitario": 2.40,
+        "coste_total": 300.00
+      },
+      {
+        "partida": "2.5.1.2.3",
+        "concepto": "Anclajes químicos con tamiz para muro de bloque/zuncho (varilla galvanizada M10-M12) + tornillería galv.",
+        "unidad": "pa",
+        "cantidad": 1.00,
+        "coste_unitario": 105.00,
+        "coste_total": 105.00
+      },
+      {
+        "partida": "2.5.1.2.3",
+        "concepto": "P.p. medios auxiliares y porte local a Ciutadella",
+        "unidad": "pa",
+        "cantidad": 1.00,
+        "coste_unitario": 70.00,
+        "coste_total": 70.00
+      },
+      {
+        "partida": "2.5.1.2.4",
+        "concepto": "Chapa grecada autoportante galv. prelacada blanca e=1,00 mm h=200 mm ancho 910 mm (+7% merma)",
+        "unidad": "m²",
+        "cantidad": 123.52,
+        "coste_unitario": 34.00,
+        "coste_total": 4199.68
+      },
+      {
+        "partida": "2.5.1.2.4",
+        "concepto": "Transporte marítimo Barcelona → Menorca paquetes largos chapa h=200 mm (~1.720 kg)",
+        "unidad": "kg",
+        "cantidad": 1720.00,
+        "coste_unitario": 0.25,
+        "coste_total": 430.00
+      },
+      {
+        "partida": "2.5.1.2.4",
+        "concepto": "Tornillería autoperforante rosca-chapa y fijación estructura galvanizada con arandela EPDM + tensores/cables",
+        "unidad": "pa",
+        "cantidad": 1.00,
+        "coste_unitario": 477.92,
+        "coste_total": 477.92
+      },
+      {
+        "partida": "2.5.1.2.4",
+        "concepto": "Medios auxiliares descarga/izado de chapas de 6,00 m y transporte local a Ciutadella",
+        "unidad": "pa",
+        "cantidad": 1.00,
+        "coste_unitario": 380.00,
+        "coste_total": 380.00
+      },
+      {
+        "partida": "2.5.1.2.5",
+        "concepto": "Chapa metálica acabado mate e=0,6 mm cortada y plegada en bordes (base 16 m² + merma/pliegues)",
+        "unidad": "m²",
+        "cantidad": 18.00,
+        "coste_unitario": 16.00,
+        "coste_total": 288.00
+      },
+      {
+        "partida": "2.5.1.2.5",
+        "concepto": "Perfiles omega acero galvanizado anchura 85 mm c/600 mm (subestructura soporte)",
+        "unidad": "ml",
+        "cantidad": 48.00,
+        "coste_unitario": 4.50,
+        "coste_total": 216.00
+      },
+      {
+        "partida": "2.5.1.2.5",
+        "concepto": "Tornillería acero galvanizado fijación chapa + tornillos galvanizados y anclajes mecánicos galvanizados",
+        "unidad": "pa",
+        "cantidad": 1.00,
+        "coste_unitario": 70.00,
+        "coste_total": 70.00
+      },
+      {
+        "partida": "2.5.1.2.5",
+        "concepto": "P.p. transporte local y consumibles de remate",
+        "unidad": "pa",
+        "cantidad": 1.00,
+        "coste_unitario": 60.00,
+        "coste_total": 60.00
+      }
+    ],
+    "mano_obra": [
+      {
+        "partida": "2.5.1.2.1",
+        "concepto": "MO Taller — Corte 72 pilares/soportes, corte/taladro placas base y cabeza, soldadura y drenajes galv.",
+        "tipo": "Taller",
+        "horas": 46.00,
+        "tarifa_hora": 30.00,
+        "coste_total": 1380.00
+      },
+      {
+        "partida": "2.5.1.2.1",
+        "concepto": "MO Montaje Ciutadella — Replanteo 8 bancadas, 288 taladros hormigón, nivelación, aplomado y anclaje",
+        "tipo": "Montaje",
+        "horas": 46.00,
+        "tarifa_hora": 35.00,
+        "coste_total": 1610.00
+      },
+      {
+        "partida": "2.5.1.2.2",
+        "concepto": "MO Taller — Corte a medida, taladrado y preparación kit atornillado de 4 estructuras centrales",
+        "tipo": "Taller",
+        "horas": 20.00,
+        "tarifa_hora": 30.00,
+        "coste_total": 600.00
+      },
+      {
+        "partida": "2.5.1.2.2",
+        "concepto": "MO Montaje Ciutadella — Izado, presentación sobre 40 pilares, reglaje y atornillado 4 módulos",
+        "tipo": "Montaje",
+        "horas": 36.00,
+        "tarifa_hora": 35.00,
+        "coste_total": 1260.00
+      },
+      {
+        "partida": "2.5.1.2.3",
+        "concepto": "MO Taller — Fabricación 12 ménsulas en voladizo y preparación 4 correas perimetrales (6,80 m)",
+        "tipo": "Taller",
+        "horas": 8.00,
+        "tarifa_hora": 30.00,
+        "coste_total": 240.00
+      },
+      {
+        "partida": "2.5.1.2.3",
+        "concepto": "MO Montaje Ciutadella — Replanteo, taladrado muro bloque/zuncho, anclaje químico y montaje 2 viseras",
+        "tipo": "Montaje",
+        "horas": 10.00,
+        "tarifa_hora": 35.00,
+        "coste_total": 350.00
+      },
+      {
+        "partida": "2.5.1.2.4",
+        "concepto": "MO Montaje Ciutadella — Descarga, izado, colocación, nivelación, cosido solapes y fijación 115,44 m²",
+        "tipo": "Montaje",
+        "horas": 44.00,
+        "tarifa_hora": 35.00,
+        "coste_total": 1540.00
+      },
+      {
+        "partida": "2.5.1.2.5",
+        "concepto": "MO Taller — Corte a medida, plegado perimetral de seguridad y preparación de omegas galv. 85 mm",
+        "tipo": "Taller",
+        "horas": 6.00,
+        "tarifa_hora": 30.00,
+        "coste_total": 180.00
+      },
+      {
+        "partida": "2.5.1.2.5",
+        "concepto": "MO Montaje Ciutadella — Replanteo, fijación subestructura omega 85 mm y revestimiento 16 separadores",
+        "tipo": "Montaje",
+        "horas": 14.00,
+        "tarifa_hora": 35.00,
+        "coste_total": 490.00
+      }
+    ],
+    "totales_escandallo": {
+      "coste_materiales_logistica": 14264.00,
+      "horas_taller": 80.00,
+      "coste_mo_taller": 2400.00,
+      "horas_montaje": 150.00,
+      "coste_mo_montaje": 5250.00,
+      "horas_totales": 230.00,
+      "coste_mo_total": 7650.00,
+      "coste_directo_total": 21914.00,
+      "precio_venta_total": 32115.52,
+      "margen_bruto_euros": 10201.52,
+      "margen_bruto_porcentaje": 31.77
+    },
+    "alertas_tecnicas_y_riesgos": [
+      "TORNILLERÍA Y ANCLAJES 100% GALVANIZADOS (CRITERIO CONFIRMADO): Toda la tornillería estructural, autoperforantes con arandela EPDM, pernos de anclaje a solera de hormigón (288 uds) y varillas a muro se presupuestan íntegramente en acero galvanizado (no inoxidable), evitando par galvánico sobre acero galvanizado. (Nota: el texto literal del proyecto en 2.5.1.2.5 citaba tornillo inox; queda expresamente reflejado en oferta que toda la tornillería es galvanizada).",
+      "ALERTA MEDICIÓN 2.5.1.2.5 (16,00 m² vs 26,40 m²): En el Plano 08A (Vista B-B') se acota expresamente 'Plancha metálica 1,00×1,65 m para separación física inversor-batería'. Para los 16 inversores de la caseta, la superficie real sería 16 × 1,65 m² = 26,40 m² (+65% sobre los 16,00 m² medidos en proyecto). Al ser medición de obra abierta a lo realmente ejecutado, se oferta el precio unitario de 120,00 €/m² sobre los 16,00 m² oficiales (1.920,00 €), advirtiendo a MPolo S.L. que si se ejecutan los 26,40 m² el importe ascendería a 3.168,00 € + IVA.",
+      "ALERTA PERFIL AUTOPORTANTE h=200 mm (2.5.1.2.4): El proyecto exige chapa grecada autoportante galvanizada prelacada blanca de e=1,00 mm, ancho 910 mm y canto h=200 mm (perfil gran canto tipo INCO/Europerfil/Arcelor H200, ~13,5-14 kg/m²). Es material bajo pedido a fábrica peninsular (plazo ~3-4 semanas + porte marítimo). Confirmar cotización y plazo real con fabricante antes de cerrar contrato; técnicamente, con las luces entre pilares de 2,60 m del Plano 08A, podría optimizarse con chapa grecada estándar 42/52 mm e=0,7-0,8 mm si la D.F. lo autorizara (ahorro potencial ~30-35 €/m²).",
+      "GALVANIZADO EN CALIENTE (2.5.1.2.1): Los 40 pilares de cubierta y 32 soportes de inversor (72 piezas = 1.246,40 kg nominales + ~185 kg de placas base/cabeza) deben galvanizarse por inmersión tras la soldadura de placas (UNE-EN ISO 1461), lo que exige prever agujeros de drenaje/venteo y coordinar fabricación+galvanizado en península (ej. Ferros Puig + galvanizadora) para evitar doble flete marítimo.",
+      "CERTIFICACIÓN EN BÁSCULA (2.5.1.2.1): El criterio de medición de obra indica pesaje en báscula oficial. Se recomienda acordar con MPolo S.L. si las placas base/cabeza (que según el texto están incluidas en el precio unitario del kg de pilar) se pesan aparte o se liquida sobre el peso nominal de perfil hueco (7,60 kg/m → ej. SHS 70×70×3,6 o SHS 80×80×3,2 mm). Si se realizara cualquier retoque en obra, se aplicará galvanizado en frío rico en zinc o sistema epoxi+poliuretano 2C al aire (nunca pintura al horno, según criterio HAM)."
+    ],
+    "proveedores_a_confirmar": [
+      "Ferros Puig / almacenista estructural: confirmación de disponibilidad y precio actual de tubo estructural laminado en caliente UNE-EN 10210-1 S275J0H (~7,60 kg/m: SHS 70×70×3,6 o 80×80×3,2), corte, soldadura de 72 placas y galvanizado en caliente UNE-EN ISO 1461 puesto en Menorca.",
+      "Fabricante perfilado cubierta (INCO / Europerfil / Hiansa / Paneles Navarro): confirmación de precio unitario, plazo de fabricación y porte marítimo a Menorca para 115,44 m² de perfil autoportante grecado h=200 mm, ancho 910 mm, e=1,00 mm, galvanizado prelacado blanco (cortado en largos de 6,00 m / 4,30 m y 6,80 m)."
+    ]
+  },
+  "condiciones_cliente": {
+    "incluidos": [
+      "Suministro, fabricación en taller, galvanizado en caliente (2.5.1.2.1), perfiles conformados galvanizados (2.5.1.2.2 y 2.5.1.2.3), chapa autoportante prelacada blanca h=200 mm e=1,00 mm (2.5.1.2.4) y planchas de aislamiento de inversores 0,6 mm sobre omegas 85 mm (2.5.1.2.5).",
+      "Placas de anclaje, casquillos, escuadras, tornillería y anclajes íntegramente en acero galvanizado (estructurales, autoperforantes con arandela EPDM y fijaciones a solera y muros).",
+      "Transporte marítimo a Menorca y transporte de ida en camión despiezado hasta pie de obra en Bassa de Ciutadella (Pol. 12, Par. 133).",
+      "Replanteo, montaje completo en obra, nivelación, aplomado, atornillado y medios auxiliares ligeros propios."
+    ],
+    "no_incluidos": [
+      "Obra civil de la caseta: cimentaciones, soleras y bancadas de hormigón (10/20 cm), muros de bloque, zunchos, pilares de hormigón y falsa cubierta de teja.",
+      "Resolución de puntos singulares de cubierta (remates especiales contra fábricas, baberos, canalones o bajantes pluviales), conforme al texto de la partida 2.5.1.2.4.",
+      "Instalación eléctrica, fijación física/conexionado de inversores Sigen PV, torres de baterías, cuadros AC/DC, canalizaciones y puestas a tierra.",
+      "Proyecto, cálculo estructural visado adicional, ensayos destructivos/no destructivos externos, tasas, licencias o seguridad y salud general de obra.",
+      "Acometida eléctrica de obra y accesos practicables para camión de descarga (a facilitar por el contratista principal)."
+    ]
+  }
+}

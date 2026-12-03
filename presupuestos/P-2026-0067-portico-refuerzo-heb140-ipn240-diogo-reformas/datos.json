@@ -1,0 +1,285 @@
+{
+  "proyecto": {
+    "codigo": "P-2026-0067",
+    "referencia": "PRE-2026-1202-PORT-DIOGO-REFORMAS",
+    "titulo": "Fabricación, Suministro y Montaje de Pórtico Metálico de Refuerzo de Obra (2 Pilares HEB 140 + Dintel Doble 2x IPN 240 con Placas Base y Cabeza)",
+    "fecha": "2 de diciembre de 2026",
+    "validez_dias": 30,
+    "plazo_entrega": "5 - 7 días laborables desde confirmación de pedido y replanteo",
+    "forma_pago": "100% a la aceptación del presupuesto",
+    "lugar_entrega": "Obra en Menorca (Illes Balears) — Transporte de ida en camión incluido"
+  },
+  "cliente": {
+    "nombre_fiscal": "Diogo Glecio Lima Silva",
+    "nombre_comercial": "Diogo Reformas",
+    "nif": "X7084365-C",
+    "domicilio": "Carrer des Cap Negre, nº 16, POIMA",
+    "codigo_postal": "07714",
+    "referencia_contacto": "Diogo Reformas",
+    "destino_obra": "Obra de reforma en Menorca (Illes Balears)"
+  },
+  "emisor": {
+    "razon_social": "Dixis Recursos y Soluciones S.L.",
+    "cif": "B57825432",
+    "marca_comercial": "HAM Estructuras Metálicas Menorca",
+    "domicilio": "Av. Circunval·lació, 11, Polígono Industrial de Sant Lluís",
+    "codigo_postal": "07710",
+    "localidad": "Sant Lluís",
+    "provincia": "Illes Balears",
+    "contacto": "Pablo Sebastián Sánchez Arnoletto",
+    "telefono": "+34 971 35 20 18",
+    "movil": "+34 669 769 541",
+    "email": "pablo@dixis.es",
+    "email_admon": "administracion@dixis.es",
+    "web": "https://www.hamenorca.com"
+  },
+  "especificaciones_tecnicas": {
+    "normativa_acero": "Acero estructural laminado en caliente S275JR según UNE-EN 10025-2 y Código Estructural / CTE DB SE-A",
+    "tratamiento_superficial": "Preparación mecánica superficial Grado St 3 + desengrasado e imprimación antioxidante epoxi fosfatante bicomponente de taller (secado al aire, sin horno según criterio estricto HAM). Retoque in situ con imprimación rica en zinc en uniones soldadas.",
+    "cosido_vigas": "Taladros pasantes Ø18 mm en alma de ambas IPN 240 cada 50 cm (20 taladros) con 10 conjuntos de varilla/tornillo pasante M16 x 200 mm calidad 8.8 cincado, tuercas DIN 934 y arandelas anchas DIN 9021",
+    "union_pilar_viga": "Placas superiores de cabeza de pilar 260 x 220 x 15 mm soldadas en taller a HEB 140 con rigidizadores, preparadas con 4 taladros Ø18 mm por cabeza y 8 conjuntos M16 x 55 mm calidad 8.8 con arandelas en cuña DIN 434 (compatibles también con unión soldada in situ)",
+    "placas_suelo": "2 placas base inferiores 250 x 250 x 15 mm en acero S275JR soldadas a base de pilares HEB 140, con 4 garras corrugadas Ø16 mm (L = 350 mm) para amurar en obra (o 4 taladros Ø18 mm para anclaje químico M16, a elección de obra)",
+    "tolerancias_fabricacion": "UNE-EN 1090-2 (Clase de Ejecución EXC2)",
+    "ambiente_referencia": "Interior de obra en Menorca (C3 insular mínimo). Si quedara visto en exterior o zona marina, presupuestar suplemento de acabado poliuretano alifático 2C (sistema C4/C5-M)."
+  },
+  "elementos": [
+    {
+      "id": "PIL-HEB140",
+      "descripcion": "2 Pilares estructurales HEB 140 (h = 2,50 m) con placas base 250x250x15 mm para amurar y placas superiores 260x220x15 mm",
+      "tipo_perfil": "HEB 140 + Chapa 15 mm",
+      "longitud_unitaria_m": 2.50,
+      "unidades": 2,
+      "total_ml": 5.00,
+      "peso_perfiles_kg": 168.50,
+      "peso_placas_kg": 36.20,
+      "peso_total_kg": 204.70,
+      "superficie_m2": 4.63,
+      "detalle_mecanizado": "4 placas (base + cabeza), cartelas, 8 garras Ø16, 16 taladros Ø18",
+      "precio_venta": 1080.00
+    },
+    {
+      "id": "VIG-2IPN240",
+      "descripcion": "Viga dintel doble compuesta por 2 perfiles IPN 240 (L = 5,00 m) taladrados cada 50 cm y unidos por tornillería pasante M16",
+      "tipo_perfil": "2 x IPN 240",
+      "longitud_unitaria_m": 5.00,
+      "unidades": 2,
+      "total_ml": 10.00,
+      "peso_perfiles_kg": 362.00,
+      "peso_placas_kg": 0.00,
+      "peso_total_kg": 362.00,
+      "superficie_m2": 8.74,
+      "detalle_mecanizado": "20 taladros Ø18 en alma (paso 50 cm) + 8 en alas + 10 pasantes M16 + 8 M16 cuña DIN 434",
+      "precio_venta": 1540.00
+    }
+  ],
+  "partidas_cliente": [
+    {
+      "num": "01",
+      "codigo_partida": "PORT-HEB140",
+      "concepto": "Fabricación y suministro de 2 pilares metálicos HEB 140 (h = 2,50 m) con placas base de amurado y placas superiores de apoyo",
+      "descripcion": "Suministro, corte a medida y fabricación en taller de 2 pilares estructurales en perfil laminado en caliente HEB 140 de 2,50 ml de altura (5,00 ml totales, ~170 kg en perfiles de acero S275JR según UNE-EN 10025-2). Incluye soldadura en taller de 2 placas base inferiores de 250×250×15 mm con 4 garras corrugadas Ø16 mm (L=350 mm) para amurar en obra (o taladradas para anclaje químico, a elegir), 2 placas superiores de cabeza de pilar de 260×220×15 mm con rigidizadores, mecanizadas con taladros Ø18 mm para atornillado a vigas (aptas igualmente para soldadura in situ). Limpieza mecánica Grado St 3 e imprimación antioxidante epoxi bicomponente de taller (sin horno, criterio HAM).",
+      "unidad": "ud",
+      "cantidad": 2.0,
+      "precio_unitario": 540.00,
+      "importe": 1080.00
+    },
+    {
+      "num": "02",
+      "codigo_partida": "PORT-2IPN240",
+      "concepto": "Fabricación y suministro de dintel doble compuesto por 2 vigas IPN 240 (L = 5,00 m) con tornillería pasante M16 y unión a pilares",
+      "descripcion": "Suministro, corte a medida y mecanizado en taller de dintel estructural compuesto por 2 perfiles laminados en caliente IPN 240 de 5,00 ml de longitud (10,00 ml totales, 362 kg en acero S275JR según UNE-EN 10025-2). Incluye 20 perforaciones pasantes Ø18 mm en alma a paso e=50 cm para cosido longitudinal, 8 taladros Ø18 mm en alas inferiores en zona de apoyo sobre pilares, suministro completo de 10 conjuntos de tornillería/varilla pasante M16×200 mm calidad 8.8 cincada con tuercas DIN 934 y arandelas anchas DIN 9021, y 8 conjuntos estructurales M16×55 mm calidad 8.8 con arandelas en cuña DIN 434 (específicas para alas inclinadas IPN) para atornillado a cabeza de pilares. Tratamiento en taller mediante desengrasado, limpieza mecánica St 3 e imprimación antioxidante epoxi bicomponente (sin horno, criterio HAM).",
+      "unidad": "ud",
+      "cantidad": 1.0,
+      "precio_unitario": 1540.00,
+      "importe": 1540.00
+    },
+    {
+      "num": "03",
+      "codigo_partida": "PORT-TRANS",
+      "concepto": "Transporte de ida en camión a pie de obra en Menorca (material despiezado)",
+      "descripcion": "Carga en taller HAM (Pol. Ind. Sant Lluís) y transporte de ida en camión hasta pie de obra en Menorca del pórtico despiezado (2 pilares HEB 140 con placas, 2 vigas IPN 240 de 5,00 m y lote completo de tornillería estructural), listo para su ensamble y colocación in situ.",
+      "unidad": "pa",
+      "cantidad": 1.0,
+      "precio_unitario": 180.00,
+      "importe": 180.00
+    },
+    {
+      "num": "04",
+      "codigo_partida": "PORT-MONT",
+      "concepto": "Montaje en obra, ensamblado de pórtico y unión estructural atornillada o soldada in situ",
+      "descripcion": "Presentación, nivelación y aplomado en obra de los 2 pilares HEB 140 y del dintel doble 2×IPN 240 sobre zona de trabajo despejada y previamente apuntalada por la contrata. Cosido y apriete controlado de la tornillería pasante M16 entre las dos vigas IPN 240 y ejecución de la unión definitiva entre placas de cabeza de pilar y vigas IPN 240 mediante atornillado estructural M16 (cal. 8.8 con arandelas en cuña) o soldadura eléctrica in situ con protección ignífuga de entorno. Incluye desescoriado y retoque de imprimación antioxidante rica en zinc en zonas de soldadura. (Partida prescindible si Diogo Reformas opta por ejecutar el montaje con medios propios).",
+      "unidad": "pa",
+      "cantidad": 1.0,
+      "precio_unitario": 780.00,
+      "importe": 780.00
+    }
+  ],
+  "modalidades_contratacion": [
+    {
+      "opcion": "Opción A — Solo fabricación en taller (recogida en Sant Lluís)",
+      "incluye": "Partidas 01 + 02",
+      "base_imponible": 2620.00,
+      "iva": 550.20,
+      "total_iva_inc": 3170.20
+    },
+    {
+      "opcion": "Opción B — Fabricación + Transporte a pie de obra en Menorca",
+      "incluye": "Partidas 01 + 02 + 03",
+      "base_imponible": 2800.00,
+      "iva": 588.00,
+      "total_iva_inc": 3388.00
+    },
+    {
+      "opcion": "Opción C — Completo llave en mano (Fabricación + Transporte + Montaje/Unión en obra)",
+      "incluye": "Partidas 01 + 02 + 03 + 04",
+      "base_imponible": 3580.00,
+      "iva": 751.80,
+      "total_iva_inc": 4331.80
+    }
+  ],
+  "totales_economicos": {
+    "base_imponible": 3580.00,
+    "iva_porcentaje": 21,
+    "iva_importe": 751.80,
+    "total_presupuesto": 4331.80
+  },
+  "escandallo_interno": {
+    "resumen_materiales": [
+      {
+        "concepto": "Acero laminado HEB 140 S275JR (5,00 ml = 168,50 kg + 5% merma = 177,00 kg)",
+        "unidad": "kg",
+        "cantidad": 177.00,
+        "coste_unitario": 1.50,
+        "coste_total": 265.50
+      },
+      {
+        "concepto": "Acero laminado IPN 240 S275JR (10,00 ml = 362,00 kg + 5% merma = 380,10 kg)",
+        "unidad": "kg",
+        "cantidad": 380.10,
+        "coste_unitario": 1.50,
+        "coste_total": 570.15
+      },
+      {
+        "concepto": "Chapa S275JR e=15/10 mm cortada: 2 placas base 250×250×15, 2 cabeza 260×220×15 y cartelas (36,2 kg + 8% merma)",
+        "unidad": "kg",
+        "cantidad": 39.10,
+        "coste_unitario": 2.00,
+        "coste_total": 78.20
+      },
+      {
+        "concepto": "Garras de anclaje corrugadas Ø16 mm (L = 350 mm) para amurado de placas base",
+        "unidad": "ud",
+        "cantidad": 8.00,
+        "coste_unitario": 2.80,
+        "coste_total": 22.40
+      },
+      {
+        "concepto": "Conjuntos tornillería/varilla pasante M16×200 cal. 8.8 cinc. + tuercas DIN 934 + arandelas DIN 9021 (cosido IPN 240)",
+        "unidad": "ud",
+        "cantidad": 10.00,
+        "coste_unitario": 3.80,
+        "coste_total": 38.00
+      },
+      {
+        "concepto": "Conjuntos tornillo estructural M16×55 cal. 8.8 + tuercas + arandelas en cuña DIN 434 (unión cabeza pilar-IPN)",
+        "unidad": "ud",
+        "cantidad": 8.00,
+        "coste_unitario": 3.50,
+        "coste_total": 28.00
+      },
+      {
+        "concepto": "Imprimación antioxidante epoxi fosfatante 2C de taller + disolvente (13,40 m², sin horno)",
+        "unidad": "m²",
+        "cantidad": 13.40,
+        "coste_unitario": 4.00,
+        "coste_total": 53.60
+      },
+      {
+        "concepto": "Consumibles de taller (hilo MAG, gas mezcla, discos corte/desbaste, brocas Ø18 mm, limpieza)",
+        "unidad": "pa",
+        "cantidad": 1.00,
+        "coste_unitario": 55.00,
+        "coste_total": 55.00
+      },
+      {
+        "concepto": "Porte logístico acopio de perfiles desde proveedor a taller HAM (Menorca)",
+        "unidad": "pa",
+        "cantidad": 1.00,
+        "coste_unitario": 70.00,
+        "coste_total": 70.00
+      },
+      {
+        "concepto": "Transporte de ida en camión a pie de obra en Menorca (material despiezado, 1 viaje)",
+        "unidad": "pa",
+        "cantidad": 1.00,
+        "coste_unitario": 120.00,
+        "coste_total": 120.00
+      },
+      {
+        "concepto": "Consumibles y desplazamiento de montaje en obra (electrodos, mantas ignífugas, spray zinc, furgón)",
+        "unidad": "pa",
+        "cantidad": 1.00,
+        "coste_unitario": 90.00,
+        "coste_total": 90.00
+      }
+    ],
+    "resumen_mano_obra": [
+      {
+        "concepto": "Oficial 1ª Taller — Replanteo, corte a escuadra de 2×HEB 140 y 2×IPN 240 y preparación de chapas",
+        "horas": 2.5,
+        "tarifa_hora": 30.00,
+        "coste_total": 75.00
+      },
+      {
+        "concepto": "Oficial 1ª Taller — Taladrado de 44 perforaciones Ø18 mm (alma y alas IPN 240 + placas)",
+        "horas": 3.0,
+        "tarifa_hora": 30.00,
+        "coste_total": 90.00
+      },
+      {
+        "concepto": "Oficial 1ª Taller — Armado, escuadrado y soldadura MAG de placas base, placas cabeza, cartelas y garras",
+        "horas": 4.0,
+        "tarifa_hora": 30.00,
+        "coste_total": 120.00
+      },
+      {
+        "concepto": "Oficial 1ª / Ayudante — Limpieza mecánica St 3, imprimación epoxi a pistola (sin horno) y premontaje",
+        "horas": 2.5,
+        "tarifa_hora": 30.00,
+        "coste_total": 75.00
+      },
+      {
+        "concepto": "Equipo Montaje Obra (2 operarios × 7 h) — Presentación, aplomado, cosido M16 y unión atornillada/soldada in situ",
+        "horas": 14.0,
+        "tarifa_hora": 30.00,
+        "coste_total": 420.00
+      }
+    ],
+    "totales_escandallo": {
+      "coste_materiales_y_logistica": 1390.85,
+      "coste_mano_obra_taller": 360.00,
+      "coste_mano_obra_obra": 420.00,
+      "coste_mano_obra_total": 780.00,
+      "horas_taller": 12.0,
+      "horas_obra": 14.0,
+      "horas_totales": 26.0,
+      "coste_directo_sin_montaje": 1660.85,
+      "coste_directo_total": 2170.85,
+      "precio_venta_sin_montaje": 2800.00,
+      "precio_venta": 3580.00,
+      "margen_bruto_sin_montaje_euros": 1139.15,
+      "margen_bruto_sin_montaje_pct": 40.68,
+      "margen_bruto_euros": 1409.15,
+      "margen_bruto_porcentaje": 39.36
+    },
+    "supuestos_y_riesgos": [
+      "Dimensiones y perfiles calculados según datos facilitados por Diogo Reformas (2×HEB 140 de 2,50 m = 168,5 kg teóricos / ~170 kg; 2×IPN 240 de 5,00 m = 362,0 kg). No incluye cálculo estructural ni visado de dirección facultativa.",
+      "Placas base dimensionadas en 250×250×15 mm con 4 garras corrugadas Ø16 mm para amurar en dado/zapata (o taladradas para anclaje químico M16). Confirmar antes de cortar si el cliente prefiere garras soldadas o taladros para varilla química.",
+      "Placas superiores de cabeza de pilar dimensionadas en 260×220×15 mm (cubre el ancho conjunto de 2×IPN 240 = 212 mm con margen para atornillado y cordón perimetral si se suelda in situ).",
+      "Cada viga IPN 240 de 5,00 m pesa 181 kg. El montaje en obra presupone acceso despejado en planta baja o apoyo de medios de elevación/peones de la reforma si hay escaleras o paso estrecho; cualquier grúa externa o acarreo complejo se valoraría aparte.",
+      "El apeo/apuntalamiento provisional de forjados o muros existentes, la demolición, las zapatas/dados de cimentación, el retacado superior con mortero sin retracción y el amurado de albañilería son siempre por cuenta de Diogo Reformas.",
+      "Tratamiento en taller con imprimación epoxi bicomponente (sin horno, norma estricta HAM) apto para interior protegido (C3 insular). Si el pórtico fuera exterior o visto en ambiente marino (C4/C5-M), añadir acabado poliuretano alifático 2C.",
+      "Confirmar antes de fabricación si la altura exacta de 2,50 m de pilares incluye el espesor de las placas base y superior (2×15 mm = 30 mm) o es longitud neta de perfil HEB 140."
+    ]
+  }
+}
