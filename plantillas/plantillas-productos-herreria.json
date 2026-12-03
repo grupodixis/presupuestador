@@ -1,0 +1,2646 @@
+{
+  "plantillas": [
+    {
+      "codigo": "CMP-BAR-ESC",
+      "resumen": "Barandilla de escalera h=1,10 m, tubo 40×40×2 y barrotes Ø12 (galvanizada)",
+      "unidad": "ml",
+      "texto": "Barandilla metálica de escalera de 1,10 m de altura según CTE DB-SUA, formada por montantes cada 1,25 m, pasamanos y zócalo inferior en tubo cuadrado de acero S235JR de 40×40×2 mm y barrotes verticales de redondo macizo liso Ø12 mm con paso libre inferior a 10 cm, con pletinas de anclaje de 40×5 mm. Soldadura continua repasada, galvanizada en caliente por inmersión según UNE-EN ISO 1461 (apta para ambiente C4/C5 de Menorca). Incluye anclajes químicos en acero inoxidable A4, transporte y montaje en obra.",
+      "notas": "Corregida respecto al borrador inicial: para cumplir CTE (paso <=10 cm) lleva ~9 barrotes/ml (~9,45 ml de Ø12 con merma, no 4 ml). Peso neto real a galvanizar: 14,90 kg/ml (tubo 6,65 kg + barrotes 7,85 kg + pletina 0,40 kg). Galvanizado a tarifa real HAM (0,85 €/kg) + logística marítima ida/vuelta Menorca (0,40 €/kg). Si lleva color RAL, añadir CMP-PINT sobre ~1,20 m²/ml.",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "Tubo cuadrado 40x40x2 S235",
+          "rendimiento": 3.05,
+          "unidad": "ml",
+          "nota": "pasamanos + inferior + montante c/1,25 m (incluye 6% merma)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Redondo macizo liso 12 S235",
+          "rendimiento": 9.45,
+          "unidad": "ml",
+          "nota": "9 barrotes verticales/ml de ~0,98 m (paso <=10 cm CTE + 7% merma)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Pletina 40x5 S275",
+          "rendimiento": 0.25,
+          "unidad": "ml",
+          "nota": "placas y patillas de anclaje"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Hilo soldadura MIG/MAG ER70S-6",
+          "rendimiento": 0.14,
+          "unidad": "kg"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 1ª soldador",
+          "rendimiento": 1.4,
+          "unidad": "h",
+          "nota": "taller: corte a ángulo de escalera, armado, soldadura y repasado"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 2º",
+          "rendimiento": 0.8,
+          "unidad": "h",
+          "nota": "replanteo y montaje en obra"
+        },
+        {
+          "tipo": "subcontrata",
+          "resumen": "Galvanizado en caliente UNE-EN ISO 1461",
+          "rendimiento": 14.9,
+          "unidad": "kg",
+          "precio": 0.85
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Transporte marítimo galvanizador Menorca (ida y vuelta)",
+          "rendimiento": 14.9,
+          "unidad": "kg",
+          "precio": 0.4
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Anclaje químico viniléster y varilla inox A4 M10",
+          "rendimiento": 3.2,
+          "unidad": "ud",
+          "precio": 2.2
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Consumibles taller (gas MAG, discos corte/desbaste) y p.p. porte local",
+          "rendimiento": 1,
+          "unidad": "ml",
+          "precio": 4.5
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-BAR-TER",
+      "resumen": "Barandilla de terraza h=1,00 m, tubo 40×40×2 y barrotes 20×20×2 (galv. + pintura C4/C5)",
+      "unidad": "ml",
+      "texto": "Barandilla metálica de terraza/balcón de 1,00 m de altura según CTE DB-SUA, compuesta por montantes cada 1,25 m y pasamanos en tubo cuadrado 40×40×2 mm, barrotes verticales en tubo cuadrado 20×20×2 mm con separación <=10 cm y placas de anclaje a frente o cara superior de forjado en pletina 60×8 mm. Galvanizada en caliente UNE-EN ISO 1461 y acabado dúplex en taller HAM mediante imprimación epoxi fosfatante 2C y dos manos de esmalte poliuretano alifático 2C color RAL (secado al aire, sin horno). Incluye anclajes químicos en acero inoxidable A4, transporte y montaje.",
+      "notas": "Referencia HAM contraste real: P-2026-0066 (barandilla barrotes 20×20 a 220 €/ml venta). Peso neto real a galvanizar: 15,40 kg/ml (tubo 40×40: 6,45 kg + barrotes 20×20: 8,20 kg + pletina 60×8: 0,75 kg). Superficie de pintura ~1,30 m²/ml. Nunca presupuestar pintura al horno.",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "Tubo cuadrado 40x40x2 S235",
+          "rendimiento": 2.95,
+          "unidad": "ml",
+          "nota": "pasamanos + inferior + montante c/1,25 m (inc. 6% merma)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Tubo cuadrado 20x20x2 S235",
+          "rendimiento": 8.3,
+          "unidad": "ml",
+          "nota": "8,5 barrotes/ml de 0,92 m (paso <=10 cm CTE + 6% merma)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Pletina 60x8 S275",
+          "rendimiento": 0.2,
+          "unidad": "ml",
+          "nota": "placas de anclaje 120×120 mm"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Hilo soldadura MIG/MAG ER70S-6",
+          "rendimiento": 0.14,
+          "unidad": "kg"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Imprimación epoxi fosfatante 2C",
+          "rendimiento": 0.29,
+          "unidad": "l",
+          "nota": "capa puente sobre galvanizado (~1,30 m²/ml)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Esmalte poliuretano 2C",
+          "rendimiento": 0.26,
+          "unidad": "l",
+          "nota": "2 manos acabado RAL exterior C4/C5 (sin horno)"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 1ª soldador",
+          "rendimiento": 1.25,
+          "unidad": "h",
+          "nota": "taller: corte, armado, soldadura y orificios drenaje galv."
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 3º",
+          "rendimiento": 0.45,
+          "unidad": "h",
+          "nota": "matizado, imprimación epoxi y esmalte poliuretano 2C"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 2º",
+          "rendimiento": 0.7,
+          "unidad": "h",
+          "nota": "montaje y nivelación en obra"
+        },
+        {
+          "tipo": "subcontrata",
+          "resumen": "Galvanizado en caliente UNE-EN ISO 1461",
+          "rendimiento": 15.4,
+          "unidad": "kg",
+          "precio": 0.85
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Transporte marítimo galvanizador Menorca (ida y vuelta)",
+          "rendimiento": 15.4,
+          "unidad": "kg",
+          "precio": 0.4
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Anclaje químico viniléster y varilla inox A4 M10",
+          "rendimiento": 3.2,
+          "unidad": "ud",
+          "precio": 2.2
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Consumibles soldadura/pintura y p.p. porte local",
+          "rendimiento": 1,
+          "unidad": "ml",
+          "precio": 5.5
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-REJA",
+      "resumen": "Reja fija de ventana, marco pletina 40×5 y barrotes Ø12 c/10 cm (galv. + pintura C4)",
+      "unidad": "m2",
+      "texto": "Reja fija de protección para ventana formada por marco perimetral de pletina de 40×5 mm y barrotes verticales de redondo macizo liso Ø12 mm cada 10-11 cm (cumpliendo hueco máximo de seguridad), soldada en taller con patillas/placas de fijación. Galvanizada en caliente UNE-EN ISO 1461 y pintada en taller HAM con imprimación epoxi fosfatante 2C y dos manos de esmalte poliuretano 2C (sin horno). Fijación a hueco con anclaje químico y varilla inoxidable A4.",
+      "notas": "Calculada para hueco tipo 1,00×1,00 m (~9 barrotes/m² + 4,20 ml de marco con merma). Peso neto real a galvanizar: 14,60 kg/m². En huecos alargados o pequeños (<0,80 m²) conviene ajustar marco y aplicar mínimo de montaje.",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "Redondo macizo liso 12 S235",
+          "rendimiento": 9,
+          "unidad": "ml",
+          "nota": "barrotes verticales c/11 cm (inc. 6% merma)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Pletina 40x5 S275",
+          "rendimiento": 4.2,
+          "unidad": "ml",
+          "nota": "marco perimetral y patillas (inc. 5% merma)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Hilo soldadura MIG/MAG ER70S-6",
+          "rendimiento": 0.1,
+          "unidad": "kg"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Imprimación epoxi fosfatante 2C",
+          "rendimiento": 0.18,
+          "unidad": "l"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Esmalte poliuretano 2C",
+          "rendimiento": 0.16,
+          "unidad": "l"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 1ª soldador",
+          "rendimiento": 1.3,
+          "unidad": "h",
+          "nota": "taller: corte, taladrado/armado y soldadura"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 3º",
+          "rendimiento": 0.3,
+          "unidad": "h",
+          "nota": "preparación y pintura 2C (sin horno)"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 2º",
+          "rendimiento": 0.65,
+          "unidad": "h",
+          "nota": "medición y montaje en hueco"
+        },
+        {
+          "tipo": "subcontrata",
+          "resumen": "Galvanizado en caliente UNE-EN ISO 1461",
+          "rendimiento": 14.6,
+          "unidad": "kg",
+          "precio": 0.85
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Transporte marítimo galvanizador Menorca (ida y vuelta)",
+          "rendimiento": 14.6,
+          "unidad": "kg",
+          "precio": 0.4
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Anclaje químico viniléster y espárragos inox A4 M10",
+          "rendimiento": 4,
+          "unidad": "ud",
+          "precio": 2.2
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Consumibles taller (discos, gas, disolvente)",
+          "rendimiento": 1,
+          "unidad": "m2",
+          "precio": 3.5
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-PTA-1H",
+      "resumen": "Puerta peatonal metálica 1 hoja (900×2050 mm), tubo 40×20×2 y chapa galv. 1,5 mm",
+      "unidad": "ud",
+      "texto": "Puerta metálica de paso de una hoja de 900×2050 mm, formada por cerco y bastidor de hoja en tubo rectangular galvanizado 40×20×2 mm con travesaños interiores de refuerzo, forrada en chapa lisa galvanizada de 1,5 mm, tres bisagras regulables reforzadas soldadas M16, cerradura de embutir inoxidable con cilindro europeo y juego de manillas inox. Retoque de soldaduras con zinc rico en frío y acabado en taller HAM con imprimación epoxi fosfatante 2C y dos manos de esmalte poliuretano 2C color RAL (sin horno). Incluye anclajes, transporte y montaje en obra.",
+      "notas": "Adaptada al estándar Menorca (tubo e=2 mm y chapa galvanizada para evitar oxidación prematura en C4). Superficie pintable ~4,50 m² (dos caras + cerco). Si lleva doble chapa + lana de roca o ventilación por lamas, añadir chapa adicional y 2 h de Oficial 1ª.",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "Tubo rectangular 40x20x2 galvanizado",
+          "rendimiento": 15,
+          "unidad": "ml",
+          "nota": "cerco + bastidor hoja + refuerzos (inc. 6% merma)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Chapa lisa galvanizada 1,5 mm",
+          "rendimiento": 2.05,
+          "unidad": "m2",
+          "nota": "1,85 m² hoja + 10% merma corte"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Bisagra regulable para soldar M16",
+          "rendimiento": 3,
+          "unidad": "ud"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Cerradura de embutir",
+          "rendimiento": 1,
+          "unidad": "ud",
+          "nota": "frente inoxidable con cilindro europeo"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Hilo soldadura MIG/MAG ER70S-6",
+          "rendimiento": 0.35,
+          "unidad": "kg"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Imprimación epoxi fosfatante 2C",
+          "rendimiento": 1,
+          "unidad": "l",
+          "nota": "4,50 m² ambas caras + cerco"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Esmalte poliuretano 2C",
+          "rendimiento": 0.9,
+          "unidad": "l",
+          "nota": "2 manos RAL exterior (sin horno)"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 1ª soldador",
+          "rendimiento": 4.5,
+          "unidad": "h",
+          "nota": "taller: armado, chapa, cajeado cerradura y bisagras"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 3º",
+          "rendimiento": 1,
+          "unidad": "h",
+          "nota": "limpieza, zinc frío y pintura 2C"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 2º",
+          "rendimiento": 2,
+          "unidad": "h",
+          "nota": "montaje, aplomado, sellado y reglaje en obra"
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Juego manillas/escudos inox, anclajes químicos A4 y sellado MS",
+          "rendimiento": 1,
+          "unidad": "ud",
+          "precio": 42
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Consumibles taller (discos, gas, zinc frío) y p.p. porte local",
+          "rendimiento": 1,
+          "unidad": "ud",
+          "precio": 25
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-PINT",
+      "resumen": "Sistema pintura exterior C4/C5-M: imprimación epoxi 2C + poliuretano 2C (sin horno)",
+      "unidad": "m2",
+      "texto": "Tratamiento superficial anticorrosivo en taller u obra para ambiente C4/C5-M de Menorca (norma HAM: sin horno), compuesto por limpieza mecánica grado St 3 y desengrasado, aplicación a pistola de una mano de imprimación epoxi fosfatante bicomponente de alta adherencia y dos manos de esmalte poliuretano alifático bicomponente en color RAL a elegir.",
+      "notas": "Compuesto auxiliar estándar de HAM (sustituye al esmalte sintético simple del borrador, que no aguanta el ambiente salino de Menorca). Nunca presupuestar pintura al horno. Para sobre-galvanizado usar imprimación epoxi fosfatante / puente de adherencia. Contraste real: P-2026-0051 (sistema C5 marino vendido a 50 €/m²).",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "Imprimación epoxi fosfatante 2C",
+          "rendimiento": 0.22,
+          "unidad": "l",
+          "nota": "1 mano 60-80 micras secas"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Esmalte poliuretano 2C",
+          "rendimiento": 0.2,
+          "unidad": "l",
+          "nota": "2 manos acabado alifático resistente UV/salinidad"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 3º",
+          "rendimiento": 0.2,
+          "unidad": "h",
+          "nota": "preparación mecánica St 3, lijado y desengrasado"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 2º",
+          "rendimiento": 0.35,
+          "unidad": "h",
+          "nota": "aplicación a pistola epoxi + 2 manos poliuretano 2C"
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Disolvente epoxi/poliuretano, catalizadores, lijas y enmascarado",
+          "rendimiento": 1,
+          "unidad": "m2",
+          "precio": 1.8
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-GALV",
+      "resumen": "Galvanizado en caliente UNE-EN ISO 1461 con logística marítima Menorca",
+      "unidad": "kg",
+      "texto": "Tratamiento anticorrosivo mediante galvanizado en caliente por inmersión en baño de zinc fundido según norma UNE-EN ISO 1461, incluyendo preparación de orificios de drenaje/venteo, limpieza de rebabas de zinc y transporte marítimo de ida y vuelta entre Menorca y planta galvanizadora en península.",
+      "notas": "Compuesto auxiliar por kg neto de acero. Tarifa real HAM confirmada en P-2026-0070 y P-2026-0071: 0,85 €/kg galvanizado + 0,40 €/kg transporte marítimo ida y vuelta desde Menorca (reducir transporte a 0,25 €/kg si el acero se compra y galvaniza directamente en península antes de embarcar a Menorca).",
+      "lineas": [
+        {
+          "tipo": "subcontrata",
+          "resumen": "Galvanizado en caliente por inmersión UNE-EN ISO 1461",
+          "rendimiento": 1,
+          "unidad": "kg",
+          "precio": 0.85
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Transporte marítimo Menorca ↔ galvanizador (ida y vuelta)",
+          "rendimiento": 1,
+          "unidad": "kg",
+          "precio": 0.4,
+          "nota": "usar 0,25 €/kg si viene galvanizado directo de proveedor peninsular"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 3º",
+          "rendimiento": 0.004,
+          "unidad": "h",
+          "nota": "preparación taladros drenaje, etiquetado, carga/descarga y repaso rebabas"
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-EST-LAM",
+      "resumen": "Estructura de perfiles laminados S275JR (IPE/HEB/UPN), imprimada y montada",
+      "unidad": "kg",
+      "texto": "Suministro, fabricación en taller y montaje en obra de estructura metálica en acero laminado en caliente S275JR (perfiles IPE, HEB, HEA, UPN) según UNE-EN 1090-2 EXC2, incluyendo cortes, placas de unión y anclaje, uniones atornilladas calidad 8.8 y/o soldadas MAG, preparación St 3 e imprimación antioxidante epoxi 2C en taller (sin horno), transporte marítimo a Menorca y montaje en obra con medios de elevación.",
+      "notas": "Base por kg neto de acero (incluye 5% de merma en la línea de perfil). Contraste HAM: P-2026-0050/0054/0058/0062 (estructuras vendidas entre 4,80 y 5,00 €/kg). Si va en exterior de Menorca, usar CMP-EST-GALV o añadir CMP-PINT sobre ~0,03 m²/kg.",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "IPE 200 S275",
+          "rendimiento": 1.05,
+          "unidad": "kg",
+          "nota": "sustituir por perfil real de proyecto (inc. 5% merma)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Hilo soldadura MIG/MAG ER70S-6",
+          "rendimiento": 0.012,
+          "unidad": "kg"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Imprimación epoxi fosfatante 2C",
+          "rendimiento": 0.007,
+          "unidad": "l",
+          "nota": "ratio ~0,032 m²/kg, sin horno"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 1ª soldador",
+          "rendimiento": 0.032,
+          "unidad": "h",
+          "nota": "taller: corte, taladrado, armado y soldadura placas/cartelas"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 2º",
+          "rendimiento": 0.02,
+          "unidad": "h",
+          "nota": "montaje, aplomado y atornillado/soldado en obra"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 3º",
+          "rendimiento": 0.006,
+          "unidad": "h",
+          "nota": "limpieza St 3 e imprimación epoxi en taller"
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Transporte marítimo Barcelona → Menorca (acero estructural)",
+          "rendimiento": 1.05,
+          "unidad": "kg",
+          "precio": 0.2
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Medios de elevación (camión pluma / grúa / PEMP) y porte local",
+          "rendimiento": 1,
+          "unidad": "kg",
+          "precio": 0.24
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Tornillería estructural cal. 8.8, gas MAG, discos y consumibles",
+          "rendimiento": 1,
+          "unidad": "kg",
+          "precio": 0.14
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-ESC-RECTA",
+      "resumen": "Escalera recta industrial, doble zanca UPN 140 y peldaños chapa lagrimada 3/5 mm (galv.)",
+      "unidad": "ml",
+      "texto": "Escalera metálica recta de 1,00 m de ancho útil (medida por metro lineal en proyección horizontal), formada por doble zanca en perfil laminado UPN 140 S275JR, peldaños plegados en chapa lagrimada antideslizante de 3/5 mm sobre soportes de angular L 40×40×4 mm y placas de anclaje en arranque y desembarco. Galvanizada en caliente según UNE-EN ISO 1461. Incluye anclajes químicos, transporte y montaje en obra. Barandilla no incluida (añadir CMP-BAR-ESC).",
+      "notas": "Corregido el peso real respecto al borrador (82 kg/ml frente a 48 kg/ml): en proyección horizontal 1 ml son ~1,20 ml inclinados × 2 zancas UPN 140 (38,4 kg) + ~3,3 peldaños chapa 3/5 mm (33,6 kg) + angulares (5,3 kg) + placas (4,7 kg) = 82 kg/ml. Si la escalera supera 4 m de altura o acceso difícil, añadir grúa.",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "UPN 140 S275",
+          "rendimiento": 2.5,
+          "unidad": "ml",
+          "nota": "2 zancas inclinadas (~1,20 ml/ml planta + 5% merma)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Chapa lagrimada 3/5 mm",
+          "rendimiento": 1.22,
+          "unidad": "m2",
+          "nota": "~3,3 peldaños/ml con plegado frontal y trasero (inc. 8% merma)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Angular L 40x40x4 S275",
+          "rendimiento": 2.2,
+          "unidad": "ml",
+          "nota": "soportes laterales de peldaños"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Chapa lisa negra 10 mm S275",
+          "rendimiento": 4.7,
+          "unidad": "kg",
+          "nota": "p.p. placas de anclaje arranque y desembarco"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Hilo soldadura MIG/MAG ER70S-6",
+          "rendimiento": 0.45,
+          "unidad": "kg"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 1ª soldador",
+          "rendimiento": 3.2,
+          "unidad": "h",
+          "nota": "taller: corte, trazado zancas, armado y soldadura"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 2º",
+          "rendimiento": 1.8,
+          "unidad": "h",
+          "nota": "montaje, nivelación y anclaje en obra"
+        },
+        {
+          "tipo": "subcontrata",
+          "resumen": "Galvanizado en caliente UNE-EN ISO 1461",
+          "rendimiento": 82,
+          "unidad": "kg",
+          "precio": 0.85
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Plegado CNC peldaños chapa lagrimada",
+          "rendimiento": 3.3,
+          "unidad": "ud",
+          "precio": 4.5
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Transporte marítimo galvanizador Menorca (ida y vuelta)",
+          "rendimiento": 82,
+          "unidad": "kg",
+          "precio": 0.4
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Anclajes químicos, tornillería galv., consumibles y p.p. camión pluma",
+          "rendimiento": 1,
+          "unidad": "ml",
+          "precio": 36
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-PINT-IMP",
+      "resumen": "Imprimación antioxidante epoxi 2C de taller (interior/C3, sin horno)",
+      "unidad": "m2",
+      "texto": "Preparación mecánica superficial grado St 3, desengrasado y aplicación a pistola en taller de una capa de imprimación antioxidante epoxi fosfatante bicomponente de secado rápido (60-80 micras secas, sin horno), apta para acero estructural en interior protegido o como base de taller antes de acabado en obra.",
+      "notas": "Compuesto auxiliar para estructuras interiores, dinteles y refuerzos (contraste: P-2026-0065, P-2026-0067, P-2026-0069). Coste material ~4,00 €/m² + MO.",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "Imprimación epoxi fosfatante 2C",
+          "rendimiento": 0.2,
+          "unidad": "l"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 3º",
+          "rendimiento": 0.25,
+          "unidad": "h",
+          "nota": "limpieza St 3, desengrasado y aplicación a pistola"
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Disolvente epoxi y consumibles de aplicación",
+          "rendimiento": 1,
+          "unidad": "m2",
+          "precio": 0.9
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-INOX-PAS",
+      "resumen": "Decapado, pasivado químico y satinado de acero inoxidable",
+      "unidad": "m2",
+      "texto": "Tratamiento químico de decapado y pasivado integral de cordones de soldadura y zonas térmicamente afectadas en acero inoxidable AISI 304/316, neutralizado, aclarado y repasado mecánico con acabado cepillado/satinado uniforme para garantizar la resistencia a corrosión marina C5-M.",
+      "notas": "Compuesto auxiliar obligatorio en toda fabricación en inoxidable para Menorca (sin pasivado los cordones TIG se oxidan en ambiente salino).",
+      "lineas": [
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 2º",
+          "rendimiento": 0.35,
+          "unidad": "h",
+          "nota": "aplicación gel, neutralizado y cepillado satinado"
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Gel decapante y pasivante químico para acero inoxidable",
+          "rendimiento": 1,
+          "unidad": "m2",
+          "precio": 2.8
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Discos vellón abrasivo, fibra satinado y EPIs químicos",
+          "rendimiento": 1,
+          "unidad": "m2",
+          "precio": 2.4
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-BAR-INOX316",
+      "resumen": "Barandilla marina en Acero Inox AISI 316L h=1,00 m, tubo 40×40×2 y barrotes Ø12",
+      "unidad": "ml",
+      "texto": "Barandilla exterior de alta resistencia marina (C5-M) en acero inoxidable calidad AISI 316L acabado satinado, de 1,00 m de altura según CTE DB-SUA. Formada por montantes cada 1,20 m y pasamanos en tubo cuadrado 40×40×2 mm, barrotes verticales en redondo macizo Ø12 mm con separación <=10 cm y placas base 100×100×8 mm con embellecedores. Soldadura TIG con protección argón, decapado y pasivado químico integral. Incluye anclajes químicos en acero inoxidable A4, transporte y montaje en obra.",
+      "notas": "Calidad obligatoria por defecto en costa, piscinas y terrazas expuestas de Menorca. Referencia especificación HAM: tubo 40×40×2 AISI 316 coste taller ~10-14,80 €/ml. Con soldadura láser se pueden reducir horas de Oficial 1ª en ~25%.",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "Tubo cuadrado 40x40x2 AISI 316",
+          "rendimiento": 3,
+          "unidad": "ml",
+          "nota": "pasamanos + inferior + montante c/1,20 m (inc. 8% merma)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Redondo macizo liso 12 AISI 316",
+          "rendimiento": 9.2,
+          "unidad": "ml",
+          "nota": "barrotes verticales paso <=10 cm CTE (inc. 8% merma)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Pletina 50x8 AISI 316",
+          "rendimiento": 0.2,
+          "unidad": "ml",
+          "nota": "placas base anclaje"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Varilla soldadura TIG AISI 316L",
+          "rendimiento": 0.12,
+          "unidad": "kg"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 1ª soldador",
+          "rendimiento": 1.9,
+          "unidad": "h",
+          "nota": "taller: corte, armado, soldadura TIG, cepillado y pasivado"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 2º",
+          "rendimiento": 0.85,
+          "unidad": "h",
+          "nota": "replanteo, anclaje químico y montaje en obra"
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Anclaje químico viniléster y varilla inox A4 M10 + embellecedores",
+          "rendimiento": 3.4,
+          "unidad": "ud",
+          "precio": 2.8
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Gas argón puro, discos inox, gel decapante/pasivante y p.p. porte",
+          "rendimiento": 1,
+          "unidad": "ml",
+          "precio": 9.5
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-BAR-VIDRIO",
+      "resumen": "Barandilla de vidrio laminar templado 8+8.2 con postes AISI 316L y pinzas",
+      "unidad": "ml",
+      "texto": "Barandilla acristalada exterior de 1,00 m de altura para ambiente marino C5-M, formada por postes de acero inoxidable AISI 316L en tubo cuadrado 40×40×2 mm cada 1,10 m con placa base 100×100×8 mm, pinzas de sujeción AISI 316 con gomas EPDM y paños de vidrio de seguridad laminar templado 8+8.2 mm (PVB/SentryGlas) con cantos pulidos industriales y taladros de seguridad. Incluye anclajes químicos en acero inoxidable A4, transporte con caballete y montaje completo en obra.",
+      "notas": "Contraste real HAM: P-2026-0047 (Hotel Sur, 55 ml con base 40×40×2 AISI 316L) y P-2026-0066 (Juzgados Ciutadella, vidrio 10+10+2,5 con petaca continua a 650 €/ml venta). Si lleva pasamanos superior ranurado o perfil U continuo sin postes, sustituir postes/pinzas por perfil U aluminio anodizado/inox.",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "Tubo cuadrado 40x40x2 AISI 316",
+          "rendimiento": 1.15,
+          "unidad": "ml",
+          "nota": "postes h=1,00 m cada 1,10 m (inc. 8% merma)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Pinza sujeción vidrio AISI 316",
+          "rendimiento": 3.6,
+          "unidad": "ud",
+          "nota": "4 pinzas por poste con gomas EPDM"
+        },
+        {
+          "tipo": "subcontrata",
+          "resumen": "Vidrio laminar templado 8+8.2 mm cantos pulidos (puesto Menorca)",
+          "rendimiento": 1.03,
+          "unidad": "m2",
+          "precio": 115,
+          "nota": "subir a 145 €/m² para 10+10.2 o mateado/opaco"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 1ª soldador",
+          "rendimiento": 0.8,
+          "unidad": "h",
+          "nota": "taller: corte, soldadura placas base TIG y pasivado postes"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 2º",
+          "rendimiento": 1.1,
+          "unidad": "h",
+          "nota": "obra: replanteo láser, anclaje postes y acristalado con ventosas"
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Placa base 100×100×8 AISI 316 con embellecedor",
+          "rendimiento": 0.95,
+          "unidad": "ud",
+          "precio": 14
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Anclaje químico viniléster y varilla inox A4 M10",
+          "rendimiento": 3.8,
+          "unidad": "ud",
+          "precio": 2.4
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Consumibles TIG/pasivado, silicona neutra y transporte caballete vidrio",
+          "rendimiento": 1,
+          "unidad": "ml",
+          "precio": 14
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-PAS-INOX316",
+      "resumen": "Pasamanos mural tubular Ø42,4×2 mm en Acero Inox AISI 316L",
+      "unidad": "ml",
+      "texto": "Pasamanos mural continuo en tubo redondo de acero inoxidable calidad marina AISI 316L de Ø42,4×2 mm acabado satinado, con soportes acodados a pared cada 1,20 m mediante pletina/roseta inoxidable y tapas finales soldadas y repasadas. Fijación mediante tacos químicos y tornillería inoxidable A4. Incluye replanteo, transporte y montaje en obra.",
+      "notas": "Contraste real HAM: P-2026-0066 (pasamanos mural Ø40 vendido a 80 €/ml en acero pintado). Esta plantilla está en AISI 316L para exterior/escaleras de Menorca.",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "Tubo redondo 42,4x2 AISI 316",
+          "rendimiento": 1.08,
+          "unidad": "ml",
+          "nota": "incluye 8% merma"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Soporte mural pasamanos AISI 316",
+          "rendimiento": 0.9,
+          "unidad": "ud",
+          "nota": "1 soporte cada 1,15-1,20 m"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Varilla soldadura TIG AISI 316L",
+          "rendimiento": 0.03,
+          "unidad": "kg"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 1ª soldador",
+          "rendimiento": 0.45,
+          "unidad": "h",
+          "nota": "taller: corte, codos/tapas TIG y pasivado"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 2º",
+          "rendimiento": 0.45,
+          "unidad": "h",
+          "nota": "obra: replanteo, taladrado y fijación a muro"
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Anclajes químicos y tornillería inox A4 + tapas finales y consumibles",
+          "rendimiento": 1,
+          "unidad": "ml",
+          "precio": 6.5
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-ESC-TRAMEX",
+      "resumen": "Escalera industrial de servicio, zancas UPN 140 y peldaños Tramex galv. (ISO 14122-3)",
+      "unidad": "ml",
+      "texto": "Escalera metálica industrial de servicio de 1,00 m de ancho según UNE-EN ISO 14122-3 (medida por metro lineal en proyección horizontal), compuesta por doble zanca en perfil UPN 140 S275JR galvanizada en caliente UNE-EN ISO 1461 con taladros mecanizados, peldaños prefabricados antideslizantes de rejilla Tramex galvanizada 1000×270 mm con frente perforado atornillados con pernería M12 galvanizada, y placas de anclaje en extremos. Incluye transporte y montaje en obra. Barandilla aparte.",
+      "notas": "Contraste real HAM: P-2026-0042 (escalera en pozo 5,73 m con 26 peldaños Tramex) y especificación maestra (peldaño Tramex PVP ref. 70 €/ud). Solo se galvanizan zancas y placas (~43 kg/ml), ya que los peldaños Tramex vienen galvanizados de fábrica.",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "UPN 140 S275",
+          "rendimiento": 2.5,
+          "unidad": "ml",
+          "nota": "2 zancas inclinadas (~38,4 kg netos/ml)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Peldaño tramex galvanizado 1000x270",
+          "rendimiento": 3.3,
+          "unidad": "ud",
+          "nota": "con frente antideslizante y placas laterales atornillables"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Chapa lisa negra 10 mm S275",
+          "rendimiento": 4.6,
+          "unidad": "kg",
+          "nota": "placas de anclaje arranque y desembarco"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Hilo soldadura MIG/MAG ER70S-6",
+          "rendimiento": 0.18,
+          "unidad": "kg"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 1ª soldador",
+          "rendimiento": 2.4,
+          "unidad": "h",
+          "nota": "taller: corte zancas, taladrado soporte peldaños y placas"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 2º",
+          "rendimiento": 1.6,
+          "unidad": "h",
+          "nota": "montaje atornillado y nivelación en obra"
+        },
+        {
+          "tipo": "subcontrata",
+          "resumen": "Galvanizado en caliente UNE-EN ISO 1461 (zancas y placas)",
+          "rendimiento": 43,
+          "unidad": "kg",
+          "precio": 0.85
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Transporte marítimo galvanizador y peldaños Tramex (Menorca)",
+          "rendimiento": 75,
+          "unidad": "kg",
+          "precio": 0.35
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Tornillería galvanizada M12, anclajes químicos y p.p. camión pluma",
+          "rendimiento": 1,
+          "unidad": "ml",
+          "precio": 32
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-ESC-ZANCA",
+      "resumen": "Escalera arquitectónica interior de zanca central tubo 200×100×5 (preparada para madera)",
+      "unidad": "ml",
+      "texto": "Estructura metálica para escalera arquitectónica interior (medida por ml en proyección horizontal), formada por viga zanca central en tubo estructural rectangular 200×100×5 mm S275JR, bandejas soporte de peldaños cortadas con láser en chapa de 8 mm preparadas y taladradas para fijación de huellas de madera noble (madera no incluida), y placas de anclaje a forjados. Soldaduras repasadas vistas y acabado en taller HAM con imprimación epoxi 2C y dos manos de esmalte poliuretano 2C satinado/mate color RAL 9005 (sin horno). Incluye replanteo láser, transporte y montaje.",
+      "notas": "Contraste real HAM: P-2026-0005 y P-2026-0045. Excluir explícitamente huellas de madera y demolición salvo que se presupuesten como partida aparte.",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "Tubo rectangular 200x100x5 S275",
+          "rendimiento": 1.35,
+          "unidad": "ml",
+          "nota": "viga zanca central inclinada (inc. 8% merma)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Chapa lisa negra 8 mm S275",
+          "rendimiento": 24,
+          "unidad": "kg",
+          "nota": "~3,3 bandejas soporte peldaños + cartelas y placas anclaje"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Hilo soldadura MIG/MAG ER70S-6",
+          "rendimiento": 0.4,
+          "unidad": "kg"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Imprimación epoxi fosfatante 2C",
+          "rendimiento": 0.4,
+          "unidad": "l",
+          "nota": "~1,80 m²/ml de superficie vista"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Esmalte poliuretano 2C",
+          "rendimiento": 0.36,
+          "unidad": "l",
+          "nota": "2 manos acabado RAL mate (sin horno)"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 1ª soldador",
+          "rendimiento": 4.5,
+          "unidad": "h",
+          "nota": "taller: trazado precisión, corte, soldadura fina y repasado invisible"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 3º",
+          "rendimiento": 0.8,
+          "unidad": "h",
+          "nota": "lijado fino y pintura epoxi + poliuretano 2C"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 2º",
+          "rendimiento": 2.2,
+          "unidad": "h",
+          "nota": "replanteo láser y montaje en interior de vivienda"
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Corte láser CNC de bandejas/placas y porte marítimo",
+          "rendimiento": 24,
+          "unidad": "kg",
+          "precio": 1.15
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Anclajes químicos estructurales, masilla metálica, discos y porte local",
+          "rendimiento": 1,
+          "unidad": "ml",
+          "precio": 28
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-ESC-MARINERA",
+      "resumen": "Escalera marinera vertical con jaula guardacuerpos (ISO 14122-4, galvanizada)",
+      "unidad": "ml",
+      "texto": "Escalera fija vertical tipo marinera según norma UNE-EN ISO 14122-4, de 450 mm de anchura libre, formada por dos largueros de pletina 50×8 mm, peldaños antideslizantes de redondo Ø20 mm cada 300 mm, jaula de protección guardacuerpos de Ø700 mm en pletina 40×5 mm con 5 montantes verticales y soportes de fijación a fachada/muro cada 2,00 m. Acabado galvanizado en caliente UNE-EN ISO 1461. Incluye anclajes químicos en acero inoxidable A4, transporte y montaje en obra.",
+      "notas": "La jaula guardacuerpos es obligatoria a partir de 3,00 m de altura de caída; si la escalera es <3 m sin jaula, eliminar la pletina 40×5 y bajar galvanizado a 17 kg/ml. Si se pide en AISI 316 (como opcional AENA P-2026-0044), cambiar perfiles a 316 y sustituir galvanizado por pasivado.",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "Pletina 50x8 S275",
+          "rendimiento": 2.1,
+          "unidad": "ml",
+          "nota": "2 largueros verticales (6,60 kg/ml)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Redondo macizo liso 20 S235",
+          "rendimiento": 1.6,
+          "unidad": "ml",
+          "nota": "3,3 peldaños/ml de 0,45 m (3,95 kg/ml)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Pletina 40x5 S275",
+          "rendimiento": 7.5,
+          "unidad": "ml",
+          "nota": "aros Ø700 mm + 5 montantes jaula + soportes muro (~11,8 kg/ml)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Hilo soldadura MIG/MAG ER70S-6",
+          "rendimiento": 0.25,
+          "unidad": "kg"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 1ª soldador",
+          "rendimiento": 1.8,
+          "unidad": "h",
+          "nota": "taller: curvado aros, taladrado/armado y soldadura"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 2º",
+          "rendimiento": 1.1,
+          "unidad": "h",
+          "nota": "montaje en altura y fijación a paramento"
+        },
+        {
+          "tipo": "subcontrata",
+          "resumen": "Galvanizado en caliente UNE-EN ISO 1461",
+          "rendimiento": 23,
+          "unidad": "kg",
+          "precio": 0.85
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Transporte marítimo galvanizador Menorca (ida y vuelta)",
+          "rendimiento": 23,
+          "unidad": "kg",
+          "precio": 0.4
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Anclajes químicos varilla inox A4 M12 y consumibles taller",
+          "rendimiento": 1,
+          "unidad": "ml",
+          "precio": 12
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-REJA-ABAT",
+      "resumen": "Reja abatible de seguridad con marco tubular, barrotes Ø14 y cerradura (galv. + 2C)",
+      "unidad": "m2",
+      "texto": "Reja abatible/practicable de seguridad para hueco de ventana o balconera, formada por cerco fijo en tubo cuadrado 40×40×2 mm, hoja en tubo rectangular 40×20×2 mm, barrotes verticales de redondo macizo Ø14 mm cada 11 cm, bisagras de seguridad soldadas y cerradura de embutir con cilindro europeo y llave. Galvanizada en caliente UNE-EN ISO 1461 y pintada en taller HAM con imprimación epoxi 2C y dos manos de esmalte poliuretano 2C (sin horno). Incluye anclajes químicos A4, transporte y montaje.",
+      "notas": "Peso neto aprox. 22,5 kg/m² (para huecos ~1,5-2,0 m²). En huecos pequeños (<1,2 m²) comprobar que el coste de cerradura y bisagras queda cubierto.",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "Tubo cuadrado 40x40x2 S235",
+          "rendimiento": 2.4,
+          "unidad": "ml",
+          "nota": "cerco perimetral fijo"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Tubo rectangular 40x20x2 S235",
+          "rendimiento": 2.6,
+          "unidad": "ml",
+          "nota": "bastidor de hoja abatible"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Redondo macizo liso 14 S235",
+          "rendimiento": 8.8,
+          "unidad": "ml",
+          "nota": "barrotes macizos Ø14 mm (~10,6 kg/m²)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Bisagra regulable para soldar M16",
+          "rendimiento": 1.5,
+          "unidad": "ud",
+          "nota": "p.p. 3 bisagras por hueco tipo de 2 m²"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Cerradura de embutir",
+          "rendimiento": 0.5,
+          "unidad": "ud",
+          "nota": "p.p. 1 cerradura por hoja tipo de 2 m² (ajustar a 1 si es 1 m²)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Hilo soldadura MIG/MAG ER70S-6",
+          "rendimiento": 0.16,
+          "unidad": "kg"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Imprimación epoxi fosfatante 2C",
+          "rendimiento": 0.25,
+          "unidad": "l"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Esmalte poliuretano 2C",
+          "rendimiento": 0.22,
+          "unidad": "l"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 1ª soldador",
+          "rendimiento": 2,
+          "unidad": "h",
+          "nota": "taller: cerco, hoja, barrotes, cajeado cerradura y bisagras"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 3º",
+          "rendimiento": 0.4,
+          "unidad": "h",
+          "nota": "preparación y pintura 2C (sin horno)"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 2º",
+          "rendimiento": 0.9,
+          "unidad": "h",
+          "nota": "montaje, nivelación y ajuste en obra"
+        },
+        {
+          "tipo": "subcontrata",
+          "resumen": "Galvanizado en caliente UNE-EN ISO 1461",
+          "rendimiento": 22.5,
+          "unidad": "kg",
+          "precio": 0.85
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Transporte marítimo galvanizador Menorca (ida y vuelta)",
+          "rendimiento": 22.5,
+          "unidad": "kg",
+          "precio": 0.4
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Anclajes químicos inox A4 y consumibles taller",
+          "rendimiento": 1,
+          "unidad": "m2",
+          "precio": 11
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-PTA-PEAT-VAL",
+      "resumen": "Puerta peatonal de vallado/finca (1,00×1,80 m), postes 60×60×2 y chapa ciega galv.",
+      "unidad": "ud",
+      "texto": "Puerta peatonal exterior abatible de una hoja de 1,00×1,80 m para cerramiento perimetral, formada por dos postes empotrados en tubo cuadrado galvanizado 60×60×2 mm (L=2,30 m), bastidor de hoja en tubo galvanizado 40×40×2 mm con travesaño intermedio, forro en chapa grecada ciega galvanizada e=0,60 mm, dos bisagras reforzadas soldadas y cerradura de embutir con cilindro y manilla. Cordones de soldadura repasados con zinc rico en frío. Incluye excavación/hormigonado de 2 postes, transporte y montaje en obra.",
+      "notas": "Calibrada exactamente con P-2026-0071 partida 02.03 (Cuartel de Santiago Maó: venta 1.280 €/ud, taller 6 h + montaje 4 h). Si se solicita color RAL, añadir pintura 2C sobre ~4,2 m².",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "Tubo cuadrado 60x60x2 galvanizado",
+          "rendimiento": 4.8,
+          "unidad": "ml",
+          "nota": "2 postes L=2,30 m empotrados (inc. merma)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Tubo cuadrado 40x40x2 galvanizado",
+          "rendimiento": 7.2,
+          "unidad": "ml",
+          "nota": "bastidor hoja 1,00×1,80 m + travesaño central"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Chapa grecada galvanizada 0,6 mm",
+          "rendimiento": 2.2,
+          "unidad": "m2",
+          "nota": "1,80 m² netos + merma"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Bisagra regulable para soldar M16",
+          "rendimiento": 2,
+          "unidad": "ud"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Cerradura de embutir",
+          "rendimiento": 1,
+          "unidad": "ud"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Hilo soldadura MIG/MAG ER70S-6",
+          "rendimiento": 0.25,
+          "unidad": "kg"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 1ª soldador",
+          "rendimiento": 6,
+          "unidad": "h",
+          "nota": "taller: corte, armado, cajeado cerradura, chapa y zinc frío"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 2º",
+          "rendimiento": 4,
+          "unidad": "h",
+          "nota": "obra: pozos postes, hormigonado, colgado y reglaje"
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Hormigón 2 postes, tornillería EPDM, zinc frío, consumibles y porte local",
+          "rendimiento": 1,
+          "unidad": "ud",
+          "precio": 65
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-CAN-ABAT-2H",
+      "resumen": "Cancela abatible 2 hojas con barrotes (3,50×1,30 m), tubo 40×40 y barrotes 20×20 (galv. + 2C)",
+      "unidad": "ud",
+      "texto": "Juego de cancela metálica exterior abatible de dos hojas simétricas (medida tipo 3,50×1,30 m), fabricada en bastidor de tubo cuadrado 40×40×2 mm y barrotes verticales en tubo cuadrado 20×20×2 mm cada 11 cm, con pletinas de fijación a pilares existentes, cuatro bisagras regulables reforzadas M20, cerradura inoxidable y pasador vertical con casquillo al suelo. Galvanizada en caliente UNE-EN ISO 1461 y acabado en taller HAM con imprimación epoxi fosfatante 2C y dos manos de esmalte poliuretano 2C color RAL (sin horno). Incluye replanteo, anclajes químicos A4, transporte y montaje.",
+      "notas": "Calibrada con P-2026-0059 (4 juegos de cancelas finca Alaior - Inversiones Granian SL). Peso neto a galvanizar: ~92 kg/ud (tubo 40×40: 46 kg + barrotes 20×20: 36 kg + pletinas: 10 kg). Si el cliente opta por sistema C4 sin galvanizado previo (interior de isla), retirar las líneas de galvanizado y transporte marítimo.",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "Tubo cuadrado 40x40x2 S235",
+          "rendimiento": 21,
+          "unidad": "ml",
+          "nota": "bastidores 2 hojas + travesaños (inc. 6% merma)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Tubo cuadrado 20x20x2 S235",
+          "rendimiento": 36,
+          "unidad": "ml",
+          "nota": "~28 barrotes verticales de 1,22 m (inc. 6% merma)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Pletina 50x8 S275",
+          "rendimiento": 3,
+          "unidad": "ml",
+          "nota": "pletinas fijación pilares y tapajuntas central"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Bisagra regulable para soldar M20",
+          "rendimiento": 4,
+          "unidad": "ud"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Cerradura de embutir",
+          "rendimiento": 1,
+          "unidad": "ud",
+          "nota": "frente inoxidable con tirador/manilla"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Hilo soldadura MIG/MAG ER70S-6",
+          "rendimiento": 0.65,
+          "unidad": "kg"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Imprimación epoxi fosfatante 2C",
+          "rendimiento": 1.65,
+          "unidad": "l",
+          "nota": "~7,5 m² de superficie pintable"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Esmalte poliuretano 2C",
+          "rendimiento": 1.5,
+          "unidad": "l",
+          "nota": "2 manos acabado RAL exterior (sin horno)"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 1ª soldador",
+          "rendimiento": 11,
+          "unidad": "h",
+          "nota": "taller: corte, armado 2 hojas, barrotes, herrajes y drenajes"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 3º",
+          "rendimiento": 2.2,
+          "unidad": "h",
+          "nota": "preparación y pintura epoxi + poliuretano 2C"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 2º",
+          "rendimiento": 6,
+          "unidad": "h",
+          "nota": "replanteo, montaje sobre pilares y reglaje en obra"
+        },
+        {
+          "tipo": "subcontrata",
+          "resumen": "Galvanizado en caliente UNE-EN ISO 1461",
+          "rendimiento": 92,
+          "unidad": "kg",
+          "precio": 0.85
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Transporte marítimo galvanizador Menorca (ida y vuelta)",
+          "rendimiento": 92,
+          "unidad": "kg",
+          "precio": 0.4
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Pasador suelo con casquillo, anclajes químicos A4 M12 (12 uds) y porte local",
+          "rendimiento": 1,
+          "unidad": "ud",
+          "precio": 135
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-POR-ABAT-VEH",
+      "resumen": "Portón vehicular abatible 2 hojas (5,00×1,80 m), postes 80×80×3 y chapa ciega galv.",
+      "unidad": "ud",
+      "texto": "Portón vehicular metálico abatible de dos hojas (5,00×1,80 m), formado por dos postes estructurales empotrados en tubo cuadrado galvanizado 80×80×3 mm (L=2,40 m), bastidores de hoja en tubo galvanizado 50×50×2 mm con travesaños y diagonales antiviento en tubo 40×40×2 mm, revestimiento en chapa grecada ciega galvanizada e=0,60 mm, cuatro bisagras pesadas M24 con rodamiento, cerrojo central para candado y dos pasadores verticales al suelo con casquillos. Repaso de soldaduras con zinc rico en frío. Incluye apertura y hormigonado de pozos de postes, transporte y montaje.",
+      "notas": "Calibrado con P-2026-0071 partida 02.02 (Cuartel de Santiago Maó: venta 4.500 €/ud, taller 14 h + montaje 8 h). Atención en Menorca al efecto vela del viento en hojas ciegas de 2,50 m: mantener postes 80×80×3 bien cimentados y diagonales interiores.",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "Tubo cuadrado 80x80x3 galvanizado",
+          "rendimiento": 5.2,
+          "unidad": "ml",
+          "nota": "2 postes empotrados L=2,40 m + merma"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Tubo cuadrado 50x50x2 galvanizado",
+          "rendimiento": 21,
+          "unidad": "ml",
+          "nota": "bastidores perimetrales de 2 hojas 2,50×1,80 m"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Tubo cuadrado 40x40x2 galvanizado",
+          "rendimiento": 12,
+          "unidad": "ml",
+          "nota": "travesaños horizontales y diagonales antiviento"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Chapa grecada galvanizada 0,6 mm",
+          "rendimiento": 10,
+          "unidad": "m2",
+          "nota": "9,00 m² netos + 11% merma"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Bisagra regulable para soldar M24",
+          "rendimiento": 4,
+          "unidad": "ud",
+          "nota": "bisagras reforzadas con rodamiento"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Hilo soldadura MIG/MAG ER70S-6",
+          "rendimiento": 0.85,
+          "unidad": "kg"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 1ª soldador",
+          "rendimiento": 14,
+          "unidad": "h",
+          "nota": "taller: corte, armado 2 hojas, chapa, herrajes y zinc frío"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 2º",
+          "rendimiento": 8,
+          "unidad": "h",
+          "nota": "obra: excavación/hormigonado 2 postes, colgado y reglaje"
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Cerrojo pesado, 2 pasadores suelo con casquillos, hormigón 0,25 m³ y tornillería",
+          "rendimiento": 1,
+          "unidad": "ud",
+          "precio": 165
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Consumibles soldadura, zinc frío y transporte camión pluma local",
+          "rendimiento": 1,
+          "unidad": "ud",
+          "precio": 140
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-POR-CORR-AUT",
+      "resumen": "Portón corredero vehicular automatizado (4,00×2,00 m), bastidor 80×40 y motorización CE",
+      "unidad": "ud",
+      "texto": "Portón corredero vehicular metálico motorizado de 4,00×2,00 m de paso libre (longitud total con cola de contrapeso ~5,20 m), formado por bastidor en tubo estructural 80×40×3 mm, travesaños en tubo 40×40×2 mm y forro en chapa lisa de 2 mm (o barrotes/lamas según diseño), carril guía atornillado/soldado, dos ruedas de acero con rodamiento sellado, puente guía superior con rodillos de nylon y tope final. Galvanizado en caliente UNE-EN ISO 1461 y acabado en taller HAM con imprimación epoxi 2C y poliuretano 2C RAL (sin horno). Incluye kit de motorización corredera 800 kg con cremallera, cuadro de mando, 2 mandos, fotocélulas, banda sensible y luz destellante según Directiva Máquinas 2006/42/CE, transporte y montaje. Excluye obra civil de zapata/carril y acometida eléctrica.",
+      "notas": "Contraste real HAM: P-2026-0066 (cancela corredera aut. 3,50×2,10 m vendida a 6.500 €). Peso neto acero ~260 kg (tubo 80×40×3: 94 kg + tubo 40×40×2: 42 kg + chapa 2 mm: 124 kg). Verificar siempre en obra espacio lateral de apertura (>=5,30 m) y nivelación del suelo.",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "Tubo rectangular 80x40x3 S235",
+          "rendimiento": 19,
+          "unidad": "ml",
+          "nota": "bastidor principal + cola contrapeso (inc. 6% merma)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Tubo cuadrado 40x40x2 S235",
+          "rendimiento": 19,
+          "unidad": "ml",
+          "nota": "montantes intermedios y travesaños de refuerzo"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Chapa lisa negra 2 mm",
+          "rendimiento": 8.8,
+          "unidad": "m2",
+          "nota": "8,00 m² netos + 10% merma (sustituir por barrotes si es abierto)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Hilo soldadura MIG/MAG ER70S-6",
+          "rendimiento": 1.2,
+          "unidad": "kg"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Imprimación epoxi fosfatante 2C",
+          "rendimiento": 4.2,
+          "unidad": "l",
+          "nota": "~19 m² pintables ambas caras y bastidor"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Esmalte poliuretano 2C",
+          "rendimiento": 3.8,
+          "unidad": "l",
+          "nota": "2 manos RAL exterior (sin horno)"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 1ª soldador",
+          "rendimiento": 18,
+          "unidad": "h",
+          "nota": "taller: corte, armado, ruedas, cremallera, chapa y drenajes"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 3º",
+          "rendimiento": 4,
+          "unidad": "h",
+          "nota": "preparación y pintura epoxi + poliuretano 2C"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 2º",
+          "rendimiento": 10,
+          "unidad": "h",
+          "nota": "obra: montaje carril, izado hoja, instalación motor y pruebas CE"
+        },
+        {
+          "tipo": "subcontrata",
+          "resumen": "Galvanizado en caliente UNE-EN ISO 1461",
+          "rendimiento": 260,
+          "unidad": "kg",
+          "precio": 0.85
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Transporte marítimo galvanizador Menorca (ida y vuelta)",
+          "rendimiento": 260,
+          "unidad": "kg",
+          "precio": 0.4
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Kit motorización corredera 800 kg + 5 m cremallera + seguridades CE",
+          "rendimiento": 1,
+          "unidad": "ud",
+          "precio": 620
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Carril suelo 9 m, 2 ruedas canal V, puente guía, topes y camión pluma",
+          "rendimiento": 1,
+          "unidad": "ud",
+          "precio": 340
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-PTA-FORJA-LASER",
+      "resumen": "Puerta doble hoja estilo forja con adornos láser CNC 10 mm en Inox AISI 304 (1,80×1,80 m)",
+      "unidad": "ud",
+      "texto": "Puerta exterior abatible de doble hoja estilo forja artística (~1,80×1,80 m con arco superior), fabricada íntegramente en acero inoxidable AISI 304 con bastidores curvados en tubo 40×40×2 mm, arco interior en tubo 40×20×2 mm, barrotes macizos cuadrados 14×14 mm y ornamentos/volutas cortados a láser CNC en chapa maciza de 10 mm. Seis bisagras regulables reforzadas en acero inoxidable, cerradura exterior inoxidable, pasador al suelo y anclajes químicos A4. Acabado negro mate exterior en taller HAM mediante matizado, imprimación epoxi fosfatante y dos manos de poliuretano alifático 2C RAL 9005 (sin horno). Incluye replanteo, diseño CAD, transporte y montaje.",
+      "notas": "Calibrada con P-2026-0064 (Kenneth Byrne: CDT 4.540 €, Base 7.550 € en AISI 304; suplemento AISI 316 marino +1.100 € + IVA). Si está en primera línea de costa, cambiar tubos, barras y chapa láser a AISI 316.",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "Tubo cuadrado 40x40x2 AISI 304",
+          "rendimiento": 18,
+          "unidad": "ml",
+          "nota": "bastidores curvados y postes (3 barras de 6 m)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Tubo rectangular 40x20x2 AISI 304",
+          "rendimiento": 6,
+          "unidad": "ml",
+          "nota": "arco interior y refuerzos"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Cuadrado macizo 14x14 AISI 304",
+          "rendimiento": 20,
+          "unidad": "ml",
+          "nota": "barrotes macizos verticales"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Varilla soldadura TIG AISI 316L",
+          "rendimiento": 1,
+          "unidad": "kg"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Imprimación epoxi fosfatante 2C",
+          "rendimiento": 1.6,
+          "unidad": "l",
+          "nota": "puente adherencia específico sobre inox matizado"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Esmalte poliuretano 2C",
+          "rendimiento": 1.5,
+          "unidad": "l",
+          "nota": "2 manos negro RAL 9005 (sin horno)"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 1ª soldador",
+          "rendimiento": 28,
+          "unidad": "h",
+          "nota": "taller: curvado, armado de forja, soldadura TIG y repasado fino"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 3º",
+          "rendimiento": 4,
+          "unidad": "h",
+          "nota": "matizado integral inox y pintura epoxi + poliuretano 2C"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 2º",
+          "rendimiento": 10,
+          "unidad": "h",
+          "nota": "replanteo, CAD/DXF e instalación completa en obra"
+        },
+        {
+          "tipo": "subcontrata",
+          "resumen": "Corte láser CNC adornos forja en chapa AISI 304 e=10 mm (~1,75 m²)",
+          "rendimiento": 1,
+          "unidad": "ud",
+          "precio": 1150
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "6 bisagras inox reforzadas, cerradura exterior inox, pasador y anclajes A4",
+          "rendimiento": 1,
+          "unidad": "ud",
+          "precio": 310
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Porte marítimo láser + gas argón, consumibles inox y transporte protegido",
+          "rendimiento": 1,
+          "unidad": "ud",
+          "precio": 220
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-VAL-CHAPA",
+      "resumen": "Vallado perimetral chapa ciega galvanizada h=1,80 m con postes omega c/2 m",
+      "unidad": "ml",
+      "texto": "Suministro en propiedad y montaje de vallado perimetral ciego de 1,80 m de altura, formado por chapa grecada galvanizada e=0,60 mm fijada mediante tornillería autotaladrante galvanizada con arandela EPDM sobre dos correas horizontales continuas y postes metálicos galvanizados tipo omega (L=2,30 m) cada 2,00 m empotrados en dados de hormigón. Incluye replanteo, apertura de pozos, hormigonado y transporte a obra. No incluye desmontaje ni retirada posterior.",
+      "notas": "Calibrado exactamente con P-2026-0071 partida 02.01 (Cuartel de Santiago Maó: 180 ml vendidos a 90 €/ml en propiedad, 56 h de montaje totales = 0,31 h/ml).",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "Chapa grecada galvanizada 0,6 mm",
+          "rendimiento": 1.9,
+          "unidad": "m2",
+          "nota": "h=1,80 m + solape/merma"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Perfil omega galvanizado 60x30x2",
+          "rendimiento": 1.2,
+          "unidad": "ml",
+          "nota": "postes verticales L=2,30 m cada 2,00 m"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Perfil omega galvanizado 40x20x1,5",
+          "rendimiento": 2.05,
+          "unidad": "ml",
+          "nota": "2 correas horizontales continuas"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 2º",
+          "rendimiento": 0.32,
+          "unidad": "h",
+          "nota": "obra: replanteo, pozos, hormigonado postes y montaje chapa"
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Hormigón pozos, tornillería autotaladrante EPDM y p.p. porte local",
+          "rendimiento": 1,
+          "unidad": "ml",
+          "precio": 5.8
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-VAL-CORTEN",
+      "resumen": "Vallado arquitectónico en chapa Acero Corten 6 mm (h=2,00 m) con montantes",
+      "unidad": "ml",
+      "texto": "Suministro, fabricación y montaje de vallado perimetral arquitectónico de 2,00 m de altura en chapa de acero Corten (S355J2W) de 6 mm de espesor, modulada y plegada/rigidizada sobre montantes en tubo rectangular Corten 80×40×3 mm cada 1,50 m con placas base de 10 mm. Fijación sobre muro/zuncho mediante anclajes químicos en acero inoxidable A4. Acabado acero Corten directo natural. Incluye transporte marítimo a Menorca y montaje con camión pluma.",
+      "notas": "Calibrado con P-2026-0066 (Juzgados Ciutadella: 112,36 ml de vallado chapa 6 mm acero Corten directo vendidos a 698 €/ml). Peso elevado (~112 kg/ml): imprescindible camión pluma o manipulador telescópico para montaje.",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "Chapa acero Corten 6 mm",
+          "rendimiento": 2.15,
+          "unidad": "m2",
+          "nota": "2,00 m² netos + 7,5% merma (~101 kg/ml)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Tubo rectangular 80x40x3 acero Corten",
+          "rendimiento": 1.45,
+          "unidad": "ml",
+          "nota": "montantes verticales c/1,50 m (~7,5 kg/ml)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Chapa acero Corten 10 mm",
+          "rendimiento": 3.5,
+          "unidad": "kg",
+          "nota": "placas base de anclaje"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Hilo soldadura MIG/MAG Corten",
+          "rendimiento": 0.25,
+          "unidad": "kg"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 1ª soldador",
+          "rendimiento": 1.6,
+          "unidad": "h",
+          "nota": "taller: corte, armado paneles y soldadura placas/montantes"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 2º",
+          "rendimiento": 1.1,
+          "unidad": "h",
+          "nota": "obra: replanteo, izado y anclaje químico"
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Corte láser/plegado CNC chapa Corten 6 mm",
+          "rendimiento": 1,
+          "unidad": "ml",
+          "precio": 22
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Transporte marítimo Barcelona → Menorca (acero Corten)",
+          "rendimiento": 112,
+          "unidad": "kg",
+          "precio": 0.2
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Anclajes químicos A4 M12, consumibles y p.p. camión pluma",
+          "rendimiento": 1,
+          "unidad": "ml",
+          "precio": 28
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-VAL-MALLA",
+      "resumen": "Cerramiento de malla simple torsión plastificada verde h=2,00 m con postes galv.",
+      "unidad": "ml",
+      "texto": "Suministro e instalación de vallado perimetral con malla de simple torsión 50×14 galvanizada y plastificada en color verde RAL 6005 de 2,00 m de altura, sobre postes de tubo redondo galvanizado plastificado Ø48×1,5 mm cada 3,00 m empotrados en dados de hormigón, tornapuntas de arranque/esquina cada 25-30 m, tres filas de alambre tensor, tensores y grapas de atado. Incluye replanteo, excavación de hoyos, hormigonado y montaje.",
+      "notas": "Contraste HAM: P-2026-0041 (restitución alambrada h=3,00 m Hotel Princesa Playa a 210 €/ml con retirada y terreno complejo). Para h=3,00 m incrementar malla 50%, postes a Ø60 y horas +35%.",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "Malla simple torsión 50x14 plastificada h=2,00 m",
+          "rendimiento": 1.05,
+          "unidad": "ml"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Poste redondo 48x1,5 galvanizado plastificado",
+          "rendimiento": 0.9,
+          "unidad": "ml",
+          "nota": "1 poste L=2,50 m c/3 m + p.p. tornapuntas"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 2º",
+          "rendimiento": 0.45,
+          "unidad": "h",
+          "nota": "obra: replanteo, tensado y remates"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 3º",
+          "rendimiento": 0.35,
+          "unidad": "h",
+          "nota": "obra: hoyos, hormigonado postes y grapado malla"
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Alambre tensor, tensores, grapas, hormigón dados y porte local",
+          "rendimiento": 1,
+          "unidad": "ml",
+          "precio": 9.5
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-EST-GALV",
+      "resumen": "Estructura metálica exterior galvanizada en caliente UNE-EN ISO 1461 (atornillada)",
+      "unidad": "kg",
+      "texto": "Suministro, fabricación en taller y montaje en obra de estructura metálica exterior desmontable y atornillada en perfiles laminados o tubulares S275JR/S275J0H según UNE-EN 1090-2 EXC2, incluyendo placas base y cabeza, taladros, orificios de drenaje y galvanizado en caliente por inmersión según UNE-EN ISO 1461 (ambiente C4/C5 de Menorca). Uniones mediante tornillería estructural galvanizada calidad 8.8. Incluye porte marítimo a Menorca y montaje en obra con medios de elevación.",
+      "notas": "Calibrada con P-2026-0070 (Subcapítulo 2.5.1.2 FV Flotante Bassa Ciutadella: pilares galvanizados 1.246 kg con 0,85 €/kg galvanizado + 0,25 €/kg flete marítimo + tornillería galvanizada) y P-2026-0050 (Marquesina atornillable Alaior).",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "HEB 140 S275",
+          "rendimiento": 1.06,
+          "unidad": "kg",
+          "nota": "sustituir por perfil real (IPE/HEB/SHS/RHS, inc. 6% merma)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Hilo soldadura MIG/MAG ER70S-6",
+          "rendimiento": 0.012,
+          "unidad": "kg"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 1ª soldador",
+          "rendimiento": 0.036,
+          "unidad": "h",
+          "nota": "taller: corte, placas, taladros, soldadura y drenajes galv."
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 2º",
+          "rendimiento": 0.024,
+          "unidad": "h",
+          "nota": "obra: replanteo, izado, aplomado y atornillado"
+        },
+        {
+          "tipo": "subcontrata",
+          "resumen": "Galvanizado en caliente UNE-EN ISO 1461",
+          "rendimiento": 1,
+          "unidad": "kg",
+          "precio": 0.85
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Transporte marítimo Barcelona → Menorca (estructura galvanizada)",
+          "rendimiento": 1.04,
+          "unidad": "kg",
+          "precio": 0.25
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Tornillería estructural galvanizada 8.8, anclajes y consumibles taller",
+          "rendimiento": 1,
+          "unidad": "kg",
+          "precio": 0.22
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Medios elevación (camión pluma / PEMP) y porte local",
+          "rendimiento": 1,
+          "unidad": "kg",
+          "precio": 0.25
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-DINTEL-DOBLE",
+      "resumen": "Dintel compuesto doble perfil (2×UPN/IPE) taladrado c/50 cm, cosido M12 e imprimado",
+      "unidad": "ml",
+      "texto": "Fabricación en taller de dintel estructural compuesto formado por dos perfiles laminados paralelos de acero S275JR (ejemplo base 2×UPN 140), cortados a medida, perforados pasantes en alma Ø14 mm cada 50 cm, cosidos y ensamblados mediante varillas roscadas M12 calidad 8.8 cincadas con tuercas DIN 934 y arandelas anchas DIN 9021, limpieza mecánica St 3 e imprimación antioxidante epoxi 2C en taller (sin horno). Suministro sobre taller o transporte a pie de obra (montaje aparte si aplica).",
+      "notas": "Calibrada exactamente con P-2026-0065 (Reformarc: IPE 160/240) y P-2026-0069 (Son Vitamina: 6 dinteles dobles UPN a 4,90 €/kg, 80 taladros, 40 varillas M12). Peso base con 2×UPN 140 = 32 kg/ml neto (34,5 kg/ml con merma 8%). Sustituir UPN 140 por IPE 160 / UPN 120 / IPN 240 según cálculo.",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "UPN 140 S275",
+          "rendimiento": 2.16,
+          "unidad": "ml",
+          "nota": "2 perfiles paralelos (inc. 8% merma corte; cambiar perfil según obra)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Varilla roscada M12 cal. 8.8 cincada",
+          "rendimiento": 0.45,
+          "unidad": "ml",
+          "nota": "2 varillas/ml de L=200-220 mm a paso 50 cm"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Imprimación epoxi fosfatante 2C",
+          "rendimiento": 0.18,
+          "unidad": "l",
+          "nota": "~0,85 m²/ml de superficie pintable (sin horno)"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 1ª soldador",
+          "rendimiento": 0.55,
+          "unidad": "h",
+          "nota": "taller: corte sierra, taladrado Ø14 c/50 cm y cosido M12"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 3º",
+          "rendimiento": 0.15,
+          "unidad": "h",
+          "nota": "limpieza St 3, imprimación epoxi taller y carga"
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Tuercas DIN 934 y arandelas anchas DIN 9021 M12 cincadas",
+          "rendimiento": 4,
+          "unidad": "ud",
+          "precio": 0.22
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Transporte marítimo acopio perfiles (Menorca) y consumibles taladro",
+          "rendimiento": 34.5,
+          "unidad": "kg",
+          "precio": 0.22
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-PORTICO-REF",
+      "resumen": "Pórtico estructural de refuerzo (2×HEB 140 h=2,50 m + dintel 2×IPN 240 L=5,00 m)",
+      "unidad": "ud",
+      "texto": "Suministro, fabricación en taller y montaje en obra de pórtico metálico de refuerzo estructural en acero laminado S275JR (~567 kg totales), compuesto por dos pilares HEB 140 de 2,50 m con placas base 250×250×15 mm y placas superiores 260×220×15 mm, y dintel doble 2×IPN 240 de 5,00 m taladrado cada 50 cm con 10 conjuntos pasantes M16 calidad 8.8 y 8 conjuntos de unión pilar-dintel M16 con arandelas en cuña DIN 434. Limpieza mecánica St 3 e imprimación epoxi fosfatante 2C en taller (sin horno). Incluye transporte de ida a obra y montaje atornillado/soldado in situ.",
+      "notas": "Calibrado exactamente con P-2026-0067 (Diogo Reformas: Opción A solo taller 2.620 €; Opción B + transporte 2.800 €; Opción C llave en mano 3.580 € + IVA, CDT 2.170,85 €). Si el cliente solo quiere fabricación en taller sin montaje, poner Oficial 2º a 0.",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "HEB 140 S275",
+          "rendimiento": 5.3,
+          "unidad": "ml",
+          "nota": "2 pilares × 2,50 m + 6% merma (~178 kg)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "IPN 240 S275",
+          "rendimiento": 10.5,
+          "unidad": "ml",
+          "nota": "2 vigas × 5,00 m + 5% merma (~380 kg)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Chapa lisa negra 15 mm S275",
+          "rendimiento": 39,
+          "unidad": "kg",
+          "nota": "2 placas base 250×250, 2 cabeza 260×220 y cartelas (+8% merma)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Hilo soldadura MIG/MAG ER70S-6",
+          "rendimiento": 1.2,
+          "unidad": "kg"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Imprimación epoxi fosfatante 2C",
+          "rendimiento": 2.8,
+          "unidad": "l",
+          "nota": "13,40 m² de superficie en taller (sin horno)"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 1ª soldador",
+          "rendimiento": 12,
+          "unidad": "h",
+          "nota": "taller: corte perfiles, taladros Ø18, soldadura placas y premontaje"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 3º",
+          "rendimiento": 2.5,
+          "unidad": "h",
+          "nota": "limpieza St 3 e imprimación epoxi a pistola"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 2º",
+          "rendimiento": 10,
+          "unidad": "h",
+          "nota": "obra: posicionamiento, nivelación, atornillado/soldado"
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Conjuntos tornillería M16 cal. 8.8 (pasantes + arandelas cuña DIN 434)",
+          "rendimiento": 18,
+          "unidad": "ud",
+          "precio": 2.6
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Transporte marítimo acopio perfiles + camión ida a obra Menorca",
+          "rendimiento": 1,
+          "unidad": "ud",
+          "precio": 235
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Consumibles taller (discos, gas, brocas) y garras/anclajes base",
+          "rendimiento": 1,
+          "unidad": "ud",
+          "precio": 48
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-PLACA-ANC",
+      "resumen": "Placa de anclaje estructural S275JR (300×300×12 mm) con 4 pernos M16",
+      "unidad": "ud",
+      "texto": "Suministro y fabricación de placa de anclaje metálica de 300×300×12 mm en acero S275JR con 4 taladros Ø18 mm, armada con 4 pernos roscados/corrugados M16 L=300 mm con patilla en L, doble tuerca de nivelación y arandelas galvanizadas, preparada con plantilla para encamillado en cimentación. Acabado imprimación epoxi 2C en taller.",
+      "notas": "Referencia HAM: histórico Ferros Puig y P-2026-0058 (placas anclaje ~5,00 €/kg venta). Peso chapa neto 8,5 kg + pernos ~2,0 kg = 10,5 kg/ud. Para placas exteriores marinas añadir galvanizado o pernos A4.",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "Chapa lisa negra 12 mm S275",
+          "rendimiento": 9.2,
+          "unidad": "kg",
+          "nota": "300×300×12 mm (8,48 kg netos + 8% merma)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Varilla roscada M16 cal. 8.8 galvanizada",
+          "rendimiento": 1.2,
+          "unidad": "ml",
+          "nota": "4 pernos × 0,30 m"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Imprimación epoxi fosfatante 2C",
+          "rendimiento": 0.05,
+          "unidad": "l"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 1ª soldador",
+          "rendimiento": 0.45,
+          "unidad": "h",
+          "nota": "taller: preparación pernos, plantilla y comprobación"
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Corte plasma/láser placa y 4 taladros Ø18 mm",
+          "rendimiento": 1,
+          "unidad": "ud",
+          "precio": 12
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Tuercas y arandelas M16 galvanizadas (doble tuerca nivelación)",
+          "rendimiento": 8,
+          "unidad": "ud",
+          "precio": 0.45
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-PERG-ACERO",
+      "resumen": "Pérgola metálica exterior en tubo estructural galvanizado + pintura C4/C5 (desmontable)",
+      "unidad": "m2",
+      "texto": "Suministro, fabricación y montaje de pérgola metálica exterior desmontable y atornillada (medida por m² en planta), formada por pilares y vigas perimetrales en tubo cuadrado 100×100×3 mm, correas superiores cada 70 cm en tubo rectangular 80×40×2 mm y placas/cartelas de unión en chapa de 10 mm. Galvanizada en caliente UNE-EN ISO 1461 y acabado dúplex en taller HAM con imprimación epoxi fosfatante 2C y dos manos de esmalte poliuretano 2C color RAL (sin horno). Uniones atornilladas y anclajes químicos en acero inoxidable A4. Incluye transporte despiezado (1 viaje de ida) y montaje en obra. Cubierta (cañizo, policarbonato o chapa) aparte.",
+      "notas": "Cumple directriz HAM de estructuras desmontables atornilladas (paquete plano = 1 viaje de ida). Peso neto estimado: 15,0 kg/m² (recalcular en plano si hay luces >5 m). Para cobertura añadir CMP-CUB-CHAPA, policarbonato o cañizo natural.",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "Tubo cuadrado 100x100x3 S275",
+          "rendimiento": 0.85,
+          "unidad": "ml",
+          "nota": "pilares y vigas perimetrales (~7,5 kg/m²)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Tubo rectangular 80x40x2 S235",
+          "rendimiento": 1.55,
+          "unidad": "ml",
+          "nota": "correas superiores c/0,70 m (~5,5 kg/m²)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Chapa lisa negra 10 mm S275",
+          "rendimiento": 2,
+          "unidad": "kg",
+          "nota": "placas base, cartelas y bridas atornilladas"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Hilo soldadura MIG/MAG ER70S-6",
+          "rendimiento": 0.16,
+          "unidad": "kg"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Imprimación epoxi fosfatante 2C",
+          "rendimiento": 0.22,
+          "unidad": "l",
+          "nota": "~0,95 m²/m² de superficie pintable"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Esmalte poliuretano 2C",
+          "rendimiento": 0.2,
+          "unidad": "l",
+          "nota": "2 manos acabado RAL C4/C5 (sin horno)"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 1ª soldador",
+          "rendimiento": 0.85,
+          "unidad": "h",
+          "nota": "taller: corte, placas, taladros uniones desmontables y soldadura"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 3º",
+          "rendimiento": 0.3,
+          "unidad": "h",
+          "nota": "preparación y pintura epoxi + poliuretano 2C"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 2º",
+          "rendimiento": 0.7,
+          "unidad": "h",
+          "nota": "obra: montaje atornillado, nivelación y anclaje pilares"
+        },
+        {
+          "tipo": "subcontrata",
+          "resumen": "Galvanizado en caliente UNE-EN ISO 1461",
+          "rendimiento": 15,
+          "unidad": "kg",
+          "precio": 0.85
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Transporte marítimo galvanizador Menorca (ida y vuelta)",
+          "rendimiento": 15,
+          "unidad": "kg",
+          "precio": 0.4
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Tornillería estructural inox A4, anclajes químicos y p.p. porte ida",
+          "rendimiento": 1,
+          "unidad": "m2",
+          "precio": 11.5
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-PERG-INOX316",
+      "resumen": "Pérgola marina en Acero Inox AISI 316L (estructura desmontable cepillada)",
+      "unidad": "m2",
+      "texto": "Suministro, fabricación y montaje de pérgola exterior marina (C5-M) en acero inoxidable AISI 316L acabado satinado (medida por m² en planta), formada por pilares y vigas principales en tubo cuadrado 80×80×2 mm, correas transversales en tubo cuadrado 40×40×2 mm, placas base y uniones desmontables atornilladas en chapa AISI 316 de 8 mm. Soldadura TIG con decapado y pasivado químico integral. Fijación con tornillería y anclajes químicos en acero inoxidable A4. Incluye transporte y montaje en obra. Cubierta (cañizo/cables/lona) aparte.",
+      "notas": "Contraste real HAM: P-2026-0001 y P-2026-0010 (Pérgola Trellis Son Parc en AISI 316). Si el cliente exige lacado RAL sobre inoxidable, añadir CMP-PINT con matizado previo (sin horno) y advertir que el acabado cepillado natural ofrece mayor durabilidad en costa.",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "Tubo cuadrado 80x80x2 AISI 316",
+          "rendimiento": 0.8,
+          "unidad": "ml",
+          "nota": "pilares y vigas perimetrales (inc. 8% merma)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Tubo cuadrado 40x40x2 AISI 316",
+          "rendimiento": 1.65,
+          "unidad": "ml",
+          "nota": "correas superiores (inc. 8% merma)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Chapa lisa AISI 316 8 mm",
+          "rendimiento": 1.6,
+          "unidad": "kg",
+          "nota": "placas base y escuadras de unión"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Varilla soldadura TIG AISI 316L",
+          "rendimiento": 0.14,
+          "unidad": "kg"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 1ª soldador",
+          "rendimiento": 1.35,
+          "unidad": "h",
+          "nota": "taller: corte, armado, soldadura TIG, cepillado y pasivado"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 2º",
+          "rendimiento": 0.85,
+          "unidad": "h",
+          "nota": "obra: replanteo, anclajes A4 y montaje atornillado"
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Tornillería estructural y anclajes químicos inox A4",
+          "rendimiento": 1,
+          "unidad": "m2",
+          "precio": 12
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Gas argón, discos inox, gel pasivante y p.p. porte local",
+          "rendimiento": 1,
+          "unidad": "m2",
+          "precio": 11
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-CUB-CHAPA",
+      "resumen": "Cubierta o sobrecubierta de chapa grecada prelacada 0,6 mm sobre omegas galv.",
+      "unidad": "m2",
+      "texto": "Suministro e instalación de cubierta o sobrecubierta metálica formada por chapa grecada de acero galvanizado prelacado de 40 mm de greca y 0,60 mm de espesor (calidad HDX/marina en Menorca), fijada en onda alta con tornillería autotaladrante galvanizada/bimetal con arandela vulcanizada EPDM sobre subestructura de perfiles omega galvanizados 60×30×1,5 mm. Incluye solapes estancos, porte marítimo a Menorca y montaje en altura. Rematería perimetral (cumbrera, laterales) aparte con CMP-REMATE-CHAPA.",
+      "notas": "Calibrada con P-2026-0043 (Dispreu Alaior, 4.429 m²: chapa compra 10 €/m², omega 6 €/ml, venta 55 €/m²). Para chapa autoportante h=200 mm e=1,00 mm (como P-2026-0070 FV Ciutadella, venta 90 €/m²), sustituir material por chapa autoportante 1 mm.",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "Chapa grecada prelacada 40 mm 0,6 mm",
+          "rendimiento": 1.1,
+          "unidad": "m2",
+          "nota": "incluye solapes longitudinales/transversales y merma"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Perfil omega galvanizado 60x30x1,5",
+          "rendimiento": 1.05,
+          "unidad": "ml",
+          "nota": "rastrelado soporte cada 1,00 m"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 2º",
+          "rendimiento": 0.28,
+          "unidad": "h",
+          "nota": "montaje en cubierta, escuadrado y fijación"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 3º",
+          "rendimiento": 0.22,
+          "unidad": "h",
+          "nota": "apoyo acopio, elevación y atornillado"
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Tornillería autotaladrante onda alta con arandela EPDM",
+          "rendimiento": 7,
+          "unidad": "ud",
+          "precio": 0.25
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Porte marítimo península → Menorca, medios elevación y PRL cubierta",
+          "rendimiento": 1,
+          "unidad": "m2",
+          "precio": 6.5
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-CUB-SANDWICH",
+      "resumen": "Cubierta o fachada de panel sándwich PIR 40-50 mm lacado con fijación estanca",
+      "unidad": "m2",
+      "texto": "Suministro e instalación de cerramiento de cubierta o fachada con panel sándwich aislante de núcleo rígido de poliisocianurato (PIR) de 40-50 mm de espesor y doble chapa de acero galvanizado prelacado calidad exterior (HDX/marina), fijado a correas mediante tornillería autotaladrante larga con capuchón y junta estanca EPDM, sellado de solapes con cinta butílica. Incluye flete marítimo a Menorca y montaje con medios de elevación. Rematería y lucernarios aparte.",
+      "notas": "Contraste real HAM: P-2026-0044 (Aeropuerto Menorca, 135 €/m²), P-2026-0050 (Nautic KIM, 115 €/m²) y P-2026-0054/0058 (fachada PUR 50 mm a 120 €/m²; lana de roca 100 mm acústica a 165 €/m²). Si es panel lana de roca 100 mm, incrementar rendimiento de MO en +35% por peso.",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "Panel sándwich cubierta PIR 40 mm",
+          "rendimiento": 1.08,
+          "unidad": "m2",
+          "nota": "incluye solapes y merma de recorte"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 2º",
+          "rendimiento": 0.38,
+          "unidad": "h",
+          "nota": "montaje, aplomado y fijación estanca"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 3º",
+          "rendimiento": 0.3,
+          "unidad": "h",
+          "nota": "izado, colocación y sellado juntas"
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Tornillería larga con capuchón/EPDM, junta butílica y sellado",
+          "rendimiento": 1,
+          "unidad": "m2",
+          "precio": 3.8
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Transporte marítimo Menorca + p.p. camión grúa/PEMP y PRL",
+          "rendimiento": 1,
+          "unidad": "m2",
+          "precio": 11
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-TAPA-INOX",
+      "resumen": "Marco angular L 40×4 y tapa practicable chapa 3 mm en Inox AISI 304 (600×600 mm)",
+      "unidad": "ud",
+      "texto": "Fabricación en taller de conjunto practicable de arqueta de 600×600 mm útiles en acero inoxidable calidad AISI 304 (EN 1.4301), compuesto por tapa de chapa lisa de 3 mm con tirador escamoteable enrasado y marco perimetral en perfil angular L 40×40×4 mm cortado a inglete, soldado con proceso TIG y dotado de 4 garras de anclaje en pletina de 30×4 mm para empotrar en obra civil. Decapado y pasivado químico integral de todos los cordones de soldadura. Entrega en taller o POIMA (obra civil de empotramiento excluida).",
+      "notas": "Calibrada exactamente con P-2026-0063 (Antonio y Diego SA: CDT 219,20 €/ud, PVP 495,00 €/ud). Si es exterior costero o ambiente cloruro/piscina, cambiar a AISI 316.",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "Chapa lisa AISI 304 3 mm",
+          "rendimiento": 0.45,
+          "unidad": "m2",
+          "nota": "0,36 m² tapa + 25% aprovechamiento/merma"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Angular L 40x40x4 AISI 304",
+          "rendimiento": 2.7,
+          "unidad": "ml",
+          "nota": "perímetro 2,40 m + merma corte inglete"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Pletina 30x4 AISI 304",
+          "rendimiento": 0.6,
+          "unidad": "ml",
+          "nota": "4 garras de anclaje a obra civil"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Tirador escamoteable enrasado AISI 304",
+          "rendimiento": 1,
+          "unidad": "ud"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Varilla soldadura TIG AISI 316L",
+          "rendimiento": 0.15,
+          "unidad": "kg"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 1ª soldador",
+          "rendimiento": 3,
+          "unidad": "h",
+          "nota": "taller: corte, inglete, soldadura TIG, tirador y pasivado"
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Gas argón, discos inox, gel decapante/pasivante y embalaje entrega",
+          "rendimiento": 1,
+          "unidad": "ud",
+          "precio": 18
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-TRAMEX",
+      "resumen": "Suelo/plataforma de rejilla Tramex galvanizada 30×30/30×2 mm con bastidor angular",
+      "unidad": "m2",
+      "texto": "Suministro y colocación de pavimento registrable en rejilla electrosoldada Tramex galvanizada en caliente de malla 30×30 mm y pletina portante 30×2 mm (antideslizante si se requiere), apoyada sobre bastidor perimetral de perfil angular L 40×40×4 mm galvanizado en caliente UNE-EN ISO 1461 y fijada mediante grapas metálicas galvanizadas con tornillo M8. Incluye transporte y montaje.",
+      "notas": "Contraste real HAM: P-2026-0048 (Pasarela CLH) y P-2026-0066 (Juzgados Ciutadella: 20,95 m² Tramex 30×30/30×2). Para paso de vehículos ligeros subir pletina portante a 40×3 mm y bastidor a L 50×5.",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "Rejilla Tramex galvanizada 30x30 pletina 30x2",
+          "rendimiento": 1.08,
+          "unidad": "m2",
+          "nota": "incluye merma de adaptación a huecos"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Angular L 40x40x4 S275",
+          "rendimiento": 3.2,
+          "unidad": "ml",
+          "nota": "bastidor perimetral de apoyo (~7,8 kg/m²)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Hilo soldadura MIG/MAG ER70S-6",
+          "rendimiento": 0.1,
+          "unidad": "kg"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 1ª soldador",
+          "rendimiento": 0.7,
+          "unidad": "h",
+          "nota": "taller: fabricación bastidor y cortes de ajuste"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 2º",
+          "rendimiento": 0.55,
+          "unidad": "h",
+          "nota": "obra: colocación, nivelación y fijación con grapas"
+        },
+        {
+          "tipo": "subcontrata",
+          "resumen": "Galvanizado en caliente UNE-EN ISO 1461 (bastidor angular)",
+          "rendimiento": 7.8,
+          "unidad": "kg",
+          "precio": 0.85
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Grapas de fijación Tramex galvanizadas M8",
+          "rendimiento": 4,
+          "unidad": "ud",
+          "precio": 1.4
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Porte marítimo Menorca (Tramex + bastidor galv.) y consumibles",
+          "rendimiento": 1,
+          "unidad": "m2",
+          "precio": 10.5
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-MASTIL-GALV",
+      "resumen": "Mástil estructural tubular 100×100×4 mm (h=4,50 m) con placa base y 4 pernos M16 (galv.)",
+      "unidad": "ud",
+      "texto": "Suministro, fabricación en taller y montaje de mástil metálico de 4,50 m de altura para señalización o luminaria, en tubo estructural cuadrado SHS 100×100×4 mm S275JRH con tapa superior soldada estanca, placa base 300×300×12 mm con cartelas rigidizadoras y cuatro pernos de anclaje M16×250 mm galvanizados con doble tuerca y arandelas. Galvanizado en caliente por inmersión según UNE-EN ISO 1461 con orificios de drenaje. Incluye transporte y montaje aplomado sobre zapata existente (excluye obra civil de cimentación y cartel).",
+      "notas": "Calibrado exactamente con P-2026-0071 partida 03.02 (Cuartel de Santiago Maó: 4 uds a 620 €/ud, 65 kg/ud galvanizado, 3 h taller + 1,5 h montaje). Pedir barras de 12 m (salen 2 mástiles y menos merma que en barras de 6 m).",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "Tubo cuadrado 100x100x4 S275",
+          "rendimiento": 4.8,
+          "unidad": "ml",
+          "nota": "4,50 m netos + merma corte (peso neto ~52,5 kg)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Chapa lisa negra 12 mm S275",
+          "rendimiento": 11,
+          "unidad": "kg",
+          "nota": "placa base 300×300×12, cartelas y tapa superior"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Hilo soldadura MIG/MAG ER70S-6",
+          "rendimiento": 0.35,
+          "unidad": "kg"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 1ª soldador",
+          "rendimiento": 3,
+          "unidad": "h",
+          "nota": "taller: corte, taladro placa, soldadura cartelas/tapa y drenajes"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 2º",
+          "rendimiento": 1.5,
+          "unidad": "h",
+          "nota": "obra: montaje, nivelación y apriete sobre zapata"
+        },
+        {
+          "tipo": "subcontrata",
+          "resumen": "Galvanizado en caliente UNE-EN ISO 1461",
+          "rendimiento": 65,
+          "unidad": "kg",
+          "precio": 0.85
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Transporte marítimo Menorca (mástil galvanizado)",
+          "rendimiento": 65,
+          "unidad": "kg",
+          "precio": 0.25
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "4 pernos anclaje M16×250 galv. con doble tuerca + porte local",
+          "rendimiento": 1,
+          "unidad": "ud",
+          "precio": 38
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-REMATE-CHAPA",
+      "resumen": "Albardilla / remate metálico plegado CNC (desarrollo 500 mm) en chapa prelacada 0,8 mm",
+      "unidad": "ml",
+      "texto": "Suministro, plegado CNC y colocación de albardilla, cumbrera o remate perimetral de cubierta/peto de 500 mm de desarrollo en chapa de acero galvanizado prelacado de 0,8 mm de espesor (calidad exterior HDX/marina), conformado con goterones laterales, solapes estancos fijados con remaches estancos en acero inoxidable A2/A4 con arandela EPDM y sellado continuo con polímero MS resistente a UV e intemperie. Incluye replanteo y montaje.",
+      "notas": "Contraste real HAM: P-2026-0044 (489 ml rematería AENA) y P-2026-0066 (90 ml albardilla desarrollo 50 cm). Para fachadas/boínders en aluminio marino (como P-2026-0064 Velsat II), cambiar a chapa aluminio 1,5-2 mm Qualicoat Seaside y añadir PEMP si requiere altura.",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "Chapa galvanizada prelacada 0,8 mm",
+          "rendimiento": 0.58,
+          "unidad": "m2",
+          "nota": "desarrollo 0,50 m + 15% solapes y merma"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 2º",
+          "rendimiento": 0.45,
+          "unidad": "h",
+          "nota": "replanteo, montaje, remachado y sellado en obra"
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Plegado CNC de chapa (4 pliegues con goterón)",
+          "rendimiento": 1,
+          "unidad": "ml",
+          "precio": 4.5
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Remaches estancos inox A4/EPDM, polímero MS UV y p.p. porte",
+          "rendimiento": 1,
+          "unidad": "ml",
+          "precio": 4.2
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-LINEA-VIDA",
+      "resumen": "Línea de vida horizontal homologada LUX-top FSE 2003 (cable AISI 316 Ø8 mm, certificada)",
+      "unidad": "ml",
+      "texto": "Suministro, instalación homologada y certificación de línea de vida horizontal flexible sistema LUX-top® FSE 2003 (UNE-EN 795:2012 Tipo C / CEN/TS 16415), compuesta por cable de acero inoxidable marino AISI 316 Ø8 mm, postes/soportes intermedios y extremos homologados según soporte (panel sándwich RVT o hormigón SOKO), kit de cierre con absorbedor/indicador de tensión SKE II, tensor y placa identificativa. Incluye fijaciones certificadas en acero inoxidable A4, prueba de carga con dinamómetro y Certificado Oficial de Instalación.",
+      "notas": "Calibrada exactamente con P-2026-0055 (20 ml Sant Lluís: 145,60 €/ml paso manual) y P-2026-0057 (50 ml EDAR Acciona: 150,00 €/ml sobre hormigón). Proveedor exclusivo HAM: LUX-top® (18% dto. Dixis). Para longitudes <15 ml aplicar suplemento de kit de extremos y jornada mínima de PEMP.",
+      "lineas": [
+        {
+          "tipo": "subcontrata",
+          "resumen": "Sistema homologado LUX-top FSE 2003 (cable AISI 316 Ø8 + postes + p.p. kit SKE II)",
+          "rendimiento": 1,
+          "unidad": "ml",
+          "precio": 62,
+          "nota": "coste medio con 18% dto. Dixis; verificar presupuesto LUX-top para soportes especiales"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 1ª soldador",
+          "rendimiento": 0.4,
+          "unidad": "h",
+          "nota": "instalador certificado en altura y prueba dinamométrica"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 2º",
+          "rendimiento": 0.25,
+          "unidad": "h",
+          "nota": "ayuda montaje en cubierta/muro"
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Fijaciones homologadas inox A4 (pernos BZ3 o remaches 7,7 + juntas EPDM)",
+          "rendimiento": 1,
+          "unidad": "ml",
+          "precio": 6.5
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "p.p. PEMP, porte marítimo LUX-top, ensayo dinamométrico y Certificado Oficial",
+          "rendimiento": 1,
+          "unidad": "ml",
+          "precio": 14
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-RAMPA-ACC",
+      "resumen": "Rampa metálica de accesibilidad en chapa lagrimada 3/5 mm sobre bastidor galv.",
+      "unidad": "m2",
+      "texto": "Suministro, fabricación y montaje de rampa metálica de accesibilidad antideslizante (medida por m² en planta), formada por bastidor portante en tubo rectangular 60×40×2 mm y travesaños cada 40 cm en tubo 40×40×2 mm, revestida superiormente con chapa lagrimada antideslizante de acero de 3/5 mm soldada continua y zócalo lateral salvapies de 100 mm. Galvanizada en caliente según UNE-EN ISO 1461. Incluye cuña de transición en arranque, anclajes químicos en acero inoxidable A4, transporte y montaje. Barandilla lateral aparte.",
+      "notas": "Referencia HAM: P-2026-0015 y costes-materiales.md. Peso neto real a galvanizar: ~46,5 kg/m² (chapa lagrimada 3/5: 29 kg/m² + bastidor 60×40×2 y 40×40×2: 14,5 kg/m² + zócalo: 3 kg/m²). Si requiere acabado color, añadir pintura antideslizante 2C.",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "Chapa lagrimada 3/5 mm",
+          "rendimiento": 1.08,
+          "unidad": "m2",
+          "nota": "superficie pisable antideslizante + 8% merma (~29 kg/m²)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Tubo rectangular 60x40x2 S235",
+          "rendimiento": 2.4,
+          "unidad": "ml",
+          "nota": "largueros perimetrales y apoyos (~7,1 kg/m²)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Tubo cuadrado 40x40x2 S235",
+          "rendimiento": 3.2,
+          "unidad": "ml",
+          "nota": "travesaños rigidizadores cada 40 cm (~7,4 kg/m²)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Pletina 100x4 S275",
+          "rendimiento": 1,
+          "unidad": "ml",
+          "nota": "p.p. zócalo lateral salvapies y cuña de transición (~3,1 kg/m²)"
+        },
+        {
+          "tipo": "material",
+          "buscar": "Hilo soldadura MIG/MAG ER70S-6",
+          "rendimiento": 0.35,
+          "unidad": "kg"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 1ª soldador",
+          "rendimiento": 2.1,
+          "unidad": "h",
+          "nota": "taller: corte, armado bastidor, soldadura chapa y drenajes"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 2º",
+          "rendimiento": 1,
+          "unidad": "h",
+          "nota": "obra: replanteo, nivelación y fijación a solera"
+        },
+        {
+          "tipo": "subcontrata",
+          "resumen": "Galvanizado en caliente UNE-EN ISO 1461",
+          "rendimiento": 46.5,
+          "unidad": "kg",
+          "precio": 0.85
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Transporte marítimo galvanizador Menorca (ida y vuelta)",
+          "rendimiento": 46.5,
+          "unidad": "kg",
+          "precio": 0.4
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Anclajes químicos inox A4, consumibles taller y p.p. porte local",
+          "rendimiento": 1,
+          "unidad": "m2",
+          "precio": 16
+        }
+      ]
+    },
+    {
+      "codigo": "CMP-CORREA-GALV",
+      "resumen": "Correa conformada en frío galvanizada C/Z 150×2 mm para cubierta o fachada",
+      "unidad": "ml",
+      "texto": "Suministro y montaje de correa estructural ligera conformada en frío en acero galvanizado Z275 perfil tipo C o Z de 150×2 mm, atornillada sobre pórticos mediante casquillos de chapa galvanizada y tornillería calidad 8.8 galvanizada, incluyendo tirantillas/tornapuntas de alineación, porte marítimo a Menorca y montaje en altura.",
+      "notas": "Referencia HAM: P-2026-0050 (Marquesina Alaior), P-2026-0058 (Nave Alaior) y P-2026-0070 (FV Ciutadella). Peso aproximado perfil C/Z 150×2 mm: ~4,50 kg/ml.",
+      "lineas": [
+        {
+          "tipo": "material",
+          "buscar": "Perfil conformado galvanizado Z 150x2",
+          "rendimiento": 1.06,
+          "unidad": "ml",
+          "nota": "incluye solapes en continuidad y merma (~4,8 kg/ml)"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 2º",
+          "rendimiento": 0.22,
+          "unidad": "h",
+          "nota": "obra: izado, alineación y atornillado en altura"
+        },
+        {
+          "tipo": "mano_obra",
+          "buscar": "Oficial 3º",
+          "rendimiento": 0.14,
+          "unidad": "h",
+          "nota": "preparación, acopio y apoyo montaje"
+        },
+        {
+          "tipo": "auxiliar",
+          "resumen": "Casquillos galvanizados, tornillería M12 8.8 galv., porte marítimo y PEMP",
+          "rendimiento": 1,
+          "unidad": "ml",
+          "precio": 4.2
+        }
+      ]
+    }
+  ]
+}
