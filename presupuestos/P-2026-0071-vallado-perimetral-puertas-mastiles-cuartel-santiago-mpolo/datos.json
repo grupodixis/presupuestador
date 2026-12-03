@@ -1,0 +1,414 @@
+{
+  "proyecto": {
+    "codigo": "P-2026-0071",
+    "referencia": "PRE-2026-1203-CUARTEL-SANTIAGO-MPOLO",
+    "titulo": "Vallado Perimetral de Obra (180 ml), Puertas de Acceso Vehicular y Peatonal y Mástiles Galvanizados · Obra Cuartel de Santiago (Maó)",
+    "proyecto_oficial": "OBRA CUARTEL DE SANTIAGO — MAÓ (MENORCA)",
+    "expediente_proyecto": "Cap. 02 Vallado Perimetral (02.01, 02.02, 02.03) · Cap. 03 Señalización, Carteles de Obra (03.02)",
+    "promotor": "Según Proyecto Obra Cuartel de Santiago",
+    "subcapitulo": "Cap. 02 Vallado Perimetral y Partida 03.02 Mástiles Carteles de Obra",
+    "fecha": "3 de diciembre de 2026",
+    "fecha_iso": "2026-12-03",
+    "validez_dias": 30,
+    "plazo_entrega": "1 - 2 semanas para vallado y puertas desde confirmación + 2 - 3 semanas para mástiles galvanizados en caliente (UNE-EN ISO 1461) · Montaje en obra: 1 semana",
+    "forma_pago": "100% a la aceptación del presupuesto (o hitos acordados por certificación de montaje y desmontaje)",
+    "lugar_obra": "Cuartel de Santiago — Maó / Mahón (Menorca, Illes Balears)"
+  },
+  "cliente": {
+    "nombre_fiscal": "M. Polo, S.L.",
+    "nombre_comercial": "MPolo S.L.",
+    "domicilio": "C/ S'Olivar, 2",
+    "codigo_postal": "07714",
+    "poblacion": "Mahón (Menorca)",
+    "provincia": "Illes Balears",
+    "contacto": "Dpto. Estudios / Compras · M. Polo, S.L.",
+    "email": "gpalacios@mpolo.es",
+    "telefono_movil": "650 324 455",
+    "telefono_oficina": "971 365 010",
+    "web": "www.mpolo.es"
+  },
+  "emisor": {
+    "razon_social": "Dixis Recursos y Soluciones S.L.",
+    "cif": "B57825432",
+    "marca_comercial": "HAM Estructuras Metálicas Menorca",
+    "domicilio": "Av. Circunval·lació, 11, Polígono Industrial de Sant Lluís",
+    "codigo_postal": "07710",
+    "localidad": "Sant Lluís",
+    "provincia": "Illes Balears",
+    "contacto": "Pablo Sebastián Sánchez Arnoletto",
+    "telefono": "+34 971 35 20 18",
+    "movil": "+34 669 769 541",
+    "email": "pablo@dixis.es",
+    "email_admon": "administracion@dixis.es",
+    "web": "https://www.hamenorca.com"
+  },
+  "partidas_cliente": [
+    {
+      "num": "01",
+      "capitulo": "02 · VALLADO PERIMETRAL",
+      "codigo_partida": "02.01",
+      "concepto": "Alquiler durante 9 meses de valla metálica prefabricada h=1,80 m con chapa ciega y soportes tipo omega cada 2 m",
+      "descripcion": "Ref. proyecto D1803.0080 / D1803.0090. Alquiler durante 9 meses de vallado perimetral metálico prefabricado de 1,80 m de altura formado por chapa ciega galvanizada perfilada y soportes/postes tipo omega galvanizados cada 2,00 m con correas horizontales de rigidización y fijación con tornillería autoperforante galvanizada. Incluye p.p. de apertura de pozos en terreno excavable normal, hormigonado de empotramiento, montaje completo, desmontaje al finalizar el periodo de 9 meses y retirada del material metálico (propiedad de HAM). Prórroga a partir del 10.º mes: 1,50 €/ml·mes + IVA. (Opción suministro en propiedad para el cliente sin recuperación de material: +16,00 €/ml → 64,00 €/ml + IVA).",
+      "unidad": "ml",
+      "cantidad": 180.00,
+      "precio_unitario": 48.00,
+      "importe": 8640.00,
+      "coste_unitario": 34.89,
+      "coste_total": 6280.00,
+      "margen_euros": 2360.00,
+      "margen_pct": 27.31,
+      "mediciones": [
+        {
+          "detalle": "Vallado perimetral chapa ciega h=1,80 m + soportes omega c/2 m (alquiler 9 meses, 91 postes)",
+          "uds": 1,
+          "largo": 180.000,
+          "factor": 1.000,
+          "unidad_factor": "ml",
+          "parcial": 180.000
+        }
+      ]
+    },
+    {
+      "num": "02",
+      "capitulo": "02 · VALLADO PERIMETRAL",
+      "codigo_partida": "02.02",
+      "concepto": "Puerta de acceso de vehículos de 5,00 m, dos hojas, de chapa ciega sobre bastidor metálico, con cerrojo y candado",
+      "descripcion": "Suministro, fabricación e instalación de puerta metálica abatible de acceso vehicular de 5,00 m de luz total y 1,80 m de altura (coincidente con vallado perimetral), compuesta por dos hojas de 2,50 × 1,80 m con bastidor de tubo estructural galvanizado 50×50×2 mm y refuerzos intermedios 40×40×2 mm, revestida con chapa ciega galvanizada. Incluye 2 postes reforzados de soporte en tubo galvanizado 80×80×3 mm empotrados en dado de hormigón, 6 bisagras regulables soldadas (3 por hoja), 2 pasadores verticales al suelo con casquillo, cerrojo central reforzado portacandado, candado de intemperie de alta seguridad, protección de soldaduras con zinc rico en frío y montaje/reglaje en obra.",
+      "unidad": "Ud",
+      "cantidad": 1.00,
+      "precio_unitario": 1950.00,
+      "importe": 1950.00,
+      "coste_unitario": 1340.00,
+      "coste_total": 1340.00,
+      "margen_euros": 610.00,
+      "margen_pct": 31.28,
+      "mediciones": [
+        {
+          "detalle": "Puerta vehicular 2 hojas (2 × 2,50 × 1,80 m = 9,00 m²) con postes 80×80×3, cerrojo y candado",
+          "uds": 1,
+          "largo": 1.000,
+          "factor": 1.000,
+          "unidad_factor": "Ud",
+          "parcial": 1.000
+        }
+      ]
+    },
+    {
+      "num": "03",
+      "capitulo": "02 · VALLADO PERIMETRAL",
+      "codigo_partida": "02.03",
+      "concepto": "Puerta peatonal de 1,00 m de chapa ciega sobre bastidor, con cerradura",
+      "descripcion": "Suministro, fabricación e instalación de puerta metálica abatible peatonal de 1,00 m de anchura de paso y 1,80 m de altura (1 hoja), fabricada con bastidor perimetral y travesaño intermedio en tubo estructural galvanizado 40×40×2 mm y chapa ciega galvanizada. Incluye 2 postes/marco en tubo galvanizado 60×60×2 mm empotrados en hormigón, 3 bisagras regulables soldadas, cerradura metálica embutida con bombín perfil europeo, 3 llaves y juego de manillas, tope de cierre, protección de cordones de soldadura con galvanizado en frío y montaje/ajuste en obra.",
+      "unidad": "Ud",
+      "cantidad": 1.00,
+      "precio_unitario": 850.00,
+      "importe": 850.00,
+      "coste_unitario": 575.00,
+      "coste_total": 575.00,
+      "margen_euros": 275.00,
+      "margen_pct": 32.35,
+      "mediciones": [
+        {
+          "detalle": "Puerta peatonal 1 hoja (1,00 × 1,80 m = 1,80 m²) con postes 60×60×2 y cerradura",
+          "uds": 1,
+          "largo": 1.000,
+          "factor": 1.000,
+          "unidad_factor": "Ud",
+          "parcial": 1.000
+        }
+      ]
+    },
+    {
+      "num": "04",
+      "capitulo": "03 · SEÑALIZACIÓN, CARTELES DE OBRA",
+      "codigo_partida": "03.02",
+      "concepto": "Mástil de tubo de acero galvanizado 100×100×4 mm, h=4,50 m, con placa de anclaje y pernos",
+      "descripcion": "Suministro, fabricación y montaje de mástil metálico soporte para cartel de obra formado por tubo estructural cuadrado de acero S275JRH de 100×100×4 mm (11,70 kg/m) y 4,50 m de altura (~62,65 kg/ud completo), con placa base de anclaje de 300×300×12 mm (4 taladros Ø18 mm), cartelas rigidizadoras y tapa superior soldada estanca, acabado íntegramente galvanizado en caliente por inmersión (UNE-EN ISO 1461) apto para ambiente marino de Menorca. Incluye juego de 4 pernos de anclaje M16 galvanizados con doble tuerca de nivelación y arandelas por mástil (16 uds totales), plantilla de replanteo, transporte e izado/aplomado y apriete sobre zapatas de hormigón preparadas por el contratista principal.",
+      "unidad": "Ud",
+      "cantidad": 4.00,
+      "precio_unitario": 620.00,
+      "importe": 2480.00,
+      "coste_unitario": 422.50,
+      "coste_total": 1690.00,
+      "margen_euros": 790.00,
+      "margen_pct": 31.85,
+      "mediciones": [
+        {
+          "detalle": "Mástiles soporte cartel obra SHS 100×100×4 mm, h=4,50 m, placa 300×300×12 mm + 4 pernos M16 galv.",
+          "uds": 4,
+          "largo": 1.000,
+          "factor": 1.000,
+          "unidad_factor": "Ud",
+          "parcial": 4.000
+        }
+      ]
+    }
+  ],
+  "totales_economicos": {
+    "base_imponible": 13920.00,
+    "iva_porcentaje": 21,
+    "iva_importe": 2923.20,
+    "total_presupuesto": 16843.20
+  },
+  "escandallo_interno": {
+    "materiales_y_logistica": [
+      {
+        "partida": "02.01",
+        "concepto": "Amortización 50% chapa grecada ciega galvanizada e=0,50-0,60 mm h=1,80 m (340 m² × 9,50 €/m² × 50% · recuperación HAM)",
+        "unidad": "m²",
+        "cantidad": 340.00,
+        "coste_unitario": 4.75,
+        "coste_total": 1615.00
+      },
+      {
+        "partida": "02.01",
+        "concepto": "Amortización 50% 91 postes omega galv. c/2 m (L=2,30 m) + 360 ml correas horizontales galv. (base compra 2.190 € × 50%)",
+        "unidad": "pa",
+        "cantidad": 1.00,
+        "coste_unitario": 1095.00,
+        "coste_total": 1095.00
+      },
+      {
+        "partida": "02.01",
+        "concepto": "Hormigón en masa HM-20 para 91 pozos (~3,7 m³), tornillería autoperforante galv. y p.p. ahoyadora/martillo",
+        "unidad": "pa",
+        "cantidad": 1.00,
+        "coste_unitario": 630.00,
+        "coste_total": 630.00
+      },
+      {
+        "partida": "02.01",
+        "concepto": "Transporte local camión Sant Lluís ↔ Maó Cuartel de Santiago (ida montaje + retirada desmontaje 9 meses)",
+        "unidad": "viaje",
+        "cantidad": 2.00,
+        "coste_unitario": 140.00,
+        "coste_total": 280.00
+      },
+      {
+        "partida": "02.02",
+        "concepto": "Tubos estructurales galvanizados puerta 5,00 m: 2 postes 80×80×3, bastidores 50×50×2 y travesaños 40×40×2 (inc. mermas)",
+        "unidad": "lote",
+        "cantidad": 1.00,
+        "coste_unitario": 210.00,
+        "coste_total": 210.00
+      },
+      {
+        "partida": "02.02",
+        "concepto": "Chapa ciega galvanizada para 2 hojas 2,50×1,80 m (9,00 m² netos + merma)",
+        "unidad": "m²",
+        "cantidad": 10.00,
+        "coste_unitario": 14.50,
+        "coste_total": 145.00
+      },
+      {
+        "partida": "02.02",
+        "concepto": "Herrajes reforzados: 6 bisagras regulables, cerrojo portacandado, candado intemperie, 2 pasadores suelo y tope",
+        "unidad": "lote",
+        "cantidad": 1.00,
+        "coste_unitario": 160.00,
+        "coste_total": 160.00
+      },
+      {
+        "partida": "02.02",
+        "concepto": "Hormigón cimentación 2 postes (~0,20 m³), consumibles soldadura, zinc en frío y p.p. porte local Maó",
+        "unidad": "pa",
+        "cantidad": 1.00,
+        "coste_unitario": 125.00,
+        "coste_total": 125.00
+      },
+      {
+        "partida": "02.03",
+        "concepto": "Tubos galvanizados puerta peatonal 1,00×1,80 m: 2 postes 60×60×2 y bastidor hoja 40×40×2 (inc. mermas)",
+        "unidad": "lote",
+        "cantidad": 1.00,
+        "coste_unitario": 72.00,
+        "coste_total": 72.00
+      },
+      {
+        "partida": "02.03",
+        "concepto": "Chapa ciega galvanizada para hoja peatonal 1,00×1,80 m (1,80 m² netos + merma)",
+        "unidad": "m²",
+        "cantidad": 2.50,
+        "coste_unitario": 15.20,
+        "coste_total": 38.00
+      },
+      {
+        "partida": "02.03",
+        "concepto": "Cerradura metálica embutida perfil 40 con bombín europeo, 3 llaves y manillas + 3 bisagras regulables + tope",
+        "unidad": "lote",
+        "cantidad": 1.00,
+        "coste_unitario": 93.00,
+        "coste_total": 93.00
+      },
+      {
+        "partida": "02.03",
+        "concepto": "Hormigón 2 postes, consumibles soldadura, zinc en frío para cordones y p.p. porte local Maó",
+        "unidad": "pa",
+        "cantidad": 1.00,
+        "coste_unitario": 52.00,
+        "coste_total": 52.00
+      },
+      {
+        "partida": "03.02",
+        "concepto": "Tubo estructural cuadrado SHS 100×100×4 mm S275JRH (4 uds × 4,50 m = 18 ml netos / 21 ml con corte · 11,70 kg/m)",
+        "unidad": "kg",
+        "cantidad": 245.00,
+        "coste_unitario": 1.80,
+        "coste_total": 441.00
+      },
+      {
+        "partida": "03.02",
+        "concepto": "Chapa S275JR e=12 mm: 4 placas anclaje 300×300 mm, cartelas rigidizadoras y 4 tapas superiores (+10% merma)",
+        "unidad": "kg",
+        "cantidad": 44.00,
+        "coste_unitario": 1.50,
+        "coste_total": 66.00
+      },
+      {
+        "partida": "03.02",
+        "concepto": "Galvanizado en caliente por inmersión UNE-EN ISO 1461 (4 mástiles completos con placas soldadas y drenajes)",
+        "unidad": "kg",
+        "cantidad": 260.00,
+        "coste_unitario": 0.90,
+        "coste_total": 234.00
+      },
+      {
+        "partida": "03.02",
+        "concepto": "Transporte marítimo Barcelona → Menorca (4 mástiles galvanizados de 4,50 m)",
+        "unidad": "kg",
+        "cantidad": 270.00,
+        "coste_unitario": 0.25,
+        "coste_total": 67.50
+      },
+      {
+        "partida": "03.02",
+        "concepto": "Pernos de anclaje M16×250-300 mm en acero galvanizado con doble tuerca y arandelas (4 mástiles × 4 pernos)",
+        "unidad": "ud",
+        "cantidad": 16.00,
+        "coste_unitario": 6.50,
+        "coste_total": 104.00
+      },
+      {
+        "partida": "03.02",
+        "concepto": "Plantillas de replanteo de pernos, consumibles de soldadura y discos",
+        "unidad": "pa",
+        "cantidad": 1.00,
+        "coste_unitario": 57.50,
+        "coste_total": 57.50
+      },
+      {
+        "partida": "03.02",
+        "concepto": "Transporte local camión Sant Lluís → Maó Cuartel de Santiago (4 mástiles 4,50 m)",
+        "unidad": "pa",
+        "cantidad": 1.00,
+        "coste_unitario": 80.00,
+        "coste_total": 80.00
+      }
+    ],
+    "mano_obra": [
+      {
+        "partida": "02.01",
+        "concepto": "MO Montaje Maó — Replanteo 180 ml, apertura 91 pozos, hormigonado postes omega y montaje chapa ciega h=1,80 m",
+        "tipo": "Montaje",
+        "horas": 56.00,
+        "tarifa_hora": 35.00,
+        "coste_total": 1960.00
+      },
+      {
+        "partida": "02.01",
+        "concepto": "MO Desmontaje Maó — Desmontaje completo 180 ml chapa/omegas, extracción/corte postes y carga a los 9 meses",
+        "tipo": "Montaje",
+        "horas": 20.00,
+        "tarifa_hora": 35.00,
+        "coste_total": 700.00
+      },
+      {
+        "partida": "02.02",
+        "concepto": "MO Taller — Fabricación 2 hojas 2,50×1,80 m, postes 80×80×3, bisagras, chapa ciega, cerrojo, pasadores y zinc frío",
+        "tipo": "Taller",
+        "horas": 14.00,
+        "tarifa_hora": 30.00,
+        "coste_total": 420.00
+      },
+      {
+        "partida": "02.02",
+        "concepto": "MO Montaje Maó — Apertura 2 pozos postes, aplomado/hormigonado, colgado 2 hojas, casquillos suelo y reglaje",
+        "tipo": "Montaje",
+        "horas": 8.00,
+        "tarifa_hora": 35.00,
+        "coste_total": 280.00
+      },
+      {
+        "partida": "02.03",
+        "concepto": "MO Taller — Fabricación postes 60×60×2, hoja 1,00×1,80 m, cajeado cerradura, bisagras, chapa ciega y zinc frío",
+        "tipo": "Taller",
+        "horas": 6.00,
+        "tarifa_hora": 30.00,
+        "coste_total": 180.00
+      },
+      {
+        "partida": "02.03",
+        "concepto": "MO Montaje Maó — Excavación/anclaje 2 postes, hormigonado, colgado hoja y reglaje de cerradura",
+        "tipo": "Montaje",
+        "horas": 4.00,
+        "tarifa_hora": 35.00,
+        "coste_total": 140.00
+      },
+      {
+        "partida": "03.02",
+        "concepto": "MO Taller — Corte 4 tubos 100×100×4 a 4,50 m, corte/taladro placas 300×300×12 y tapas, soldadura y drenajes galv.",
+        "tipo": "Taller",
+        "horas": 12.00,
+        "tarifa_hora": 30.00,
+        "coste_total": 360.00
+      },
+      {
+        "partida": "03.02",
+        "concepto": "MO Montaje Maó — Entrega plantillas/pernos, izado, aplomado, nivelación y apriete 4 mástiles s/zapatas existentes",
+        "tipo": "Montaje",
+        "horas": 8.00,
+        "tarifa_hora": 35.00,
+        "coste_total": 280.00
+      }
+    ],
+    "totales_escandallo": {
+      "coste_materiales_logistica": 5565.00,
+      "horas_taller": 32.00,
+      "coste_mo_taller": 960.00,
+      "horas_montaje": 96.00,
+      "coste_mo_montaje": 3360.00,
+      "horas_totales": 128.00,
+      "coste_mo_total": 4320.00,
+      "coste_directo_total": 9885.00,
+      "precio_venta_total": 13920.00,
+      "margen_bruto_euros": 4035.00,
+      "margen_bruto_porcentaje": 28.99
+    },
+    "alertas_tecnicas_y_riesgos": [
+      "CLAVE COMERCIAL PARTIDA 02.01 (ALQUILER 9 MESES VS. COMPRA DEFINITIVA): El banco de precios del proyecto interpola 39,10 €/ml (entre 37,55 € a 6 meses y 40,65 € a 12 meses). En Menorca, comprar nuevo 180 ml de chapa ciega h=1,80 m (340 m²) + 91 postes omega + 360 ml correas cuesta ~5.420 € solo en acero (~52 €/ml de coste directo a fondo perdido con pozos, montaje y desmontaje). Nuestra oferta de 48,00 €/ml asume modalidad ALQUILER con amortización del 50% (HAM recupera el material metálico al desmontaje a los 9 meses para reutilizarlo en otras obras) y fija prórroga de 1,50 €/ml·mes a partir del mes 10. Si MPolo exige compra en propiedad sin devolución, se ofrece suplemento de +16,00 €/ml (64,00 €/ml). Valorar también consultar stock usado de alquiladores locales antes de comprar chapa nueva.",
+      "TERRENO EN APERTURA DE POZOS (02.01 — 91 POZOS): Valorado para terreno normal excavable con ahoyadora mecánica o martillo eléctrico ligero. En el entorno urbano/histórico del Cuartel de Santiago (Maó) podría existir pavimento de hormigón/asfalto, piedra dura o restos de cimentaciones antiguas; si se requiriera corte de pavimento, compresor pesado o cambio a sistema sobre placas atornilladas/bloques de hormigón prefabricados, se recalculará tras visita de replanteo.",
+      "PUERTAS 02.02 (5,00 m) Y 02.03 (1,00 m) — EFECTO VELA EN MENORCA: El proyecto no acota la altura de las puertas; se presupuestan a h=1,80 m coincidente con el vallado 02.01. Al ser de chapa ciega (alta carga de viento/tramontana), la puerta vehicular de 5,00 m (2 hojas de 2,50 m) lleva pilares reforzados 80×80×3 mm empotrados 60 cm en hormigón y doble pasador al suelo.",
+      "PARTIDA 03.02 (4 MÁSTILES 100×100×4 mm, h=4,50 m): En barras estándar de 6 m sale 1 mástil por barra (sobran 1,50 m/barra → 24 ml vs 18 ml netos). Pedir a Ferros Puig en barras de 12 m o corte exacto a medida + galvanizado en caliente UNE-EN ISO 1461 (o valorar tubo pregalvanizado 100×100×4 mm con placa soldada y zinc rico en frío si hubiera urgencia de plazo). Se excluyen las 4 zapatas de hormigón (obra civil de MPolo) y el panel del cartel (partida 03.03, no incluida en esta oferta).",
+      "CRITERIO ESTRICTO HAM DE ACABADOS: Todo el suministro se realiza en acero galvanizado (en caliente UNE-EN ISO 1461 en mástiles y pregalvanizado con retoque de zinc rico en frío en cordones en vallado/puertas). Si el cliente solicitara acabado en color RAL, se realizará siempre mediante preparación + imprimación epoxi + esmalte poliuretano 2C de exterior (NUNCA pintura al horno)."
+    ],
+    "proveedores_a_confirmar": [
+      "Ferros Puig / almacenista estructural: confirmación de precio y plazo de suministro para 18-24 ml de tubo estructural cuadrado SHS 100×100×4 mm S275JRH (en largos de 12 m o cortado a 4,50 m) + galvanizado en caliente UNE-EN ISO 1461 de 4 mástiles con placas 300×300×12 mm puestos en Menorca.",
+      "Proveedor chapa perfilada y perfiles omega (ej. Hiansa / Paneles Navarro / almacén local Menorca): cotización de 340 m² de chapa grecada galvanizada e=0,50-0,60 mm cortada a 1,80 m + 91 postes tipo omega galvanizados L=2,30 m + 360 ml correas ligeras galvanizadas (y consultar disponibilidad de valla ciega prefabricada de alquiler en Menorca como alternativa comparativa)."
+    ]
+  },
+  "condiciones_cliente": {
+    "incluidos": [
+      "Alquiler durante 9 meses de 180,00 ml de valla metálica prefabricada h=1,80 m de chapa ciega galvanizada con soportes tipo omega cada 2 m, apertura de pozos en terreno normal, hormigonado, montaje inicial, desmontaje al finalizar los 9 meses y retirada del vallado.",
+      "Suministro, fabricación e instalación llave en mano de 1 puerta vehicular abatible de 5,00×1,80 m (2 hojas, postes 80×80×3, cerrojo, pasadores al suelo y candado) y 1 puerta peatonal de 1,00×1,80 m (postes 60×60×2 y cerradura con bombín y llaves).",
+      "Suministro, fabricación, galvanizado en caliente (UNE-EN ISO 1461), pernos M16 galvanizados con plantillas y montaje/aplomado de 4 mástiles de tubo 100×100×4 mm (h=4,50 m) con placa de anclaje 300×300×12 mm.",
+      "Transporte hasta pie de obra en Cuartel de Santiago (Maó, Menorca), replanteo conjunto con el contratista, tornillería galvanizada y medios auxiliares ligeros propios."
+    ],
+    "no_incluidos": [
+      "Obra civil de cimentación (excavación, ferralla y hormigonado) de las 4 zapatas para los mástiles de carteles de obra (partida 03.02); HAM entregará las plantillas y pernos de anclaje con antelación.",
+      "Suministro y colocación de paneles/vinilos de carteles de anuncio de obra (partida 03.03) ni señalización adicional no detallada en las 4 partidas ofertadas.",
+      "Picado de roca dura, demolición/reposición de pavimentos asfaltados u hormigonados especiales o desvío de servicios enterrados en la apertura de pozos del vallado (sujeto a replanteo in situ).",
+      "Licencias municipales de ocupación de vía pública, permisos de obra, acometida eléctrica/agua de obra, contenedores de residuos ajenos y seguridad y salud general de obra.",
+      "Prórrogas de alquiler del vallado 02.01 por encima de los 9 meses contratados (facturables aparte a razón de 1,50 €/ml·mes + IVA)."
+    ]
+  }
+}

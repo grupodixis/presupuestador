@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Estudio Técnico Interno P-2026-0071 — Obra Cuartel de Santiago (MPolo S.L.)</title>
+  <style>
+    @page { size: A4 portrait; margin: 7mm 9.5mm; }
+    * { box-sizing: border-box; }
+    body { font-family: 'Segoe UI', Arial, Helvetica, sans-serif; color: #1e293b; margin: 0; font-size: 7.2pt; line-height: 1.18; background: #fff; }
+    .header { display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2.5px solid #b45309; padding-bottom: 4px; margin-bottom: 4px; }
+    .brand-group { display: flex; align-items: center; gap: 9px; }
+    .logo { width: 32px; height: 32px; filter: brightness(0) saturate(100%); }
+    .subbrand { font-size: 6.8pt; color: #b45309; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; }
+    .brand { font-size: 11pt; font-weight: 800; color: #0f172a; margin-top: 1px; }
+    .company-info { text-align: right; font-size: 6.8pt; color: #475569; line-height: 1.2; }
+    .badge-internal { background: #fef3c7; border: 1px solid #f59e0b; color: #92400e; font-size: 6.7pt; font-weight: 700; padding: 1.5px 6px; border-radius: 3px; display: inline-block; margin-bottom: 3px; }
+    h1 { font-size: 8.6pt; color: #b45309; margin: 0 0 3.5px 0; font-weight: 800; text-transform: uppercase; }
+    table.meta { width: 100%; border-collapse: collapse; margin-bottom: 4px; font-size: 6.9pt; }
+    table.meta td { padding: 2px 5px; border: 1px solid #cbd5e1; }
+    table.meta td.lbl { background: #f1f5f9; font-weight: 700; width: 15%; color: #334155; }
+    h2 { font-size: 7.5pt; color: #0f172a; margin: 5px 0 2.5px 0; text-transform: uppercase; border-bottom: 1px solid #cbd5e1; padding-bottom: 1px; }
+    table.data { width: 100%; border-collapse: collapse; margin-bottom: 4px; font-size: 6.65pt; }
+    table.data th { background: #0f172a; color: #fff; padding: 2.5px 4px; text-align: left; white-space: nowrap; }
+    table.data td { padding: 2px 4px; border-bottom: 1px solid #e2e8f0; vertical-align: top; }
+    .center { text-align: center; white-space: nowrap; }
+    .right { text-align: right; white-space: nowrap; }
+    .bold { font-weight: 700; }
+    .tot-row { background: #f1f5f9; font-weight: 700; }
+    .rent-box { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 4px 0 5px 0; break-inside: avoid; }
+    .rent-card { border: 1px solid #cbd5e1; border-radius: 4px; padding: 4.5px; text-align: center; background: #f8fafc; }
+    .rent-card.highlight { background: #fef3c7; border-color: #f59e0b; }
+    .rent-card.green { background: #f0fdf4; border-color: #16a34a; }
+    .rent-title { font-size: 6.3pt; text-transform: uppercase; color: #64748b; font-weight: 700; margin-bottom: 1.5px; }
+    .rent-val { font-size: 9.5pt; font-weight: 800; color: #0f172a; }
+    .rent-val.green { color: #15803d; }
+    .rent-val.gold { color: #b45309; }
+    .rent-sub { font-size: 6.2pt; color: #475569; margin-top: 1px; }
+    .notes-box { background: #fffbeb; border: 1px solid #f59e0b; border-left: 3.5px solid #b45309; border-radius: 4px; padding: 4.5px 7px; font-size: 6.65pt; margin-bottom: 4px; break-inside: avoid; }
+    .prov-box { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 3.5px solid #0f4c81; border-radius: 4px; padding: 4.5px 7px; font-size: 6.65pt; margin-bottom: 4px; break-inside: avoid; }
+    .notes-box ul, .prov-box ul { margin: 1.5px 0 0 12px; padding: 0; }
+    .notes-box li, .prov-box li { margin-bottom: 2.2px; }
+    .page-break { page-break-before: always; }
+    .footer-note { margin-top: 3px; font-size: 6.5pt; color: #64748b; text-align: center; border-top: 1px solid #e2e8f0; padding-top: 2px; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="brand-group">
+      <img src="logo-ham.svg" class="logo" alt="HAM">
+      <div>
+        <div class="subbrand">Dixis Recursos y Soluciones S.L. · CIF B57825432</div>
+        <div class="brand">HAM Estructuras Metálicas Menorca</div>
+      </div>
+    </div>
+    <div class="company-info">
+      OFICINA TÉCNICA Y TALLER DE FABRICACIÓN<br>
+      Sant Lluís · Menorca · Uso Interno Confidencial
+    </div>
+  </div>
+
+  <span class="badge-internal">USO INTERNO / NO ENTREGAR AL CLIENTE · ESCANDALLO Y ANÁLISIS TÉCNICO-COMERCIAL</span>
+  <h1>ESTUDIO TÉCNICO INTERNO: P-2026-0071 — VALLADO PERIMETRAL, PUERTAS Y MÁSTILES · CUARTEL DE SANTIAGO (MPolo S.L.)</h1>
+
+  <table class="meta">
+    <tr>
+      <td class="lbl">Cliente</td>
+      <td><strong>M. Polo, S.L.</strong> · C/ S'Olivar, 2, 07714 Mahón (Menorca) (Tel. 971 365 010)</td>
+      <td class="lbl">Código / Fecha</td>
+      <td><strong>P-2026-0071</strong> · 3 de diciembre de 2026</td>
+    </tr>
+    <tr>
+      <td class="lbl">Obra / Distancia</td>
+      <td><strong>Cuartel de Santiago — Maó / Mahón (Menorca, Illes Balears)</strong> (~5 km desde taller HAM Sant Lluís)</td>
+      <td class="lbl">Partidas Ref.</td>
+      <td>02.01 · 02.02 · 02.03 · 03.02</td>
+    </tr>
+  </table>
+
+  <div class="rent-box">
+    <div class="rent-card">
+      <div class="rent-title">Coste Directo Total</div>
+      <div class="rent-val">9.885,00 €</div>
+      <div class="rent-sub">Mat/Log: 5.565,00 € · MO: 4.320,00 €</div>
+    </div>
+    <div class="rent-card">
+      <div class="rent-title">Venta Base (Sin IVA)</div>
+      <div class="rent-val">13.920,00 €</div>
+      <div class="rent-sub">IVA 21% inc.: 16.843,20 €</div>
+    </div>
+    <div class="rent-card highlight">
+      <div class="rent-title">Beneficio Bruto</div>
+      <div class="rent-val gold">+4.035,00 €</div>
+      <div class="rent-sub">128,00 h MO (32,00 h taller + 96,00 h obra)</div>
+    </div>
+    <div class="rent-card green">
+      <div class="rent-title">Margen Bruto s/ Venta</div>
+      <div class="rent-val green">28,99 %</div>
+      <div class="rent-sub">Objetivo obra/licitación: 28-32%</div>
+    </div>
+  </div>
+
+  <h2>1. Cuadro Comparativo Coste Directo vs. Venta por Partida</h2>
+  <table class="data">
+    <thead>
+      <tr>
+        <th class="center">Código</th>
+        <th>Concepto</th>
+        <th class="center">Ud.</th>
+        <th class="right">Medición</th>
+        <th class="right">C. Unit.</th>
+        <th class="right">C. Total</th>
+        <th class="right">PVP Unit.</th>
+        <th class="right">Venta Total</th>
+        <th class="right">Margen €</th>
+        <th class="right">Margen %</th>
+      </tr>
+    </thead>
+    <tbody>
+      
+        <tr>
+          <td class="center bold">02.01</td>
+          <td>Alquiler durante 9 meses de valla metálica prefabricada h=1,80 m con chapa ciega y soportes tipo omega cada 2 m</td>
+          <td class="center">ml</td>
+          <td class="right">180,00</td>
+          <td class="right">34,89 €</td>
+          <td class="right bold">6.280,00 €</td>
+          <td class="right">48,00 €</td>
+          <td class="right bold">8.640,00 €</td>
+          <td class="right bold" style="color:#b45309">2.360,00 €</td>
+          <td class="right bold" style="color:#15803d">27,31%</td>
+        </tr>
+        
+        <tr>
+          <td class="center bold">02.02</td>
+          <td>Puerta de acceso de vehículos de 5,00 m, dos hojas, de chapa ciega sobre bastidor metálico, con cerrojo y candado</td>
+          <td class="center">Ud</td>
+          <td class="right">1,00</td>
+          <td class="right">1.340,00 €</td>
+          <td class="right bold">1.340,00 €</td>
+          <td class="right">1.950,00 €</td>
+          <td class="right bold">1.950,00 €</td>
+          <td class="right bold" style="color:#b45309">610,00 €</td>
+          <td class="right bold" style="color:#15803d">31,28%</td>
+        </tr>
+        
+        <tr>
+          <td class="center bold">02.03</td>
+          <td>Puerta peatonal de 1,00 m de chapa ciega sobre bastidor, con cerradura</td>
+          <td class="center">Ud</td>
+          <td class="right">1,00</td>
+          <td class="right">575,00 €</td>
+          <td class="right bold">575,00 €</td>
+          <td class="right">850,00 €</td>
+          <td class="right bold">850,00 €</td>
+          <td class="right bold" style="color:#b45309">275,00 €</td>
+          <td class="right bold" style="color:#15803d">32,35%</td>
+        </tr>
+        
+        <tr>
+          <td class="center bold">03.02</td>
+          <td>Mástil de tubo de acero galvanizado 100×100×4 mm, h=4,50 m, con placa de anclaje y pernos</td>
+          <td class="center">Ud</td>
+          <td class="right">4,00</td>
+          <td class="right">422,50 €</td>
+          <td class="right bold">1.690,00 €</td>
+          <td class="right">620,00 €</td>
+          <td class="right bold">2.480,00 €</td>
+          <td class="right bold" style="color:#b45309">790,00 €</td>
+          <td class="right bold" style="color:#15803d">31,85%</td>
+        </tr>
+        
+      <tr class="tot-row">
+        <td colspan="5" class="right">TOTAL PRESUPUESTO CUARTEL DE SANTIAGO:</td>
+        <td class="right">9.885,00 €</td>
+        <td></td>
+        <td class="right">13.920,00 €</td>
+        <td class="right" style="color:#b45309">4.035,00 €</td>
+        <td class="right" style="color:#15803d">28,99%</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>2. Escandallo Detallado de Materiales, Amortización Vallado, Galvanizado, Herrajes y Logística</h2>
+  <table class="data">
+    <thead>
+      <tr>
+        <th class="center" style="width:9%">Partida</th>
+        <th style="width:57%">Concepto Material / Amortización / Galvanizado / Herrajes / Porte</th>
+        <th class="center" style="width:6%">Ud.</th>
+        <th class="right" style="width:8%">Cant.</th>
+        <th class="right" style="width:10%">Coste Unit.</th>
+        <th class="right" style="width:10%">Coste Total</th>
+      </tr>
+    </thead>
+    <tbody>
+      
+        <tr>
+          <td class="center bold">02.01</td>
+          <td>Amortización 50% chapa grecada ciega galvanizada e=0,50-0,60 mm h=1,80 m (340 m² × 9,50 €/m² × 50% · recuperación HAM)</td>
+          <td class="center">m²</td>
+          <td class="right">340,00</td>
+          <td class="right">4,75 €</td>
+          <td class="right bold">1.615,00 €</td>
+        </tr>
+        
+        <tr>
+          <td class="center bold">02.01</td>
+          <td>Amortización 50% 91 postes omega galv. c/2 m (L=2,30 m) + 360 ml correas horizontales galv. (base compra 2.190 € × 50%)</td>
+          <td class="center">pa</td>
+          <td class="right">1,00</td>
+          <td class="right">1.095,00 €</td>
+          <td class="right bold">1.095,00 €</td>
+        </tr>
+        
+        <tr>
+          <td class="center bold">02.01</td>
+          <td>Hormigón en masa HM-20 para 91 pozos (~3,7 m³), tornillería autoperforante galv. y p.p. ahoyadora/martillo</td>
+          <td class="center">pa</td>
+          <td class="right">1,00</td>
+          <td class="right">630,00 €</td>
+          <td class="right bold">630,00 €</td>
+        </tr>
+        
+        <tr>
+          <td class="center bold">02.01</td>
+          <td>Transporte local camión Sant Lluís ↔ Maó Cuartel de Santiago (ida montaje + retirada desmontaje 9 meses)</td>
+          <td class="center">viaje</td>
+          <td class="right">2,00</td>
+          <td class="right">140,00 €</td>
+          <td class="right bold">280,00 €</td>
+        </tr>
+        
+        <tr>
+          <td class="center bold">02.02</td>
+          <td>Tubos estructurales galvanizados puerta 5,00 m: 2 postes 80×80×3, bastidores 50×50×2 y travesaños 40×40×2 (inc. mermas)</td>
+          <td class="center">lote</td>
+          <td class="right">1,00</td>
+          <td class="right">210,00 €</td>
+          <td class="right bold">210,00 €</td>
+        </tr>
+        
+        <tr>
+          <td class="center bold">02.02</td>
+          <td>Chapa ciega galvanizada para 2 hojas 2,50×1,80 m (9,00 m² netos + merma)</td>
+          <td class="center">m²</td>
+          <td class="right">10,00</td>
+          <td class="right">14,50 €</td>
+          <td class="right bold">145,00 €</td>
+        </tr>
+        
+        <tr>
+          <td class="center bold">02.02</td>
+          <td>Herrajes reforzados: 6 bisagras regulables, cerrojo portacandado, candado intemperie, 2 pasadores suelo y tope</td>
+          <td class="center">lote</td>
+          <td class="right">1,00</td>
+          <td class="right">160,00 €</td>
+          <td class="right bold">160,00 €</td>
+        </tr>
+        
+        <tr>
+          <td class="center bold">02.02</td>
+          <td>Hormigón cimentación 2 postes (~0,20 m³), consumibles soldadura, zinc en frío y p.p. porte local Maó</td>
+          <td class="center">pa</td>
+          <td class="right">1,00</td>
+          <td class="right">125,00 €</td>
+          <td class="right bold">125,00 €</td>
+        </tr>
+        
+        <tr>
+          <td class="center bold">02.03</td>
+          <td>Tubos galvanizados puerta peatonal 1,00×1,80 m: 2 postes 60×60×2 y bastidor hoja 40×40×2 (inc. mermas)</td>
+          <td class="center">lote</td>
+          <td class="right">1,00</td>
+          <td class="right">72,00 €</td>
+          <td class="right bold">72,00 €</td>
+        </tr>
+        
+        <tr>
+          <td class="center bold">02.03</td>
+          <td>Chapa ciega galvanizada para hoja peatonal 1,00×1,80 m (1,80 m² netos + merma)</td>
+          <td class="center">m²</td>
+          <td class="right">2,50</td>
+          <td class="right">15,20 €</td>
+          <td class="right bold">38,00 €</td>
+        </tr>
+        
+        <tr>
+          <td class="center bold">02.03</td>
+          <td>Cerradura metálica embutida perfil 40 con bombín europeo, 3 llaves y manillas + 3 bisagras regulables + tope</td>
+          <td class="center">lote</td>
+          <td class="right">1,00</td>
+          <td class="right">93,00 €</td>
+          <td class="right bold">93,00 €</td>
+        </tr>
+        
+        <tr>
+          <td class="center bold">02.03</td>
+          <td>Hormigón 2 postes, consumibles soldadura, zinc en frío para cordones y p.p. porte local Maó</td>
+          <td class="center">pa</td>
+          <td class="right">1,00</td>
+          <td class="right">52,00 €</td>
+          <td class="right bold">52,00 €</td>
+        </tr>
+        
+        <tr>
+          <td class="center bold">03.02</td>
+          <td>Tubo estructural cuadrado SHS 100×100×4 mm S275JRH (4 uds × 4,50 m = 18 ml netos / 21 ml con corte · 11,70 kg/m)</td>
+          <td class="center">kg</td>
+          <td class="right">245,00</td>
+          <td class="right">1,80 €</td>
+          <td class="right bold">441,00 €</td>
+        </tr>
+        
+        <tr>
+          <td class="center bold">03.02</td>
+          <td>Chapa S275JR e=12 mm: 4 placas anclaje 300×300 mm, cartelas rigidizadoras y 4 tapas superiores (+10% merma)</td>
+          <td class="center">kg</td>
+          <td class="right">44,00</td>
+          <td class="right">1,50 €</td>
+          <td class="right bold">66,00 €</td>
+        </tr>
+        
+        <tr>
+          <td class="center bold">03.02</td>
+          <td>Galvanizado en caliente por inmersión UNE-EN ISO 1461 (4 mástiles completos con placas soldadas y drenajes)</td>
+          <td class="center">kg</td>
+          <td class="right">260,00</td>
+          <td class="right">0,90 €</td>
+          <td class="right bold">234,00 €</td>
+        </tr>
+        
+        <tr>
+          <td class="center bold">03.02</td>
+          <td>Transporte marítimo Barcelona → Menorca (4 mástiles galvanizados de 4,50 m)</td>
+          <td class="center">kg</td>
+          <td class="right">270,00</td>
+          <td class="right">0,25 €</td>
+          <td class="right bold">67,50 €</td>
+        </tr>
+        
+        <tr>
+          <td class="center bold">03.02</td>
+          <td>Pernos de anclaje M16×250-300 mm en acero galvanizado con doble tuerca y arandelas (4 mástiles × 4 pernos)</td>
+          <td class="center">ud</td>
+          <td class="right">16,00</td>
+          <td class="right">6,50 €</td>
+          <td class="right bold">104,00 €</td>
+        </tr>
+        
+        <tr>
+          <td class="center bold">03.02</td>
+          <td>Plantillas de replanteo de pernos, consumibles de soldadura y discos</td>
+          <td class="center">pa</td>
+          <td class="right">1,00</td>
+          <td class="right">57,50 €</td>
+          <td class="right bold">57,50 €</td>
+        </tr>
+        
+        <tr>
+          <td class="center bold">03.02</td>
+          <td>Transporte local camión Sant Lluís → Maó Cuartel de Santiago (4 mástiles 4,50 m)</td>
+          <td class="center">pa</td>
+          <td class="right">1,00</td>
+          <td class="right">80,00 €</td>
+          <td class="right bold">80,00 €</td>
+        </tr>
+        
+      <tr class="tot-row">
+        <td colspan="5" class="right">SUBTOTAL MATERIALES, GALVANIZADO, HERRAJES Y LOGÍSTICA:</td>
+        <td class="right">5.565,00 €</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="page-break"></div>
+
+  <h2>3. Mano de Obra Directa (Taller 30,00 €/h · Montaje/Desmontaje Maó 35,00 €/h)</h2>
+  <table class="data">
+    <thead>
+      <tr>
+        <th class="center" style="width:9%">Partida</th>
+        <th style="width:55%">Operación de Fabricación en Taller / Montaje y Desmontaje en Obra</th>
+        <th class="center" style="width:8%">Tipo</th>
+        <th class="right" style="width:9%">Horas</th>
+        <th class="right" style="width:9%">Tarifa</th>
+        <th class="right" style="width:10%">Coste Total</th>
+      </tr>
+    </thead>
+    <tbody>
+      
+        <tr>
+          <td class="center bold">02.01</td>
+          <td>MO Montaje Maó — Replanteo 180 ml, apertura 91 pozos, hormigonado postes omega y montaje chapa ciega h=1,80 m</td>
+          <td class="center">Montaje</td>
+          <td class="right">56,00 h</td>
+          <td class="right">35,00 €</td>
+          <td class="right bold">1.960,00 €</td>
+        </tr>
+        
+        <tr>
+          <td class="center bold">02.01</td>
+          <td>MO Desmontaje Maó — Desmontaje completo 180 ml chapa/omegas, extracción/corte postes y carga a los 9 meses</td>
+          <td class="center">Montaje</td>
+          <td class="right">20,00 h</td>
+          <td class="right">35,00 €</td>
+          <td class="right bold">700,00 €</td>
+        </tr>
+        
+        <tr>
+          <td class="center bold">02.02</td>
+          <td>MO Taller — Fabricación 2 hojas 2,50×1,80 m, postes 80×80×3, bisagras, chapa ciega, cerrojo, pasadores y zinc frío</td>
+          <td class="center">Taller</td>
+          <td class="right">14,00 h</td>
+          <td class="right">30,00 €</td>
+          <td class="right bold">420,00 €</td>
+        </tr>
+        
+        <tr>
+          <td class="center bold">02.02</td>
+          <td>MO Montaje Maó — Apertura 2 pozos postes, aplomado/hormigonado, colgado 2 hojas, casquillos suelo y reglaje</td>
+          <td class="center">Montaje</td>
+          <td class="right">8,00 h</td>
+          <td class="right">35,00 €</td>
+          <td class="right bold">280,00 €</td>
+        </tr>
+        
+        <tr>
+          <td class="center bold">02.03</td>
+          <td>MO Taller — Fabricación postes 60×60×2, hoja 1,00×1,80 m, cajeado cerradura, bisagras, chapa ciega y zinc frío</td>
+          <td class="center">Taller</td>
+          <td class="right">6,00 h</td>
+          <td class="right">30,00 €</td>
+          <td class="right bold">180,00 €</td>
+        </tr>
+        
+        <tr>
+          <td class="center bold">02.03</td>
+          <td>MO Montaje Maó — Excavación/anclaje 2 postes, hormigonado, colgado hoja y reglaje de cerradura</td>
+          <td class="center">Montaje</td>
+          <td class="right">4,00 h</td>
+          <td class="right">35,00 €</td>
+          <td class="right bold">140,00 €</td>
+        </tr>
+        
+        <tr>
+          <td class="center bold">03.02</td>
+          <td>MO Taller — Corte 4 tubos 100×100×4 a 4,50 m, corte/taladro placas 300×300×12 y tapas, soldadura y drenajes galv.</td>
+          <td class="center">Taller</td>
+          <td class="right">12,00 h</td>
+          <td class="right">30,00 €</td>
+          <td class="right bold">360,00 €</td>
+        </tr>
+        
+        <tr>
+          <td class="center bold">03.02</td>
+          <td>MO Montaje Maó — Entrega plantillas/pernos, izado, aplomado, nivelación y apriete 4 mástiles s/zapatas existentes</td>
+          <td class="center">Montaje</td>
+          <td class="right">8,00 h</td>
+          <td class="right">35,00 €</td>
+          <td class="right bold">280,00 €</td>
+        </tr>
+        
+      <tr class="tot-row">
+        <td colspan="3" class="right">SUBTOTAL MANO DE OBRA DIRECTA (Taller: 32 h · Obra: 96 h):</td>
+        <td class="right">128,00 h</td>
+        <td class="right">—</td>
+        <td class="right">4.320,00 €</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>4. Alertas Técnicas, Hipótesis de Medición y Control de Riesgos</h2>
+  <div class="notes-box">
+    <ul><li>CLAVE COMERCIAL PARTIDA 02.01 (ALQUILER 9 MESES VS. COMPRA DEFINITIVA): El banco de precios del proyecto interpola 39,10 €/ml (entre 37,55 € a 6 meses y 40,65 € a 12 meses). En Menorca, comprar nuevo 180 ml de chapa ciega h=1,80 m (340 m²) + 91 postes omega + 360 ml correas cuesta ~5.420 € solo en acero (~52 €/ml de coste directo a fondo perdido con pozos, montaje y desmontaje). Nuestra oferta de 48,00 €/ml asume modalidad ALQUILER con amortización del 50% (HAM recupera el material metálico al desmontaje a los 9 meses para reutilizarlo en otras obras) y fija prórroga de 1,50 €/ml·mes a partir del mes 10. Si MPolo exige compra en propiedad sin devolución, se ofrece suplemento de +16,00 €/ml (64,00 €/ml). Valorar también consultar stock usado de alquiladores locales antes de comprar chapa nueva.</li><li>TERRENO EN APERTURA DE POZOS (02.01 — 91 POZOS): Valorado para terreno normal excavable con ahoyadora mecánica o martillo eléctrico ligero. En el entorno urbano/histórico del Cuartel de Santiago (Maó) podría existir pavimento de hormigón/asfalto, piedra dura o restos de cimentaciones antiguas; si se requiriera corte de pavimento, compresor pesado o cambio a sistema sobre placas atornilladas/bloques de hormigón prefabricados, se recalculará tras visita de replanteo.</li><li>PUERTAS 02.02 (5,00 m) Y 02.03 (1,00 m) — EFECTO VELA EN MENORCA: El proyecto no acota la altura de las puertas; se presupuestan a h=1,80 m coincidente con el vallado 02.01. Al ser de chapa ciega (alta carga de viento/tramontana), la puerta vehicular de 5,00 m (2 hojas de 2,50 m) lleva pilares reforzados 80×80×3 mm empotrados 60 cm en hormigón y doble pasador al suelo.</li><li>PARTIDA 03.02 (4 MÁSTILES 100×100×4 mm, h=4,50 m): En barras estándar de 6 m sale 1 mástil por barra (sobran 1,50 m/barra → 24 ml vs 18 ml netos). Pedir a Ferros Puig en barras de 12 m o corte exacto a medida + galvanizado en caliente UNE-EN ISO 1461 (o valorar tubo pregalvanizado 100×100×4 mm con placa soldada y zinc rico en frío si hubiera urgencia de plazo). Se excluyen las 4 zapatas de hormigón (obra civil de MPolo) y el panel del cartel (partida 03.03, no incluida en esta oferta).</li><li>CRITERIO ESTRICTO HAM DE ACABADOS: Todo el suministro se realiza en acero galvanizado (en caliente UNE-EN ISO 1461 en mástiles y pregalvanizado con retoque de zinc rico en frío en cordones en vallado/puertas). Si el cliente solicitara acabado en color RAL, se realizará siempre mediante preparación + imprimación epoxi + esmalte poliuretano 2C de exterior (NUNCA pintura al horno).</li></ul>
+  </div>
+
+  <h2>5. Validación Recomendada con Proveedores Antes de Cierre Contractual</h2>
+  <div class="prov-box">
+    <ul><li>Ferros Puig / almacenista estructural: confirmación de precio y plazo de suministro para 18-24 ml de tubo estructural cuadrado SHS 100×100×4 mm S275JRH (en largos de 12 m o cortado a 4,50 m) + galvanizado en caliente UNE-EN ISO 1461 de 4 mástiles con placas 300×300×12 mm puestos en Menorca.</li><li>Proveedor chapa perfilada y perfiles omega (ej. Hiansa / Paneles Navarro / almacén local Menorca): cotización de 340 m² de chapa grecada galvanizada e=0,50-0,60 mm cortada a 1,80 m + 91 postes tipo omega galvanizados L=2,30 m + 360 ml correas ligeras galvanizadas (y consultar disponibilidad de valla ciega prefabricada de alquiler en Menorca como alternativa comparativa).</li></ul>
+  </div>
+
+  <div class="footer-note">
+    Estudio Técnico Confidencial · HAM Estructuras Metálicas Menorca (Dixis Recursos y Soluciones S.L.) · No entregar al cliente
+  </div>
+</body>
+</html>
