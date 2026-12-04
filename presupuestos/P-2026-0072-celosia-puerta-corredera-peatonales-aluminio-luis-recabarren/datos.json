@@ -1,0 +1,375 @@
+{
+  "proyecto": {
+    "codigo": "P-2026-0072",
+    "referencia": "PRE-2026-1204-CELOSIA-CANCELAS-LUIS-RECABARREN",
+    "titulo": "Celosía Perimetral de Lamas Diagonales (70 ml), Puerta Corredera Motorizada (3,80×2,20 m) y Puertas Peatonales Doble (1,80×2,20 m) y Simple (1,00×2,20 m) en Aluminio Anodizado Negro Mate · Menorca",
+    "caracter": "Presupuesto llave en mano (fabricación, suministro, automatización/pestillos eléctricos y montaje en obra) sujeto a medición definitiva en obra",
+    "fecha": "4 de diciembre de 2026",
+    "fecha_iso": "2026-12-04",
+    "validez_dias": 30,
+    "plazo_entrega": "4 a 6 semanas desde toma definitiva de medidas en obra y aceptación",
+    "plazo_montaje": "4 a 5 jornadas laborales en obra (equipo de 2 oficiales)",
+    "forma_pago": "100% a la aceptación del presupuesto (o condiciones acordadas expresamente con dirección)",
+    "lugar_obra": "Menorca (Illes Balears · ubicación exacta a confirmar en replanteo)",
+    "ambiente": "Ambiente marino exterior Menorca (Categoría C4/C5 — aluminio anodizado negro mate y herrajes/tornillería inox A4 / AISI 316)"
+  },
+  "cliente": {
+    "nombre_fiscal": "Luis Recabarren",
+    "nif": "Pendiente de aportar",
+    "telefono": "Pendiente de aportar",
+    "email": "Pendiente de aportar",
+    "direccion_obra": "Menorca (a confirmar en visita de replanteo)"
+  },
+  "emisor": {
+    "razon_social": "Dixis Recursos y Soluciones S.L.",
+    "cif": "B57825432",
+    "marca_comercial": "ALUFAC",
+    "submarca": "Carpintería de aluminio, cancelas y cerramientos exteriores · Menorca",
+    "domicilio": "Av. Circunval·lació, 11, Polígono Industrial de Sant Lluís",
+    "codigo_postal": "07710",
+    "localidad": "Sant Lluís",
+    "provincia": "Illes Balears",
+    "contacto": "Pablo Sebastián Sánchez Arnoletto",
+    "telefono": "+34 971 35 20 18",
+    "movil": "+34 669 769 541",
+    "email": "info@alufac.es",
+    "email_directo": "pablo@dixis.es",
+    "web": "https://www.alufac.es"
+  },
+  "partidas_cliente": [
+    {
+      "num": "01",
+      "codigo_partida": "CEL-ALU-70ML",
+      "concepto": "Celosía perimetral de lamas diagonales en aluminio anodizado negro mate (h = 1,00 m) con soportes verticales embutidos cada 1,20 ml",
+      "descripcion": "Suministro, fabricación en taller e instalación en obra de 70,00 ml de valla/celosía exterior de 1,00 m de altura formada por lamas diagonales de aluminio extrusionado serie CORTIZO (ref. 2747) en acabado Anodizado Negro Mate (COR_A_Negro_M, apto para ambiente marino de Menorca), fijadas mediante soportes específicos de lama en color negro sobre tubos verticales cuadrados de aluminio 40×40×1,4 mm dispuestos cada 1,20 ml (~60 montantes con tapón superior negro y remates perimetrales). Incluye empotramiento/embutido de postes en muro u obra existente (recibido con mortero sin retracción / anclaje químico), tornillería inoxidable A4 lacada negra, transporte a obra, replanteo, nivelación y montaje completo.",
+      "unidad": "ml",
+      "cantidad": 70.00,
+      "precio_unitario": 270.00,
+      "importe": 18900.00,
+      "coste_unitario": 182.21,
+      "coste_total": 12754.53,
+      "margen_euros": 6145.47,
+      "margen_pct": 32.52
+    },
+    {
+      "num": "02",
+      "codigo_partida": "COR-ALU-380M",
+      "concepto": "Puerta corredera motorizada de 3,80 × 2,20 m (marco perimetral + lamas verticales machihembradas, anodizado negro mate) con 2 mandos remotos",
+      "descripcion": "Suministro, fabricación e instalación de cancela corredera de 1 hoja de 3,80 m de ancho × 2,20 m de altura (8,36 m²) según modelo de referencia adjunto, fabricada en perfilería reforzada de aluminio extrusionado serie CORTIZO COR-2200 Portales con bastidor perimetral y relleno opaco de lamas verticales machihembradas en acabado Anodizado Negro Mate. Incluye herrajes completos de rodadura calidad marina en Acero Inoxidable AISI 316 (8,00 ml de carril inferior inox, 2 ruedas embutidas con rodamientos estancos, puente guía superior con rodillos de nylon, perfil emboque receptor y tope de retención) y kit completo de motorización electromecánica 24V (motorreductor residencial con cuadro electrónico y desbloqueo manual con llave, 4,00 ml de cremallera silenciosa de nylon con alma de acero, juego de fotocélulas de seguridad y lámpara LED según Directiva 2006/42/CE, y 2 mandos remotos rolling code). Incluye transporte, montaje, conexión a acometida eléctrica existente a pie de puerta, programación y pruebas.",
+      "unidad": "ud",
+      "cantidad": 1.00,
+      "precio_unitario": 6100.00,
+      "importe": 6100.00,
+      "coste_unitario": 4060.00,
+      "coste_total": 4060.00,
+      "margen_euros": 2040.00,
+      "margen_pct": 33.44
+    },
+    {
+      "num": "03",
+      "codigo_partida": "PEA-DOB-180E",
+      "concepto": "Puerta de paso peatonal doble de 1,80 × 2,20 m (marco perimetral + lamas verticales machihembradas, anodizado negro mate) con pestillo eléctrico",
+      "descripcion": "Suministro, fabricación e instalación de puerta abatible peatonal de doble hoja de 1,80 m de ancho × 2,20 m de altura (3,96 m² · 2 hojas simétricas aprox. 0,90 × 2,20 m) según modelo de referencia adjunto, construida con marco perimetral y hojas reforzadas en aluminio serie CORTIZO COR-2200 Portales con relleno de lamas verticales machihembradas en acabado Anodizado Negro Mate. Incluye 6 bisagras reforzadas negras de 2 palas con contraplacas de fijación, juntas de batiente, cerradura embutida con bombín europerfil y llaves, juego de manilla/tirador exterior a juego, 2 fallebas/pasadores ocultos (superior e inferior con casquillo al suelo) en hoja pasiva y cerradero/pestillo eléctrico de 12V AC/DC de intemperie instalado y conectado a preinstalación existente. Incluye fijaciones inox A4, sellado marino con polímero MS negro, transporte y montaje en obra.",
+      "unidad": "ud",
+      "cantidad": 1.00,
+      "precio_unitario": 3480.00,
+      "importe": 3480.00,
+      "coste_unitario": 2315.00,
+      "coste_total": 2315.00,
+      "margen_euros": 1165.00,
+      "margen_pct": 33.48
+    },
+    {
+      "num": "04",
+      "codigo_partida": "PEA-SIM-100E",
+      "concepto": "Puerta de paso peatonal simple de 1,00 × 2,20 m (marco perimetral + lamas verticales machihembradas, anodizado negro mate) con pestillo eléctrico",
+      "descripcion": "Suministro, fabricación e instalación de puerta abatible peatonal de 1 hoja de 1,00 m de ancho × 2,20 m de altura (2,20 m²) según modelo de referencia adjunto, construida con marco perimetral y hoja reforzada en aluminio serie CORTIZO COR-2200 Portales con relleno de lamas verticales machihembradas en acabado Anodizado Negro Mate. Incluye 3 bisagras reforzadas negras de 2 palas con contraplacas de fijación, juntas de batiente, cerradura embutida con bombín europerfil y llaves, juego de manilla/tirador exterior a juego y cerradero/pestillo eléctrico de 12V AC/DC de intemperie instalado y conectado a preinstalación existente. Incluye fijaciones inox A4, sellado marino con polímero MS negro, transporte y montaje en obra.",
+      "unidad": "ud",
+      "cantidad": 1.00,
+      "precio_unitario": 2090.00,
+      "importe": 2090.00,
+      "coste_unitario": 1387.74,
+      "coste_total": 1387.74,
+      "margen_euros": 702.26,
+      "margen_pct": 33.60
+    }
+  ],
+  "totales_economicos": {
+    "base_imponible": 30570.00,
+    "iva_porcentaje": 21,
+    "iva_importe": 6419.70,
+    "total_presupuesto": 36989.70
+  },
+  "referencia_proveedor": {
+    "proveedor": "Madereros Reunidos, S.A. (MADERESA · Pol. Ind. La Trotxa, P-37, 07730 Alaior, Menorca)",
+    "comercial": "Juan Carlos Sintes Guardia (jcsguardia@maderesa.net · 618 614 573)",
+    "oferta_num": "2.026/OFM/4.548 · Presupuesto 2157/1",
+    "fecha": "03/12/2026",
+    "base_imponible_ofertada": 11530.23,
+    "iva_ofertado": 2421.35,
+    "total_ofertado": 13951.58,
+    "desglose_maderesa": [
+      { "pos": "Pos. 1", "descripcion": "Montantes verticales / Celosía (11 uds × 6.350 × 1.000 mm = 69,85 ml · COR_A_Negro_M)", "importe_neto": 8714.53 },
+      { "pos": "Pos. 2", "descripcion": "Verja corredera COR-2200 con lama ventilación sobrepuesta (3.500 × 2.200 mm · SIN guías, ruedas ni cierres)", "importe_neto": 1490.26 },
+      { "pos": "Pos. 3", "descripcion": "Verja portales COR-2200 con lama ventilación sobrepuesta (2 uds × 1.000 × 2.200 mm · SIN cerraduras ni manetas)", "importe_neto": 1325.48 }
+    ]
+  },
+  "escandallo_interno": {
+    "materiales_y_logistica": [
+      {
+        "partida": "01",
+        "concepto": "Base aluminio Cortizo Celosía 70 ml (Maderesa 2157/1 Pos. 1 · 11 tramos × 6,35 m · lama 2747 + soportes 292711 + tubos 40×40 + remates, Anodizado Negro Mate)",
+        "unidad": "pa",
+        "cantidad": 1.00,
+        "coste_unitario": 8714.53,
+        "coste_total": 8714.53
+      },
+      {
+        "partida": "01",
+        "concepto": "Ajuste material postes cada 1,20 m embutidos (~60 postes × 1,25 m = 75 ml vs 52 ml / 44 tapones de Maderesa: +4 barras tubo 40×40×1,4 + 16 tapones + p.p. soportes)",
+        "unidad": "pa",
+        "cantidad": 1.00,
+        "coste_unitario": 360.00,
+        "coste_total": 360.00
+      },
+      {
+        "partida": "01",
+        "concepto": "Material auxiliar empotramiento 60 postes (mortero sin retracción / resina epoxi, brocas corona, tornillería/remaches inox A4 lacados negros)",
+        "unidad": "pa",
+        "cantidad": 1.00,
+        "coste_unitario": 320.00,
+        "coste_total": 320.00
+      },
+      {
+        "partida": "01",
+        "concepto": "Transporte local Alaior/Sant Lluís → obra (perfilería 6,50 m / módulos celosía 70 ml)",
+        "unidad": "viaje",
+        "cantidad": 1.00,
+        "coste_unitario": 180.00,
+        "coste_total": 180.00
+      },
+      {
+        "partida": "02",
+        "concepto": "Aluminio Cortizo COR-2200 Portales Puerta Corredera 3,80×2,20 m Anodizado Negro Mate (Maderesa Pos. 2 de 3,50 m: 1.490,26 € + ajuste +0,30 m ancho y lama machihembrada: +139,74 €)",
+        "unidad": "pa",
+        "cantidad": 1.00,
+        "coste_unitario": 1630.00,
+        "coste_total": 1630.00
+      },
+      {
+        "partida": "02",
+        "concepto": "Herrajes de rodadura y guiado Inox AISI 316 (excluidos por Maderesa: carril 8,00 ml inox 316 + 2 ruedas embutidas Ø80-90 inox + puente guía nylon + perfil emboque + tope)",
+        "unidad": "kit",
+        "cantidad": 1.00,
+        "coste_unitario": 460.00,
+        "coste_total": 460.00
+      },
+      {
+        "partida": "02",
+        "concepto": "Kit Motorización corredera 24V (motor 500-600 kg c/cuadro y receptor 360 € + 4 m cremallera nylon/acero 75 € + fotocélulas y lámpara LED 95 € + 2 mandos rolling code 45 €)",
+        "unidad": "kit",
+        "cantidad": 1.00,
+        "coste_unitario": 575.00,
+        "coste_total": 575.00
+      },
+      {
+        "partida": "02",
+        "concepto": "Tornillería inox A4, anclajes químicos, cableado local motor-fotocélulas y sellado polímero MS marino",
+        "unidad": "pa",
+        "cantidad": 1.00,
+        "coste_unitario": 95.00,
+        "coste_total": 95.00
+      },
+      {
+        "partida": "02",
+        "concepto": "Transporte especial hoja corredera 3,80×2,20 m a obra (p.p. camión/caballete)",
+        "unidad": "pa",
+        "cantidad": 1.00,
+        "coste_unitario": 90.00,
+        "coste_total": 90.00
+      },
+      {
+        "partida": "03",
+        "concepto": "Aluminio Cortizo COR-2200 Portales Puerta Peatonal DOBLE 1,80×2,20 m Anodizado Negro Mate (2 hojas ~0,90 m + marco doble + 6 bisagras + 8 escuadras; corrige falta de 3ª hoja en Maderesa Pos. 3)",
+        "unidad": "pa",
+        "cantidad": 1.00,
+        "coste_unitario": 1235.00,
+        "coste_total": 1235.00
+      },
+      {
+        "partida": "03",
+        "concepto": "Cerrajería completa y Pestillo Eléctrico 12V (excluidos por Maderesa: cerradura embutida + bombín + manilla/tirador + 2 fallebas hoja pasiva + casquillo suelo + cerradero eléctrico intemperie + pasacables)",
+        "unidad": "kit",
+        "cantidad": 1.00,
+        "coste_unitario": 265.00,
+        "coste_total": 265.00
+      },
+      {
+        "partida": "03",
+        "concepto": "Tornillería inox A4, fijaciones marco a pilares y sellado polímero MS negro marino",
+        "unidad": "pa",
+        "cantidad": 1.00,
+        "coste_unitario": 55.00,
+        "coste_total": 55.00
+      },
+      {
+        "partida": "03",
+        "concepto": "Transporte puerta doble 1,80×2,20 m a obra (p.p.)",
+        "unidad": "pa",
+        "cantidad": 1.00,
+        "coste_unitario": 55.00,
+        "coste_total": 55.00
+      },
+      {
+        "partida": "04",
+        "concepto": "Aluminio Cortizo COR-2200 Portales Puerta Peatonal SIMPLE 1,00×2,20 m Anodizado Negro Mate (Maderesa 2157/1 Pos. 3 · 1 ud × 662,74 €)",
+        "unidad": "pa",
+        "cantidad": 1.00,
+        "coste_unitario": 662.74,
+        "coste_total": 662.74
+      },
+      {
+        "partida": "04",
+        "concepto": "Cerrajería completa y Pestillo Eléctrico 12V (excluidos por Maderesa: cerradura embutida + bombín + manilla/tirador + cerradero eléctrico 12V AC/DC intemperie)",
+        "unidad": "kit",
+        "cantidad": 1.00,
+        "coste_unitario": 195.00,
+        "coste_total": 195.00
+      },
+      {
+        "partida": "04",
+        "concepto": "Tornillería inox A4, fijaciones marco a pilares y sellado polímero MS negro marino",
+        "unidad": "pa",
+        "cantidad": 1.00,
+        "coste_unitario": 40.00,
+        "coste_total": 40.00
+      },
+      {
+        "partida": "04",
+        "concepto": "Transporte puerta simple 1,00×2,20 m a obra (p.p.)",
+        "unidad": "pa",
+        "cantidad": 1.00,
+        "coste_unitario": 45.00,
+        "coste_total": 45.00
+      }
+    ],
+    "mano_obra": [
+      {
+        "partida": "01",
+        "concepto": "MO Taller — Corte y mecanizado 60 postes 40×40 (1,25 m), corte ~1.050 ml de lamas a módulos 1,20 m y montaje soportes lama",
+        "tipo": "Taller",
+        "horas": 36.00,
+        "tarifa_hora": 35.00,
+        "coste_total": 1260.00
+      },
+      {
+        "partida": "01",
+        "concepto": "MO Montaje Obra — Replanteo 70 ml, cajeado/embutido y aplomado 60 postes c/1,20 m, recibido y montaje ~58 paños de celosía",
+        "tipo": "Montaje",
+        "horas": 48.00,
+        "tarifa_hora": 40.00,
+        "coste_total": 1920.00
+      },
+      {
+        "partida": "02",
+        "concepto": "MO Taller — Corte ingleteado COR-2200, armado bastidor 3,80×2,20 m, encaje lamas verticales machihembradas y cajeado ruedas",
+        "tipo": "Taller",
+        "horas": 14.00,
+        "tarifa_hora": 35.00,
+        "coste_total": 490.00
+      },
+      {
+        "partida": "02",
+        "concepto": "MO Montaje Mecánico — Replanteo y fijación carril inox 8 ml, puente guía, perfil emboque, izado/colgado hoja y ajuste",
+        "tipo": "Montaje",
+        "horas": 12.00,
+        "tarifa_hora": 40.00,
+        "coste_total": 480.00
+      },
+      {
+        "partida": "02",
+        "concepto": "MO Automatismo — Fijación motor 24V, 4 m cremallera, fotocélulas, lámpara, conexión a acometida, programación 2 mandos y ensayo CE",
+        "tipo": "Montaje",
+        "horas": 6.00,
+        "tarifa_hora": 40.00,
+        "coste_total": 240.00
+      },
+      {
+        "partida": "03",
+        "concepto": "MO Taller — Fabricación marco doble 1,80×2,20 m y 2 hojas 0,90×2,20 m, lamas verticales, 6 bisagras, cajeado cerradura, fallebas y pestillo",
+        "tipo": "Taller",
+        "horas": 11.00,
+        "tarifa_hora": 35.00,
+        "coste_total": 385.00
+      },
+      {
+        "partida": "03",
+        "concepto": "MO Montaje Obra — Aplomado/fijación marco doble, colgado 2 hojas, casquillo suelo, conexión pestillo eléctrico 12V y sellado MS",
+        "tipo": "Montaje",
+        "horas": 8.00,
+        "tarifa_hora": 40.00,
+        "coste_total": 320.00
+      },
+      {
+        "partida": "04",
+        "concepto": "MO Taller — Fabricación marco 1,00×2,20 m y 1 hoja, lamas verticales, 3 bisagras, cajeado cerradura, manilla y pestillo eléctrico",
+        "tipo": "Taller",
+        "horas": 7.00,
+        "tarifa_hora": 35.00,
+        "coste_total": 245.00
+      },
+      {
+        "partida": "04",
+        "concepto": "MO Montaje Obra — Aplomado/fijación marco simple, colgado y regulación hoja, conexión pestillo eléctrico 12V y sellado MS",
+        "tipo": "Montaje",
+        "horas": 5.00,
+        "tarifa_hora": 40.00,
+        "coste_total": 200.00
+      }
+    ],
+    "totales_escandallo": {
+      "coste_materiales_logistica": 14977.27,
+      "horas_taller": 68.00,
+      "coste_mo_taller": 2380.00,
+      "horas_montaje": 79.00,
+      "coste_mo_montaje": 3160.00,
+      "horas_totales": 147.00,
+      "coste_mo_total": 5540.00,
+      "coste_directo_total": 20517.27,
+      "precio_venta_total": 30570.00,
+      "margen_bruto_euros": 10052.73,
+      "margen_bruto_porcentaje": 32.88
+    },
+    "alertas_tecnicas_y_riesgos": [
+      "DISCREPANCIA CRÍTICA 1 EN MADERESA (PARTIDAS 3 Y 4 — FALTA 1 HOJA PEATONAL): En Presupuesto 2157/1 Pos. 3, Maderesa únicamente presupuestó 2 uds de 1,00×2,20 m (1.325,48 € netos, con 6 bisagras y 12 escuadras totales para toda la obra). Sin embargo, el cliente solicita 1 puerta peatonal DOBLE de 1,80×2,20 m (2 hojas de ~0,90 m) + 1 puerta peatonal SIMPLE de 1,00×2,20 m (1 hoja) = 3 hojas peatonales en total (9 bisagras y 16 escuadras contando la corredera). En este escandallo ya se ha corregido el coste de aluminio (+572,26 € netos estimados), pero es imprescindible pedir oferta revisada a Maderesa antes de lanzar pedido.",
+      "DISCREPANCIA CRÍTICA 2 EN MADERESA (PARTIDA 2 — ANCHO CORREDERA 3,50 m vs 3,80 m): Maderesa cotizó Pos. 2 con ancho 3.500×2.200 mm (1.490,26 €) mientras el cliente solicita 3.800×2.200 mm (+30 cm = +8,6%). Se ha incluido provisión de +139,74 € netos en el escandallo (1.630 € aluminio) para absorber el mayor desarrollo y barras adicionales.",
+      "DISCREPANCIA CRÍTICA 3 EN MADERESA (PARTIDA 1 — POSTES CADA 1,20 m EMBUTIDOS): Para 70 ml con postes verticales cada 1,20 ml hacen falta ~59-60 postes; embutidos 20-25 cm en obra (1,25 m/poste) requieren ~75 ml de tubo 40×40 (12 barras de 6,50 m). Maderesa solo incluyó 8 barras = 52 ml y 44 tapones TR40X40NG (equivalente a paso ~1,60 m). Se ha provisionado un suplemento de +360,00 € en materiales para las 4 barras adicionales, tapones y soportes.",
+      "VALIDACIÓN TÉCNICA CON ALFONSO — SISTEMA DE LAMA EN CANCELAS (FOTO MODELO vs MADERESA): En la foto adjunta del cliente, tanto la corredera como las peatonales llevan LAMAS VERTICALES MACHIHEMBRADAS CIEGAS enrasadas en el marco perimetral (sistema natural de Cortizo Portales con lama apilable COR-2290). En cambio, Maderesa cotizó lama de celosía/ventilación 2747 sobrepuesta y advirtió expresamente en su correo: 'es un poco un invento eso de poner la lama de ventilación sobre las cancelas · hay que hablarlo con Alfonso · no sé cómo acoplar cerradura ni manetas con la lama'. Confirmar con Alfonso y Maderesa el cambio de las 3 puertas a lama vertical machihembrada COR-2290 (que además resuelve limpiamente cerraduras, manetas y estética 100% fiel a la foto) antes de cursar pedido.",
+      "EXCLUSIONES DE MADERESA YA CUBIERTAS EN ESTE ESCANDALLO: Maderesa excluyó guías, guiadores, ruedas, sistemas de cierre, cerraduras, manetas, motorización y pestillos eléctricos. Este presupuesto ya incorpora en su coste directo: carril y rodadura inox AISI 316 (460 €), kit motor 24V + cremallera + fotocélulas + lámpara + 2 mandos (575 €), cerrajería completa + fallebas + 2 pestillos eléctricos 12V (460 €) y toda la tornillería inox A4 y sellado marino.",
+      "ACABADO ANODIZADO NEGRO MATE vs LACADO NEGRO ANODIZADO: El cliente menciona 'lacado negro anodizado'. En aluminio son dos tratamientos distintos; Maderesa cotizó Anodizado Negro Mate (COR_A_Negro_M), ideal por resistencia marina y estética mate. Si el cliente prefiriera Lacado Negro Mate RAL 9005 Texturado Qualicoat Seaside, verificar precio equivalente con Maderesa (normalmente similar o ligeramente inferior).",
+      "OBRA CIVIL Y PREINSTALACIÓN ELÉCTRICA (EXCLUSIONES AL CLIENTE): Se presupuesta el embutido de postes en muro/soporte existente preparado y la conexión del motor corredera y los 2 pestillos eléctricos a acometidas/preinstalaciones eléctricas ya dejadas a pie de puertas por el electricista de la obra. Excluye obra civil de pilares, zapatas, solera del carril corredera y tendido eléctrico desde vivienda/cuadro general."
+    ],
+    "proveedores_a_confirmar": [
+      "Madereros Reunidos, S.A. (Juan Carlos Sintes Guardia · jcsguardia@maderesa.net): Solicitar Oferta 2.026/OFM/4.548 revisada con (1) Pos. 1 con 12 barras de tubo 40×40 (60 postes c/1,20 m embutidos), (2) Pos. 2 corregida a 3.800×2.200 mm, (3) Pos. 3 desglosada en 1 puerta doble 1.800×2.200 mm (2 hojas) + 1 simple 1.000×2.200 mm (1 hoja), y (4) confirmación con Alfonso de lama vertical machihembrada COR-2290 en las 3 puertas en lugar de lama 2747 sobrepuesta.",
+      "Proveedor automatismos y cerrajería exterior (Nice / Came / BFT / Erreka + Fermax/Dorcas 12V): Confirmar kit motor corredera 24V 500-600 kg con 4 m cremallera nylon/acero, fotocélulas, lámpara LED y 2 mandos + 2 cerraderos/pestillos eléctricos 12V AC/DC de intemperie.",
+      "Suministrador herraje inox AISI 316: Confirmar carril inferior inox 316 (8,00 ml), 2 ruedas embutidas inox 316 Ø80-90 mm y puente guía superior."
+    ]
+  },
+  "condiciones_cliente": {
+    "incluidos": [
+      "Visita técnica previa de replanteo y medición milimétrica definitiva en obra tras la aceptación del presupuesto.",
+      "Fabricación a medida en aluminio extrusionado serie CORTIZO en acabado Anodizado Negro Mate (apto para ambiente marino exterior de Menorca) de las 4 partidas descritas.",
+      "Partida 01: 70,00 ml de celosía de lamas diagonales (h = 1,00 m) con ~60 montantes verticales 40×40 mm dispuestos cada 1,20 ml embutidos/recibidos en obra existente.",
+      "Partida 02: Puerta corredera de 3,80 × 2,20 m con lamas verticales machihembradas, carril y rodadura en Acero Inoxidable AISI 316, y motorización 24V completa con 4 m de cremallera, fotocélulas de seguridad, lámpara LED y 2 mandos remotos.",
+      "Partidas 03 y 04: Puerta peatonal doble (1,80 × 2,20 m) y simple (1,00 × 2,20 m) con lamas verticales machihembradas, bisagras reforzadas, cerraduras con bombín y llaves, manillas/tiradores, fallebas en hoja pasiva y 2 pestillos/cerraderos eléctricos de 12V instalados.",
+      "Tornillería en acero inoxidable A4, sellados perimetrales con polímero MS marino, transporte a obra en Menorca, instalación completa, puesta en marcha y ensayos de funcionamiento."
+    ],
+    "no_incluidos": [
+      "Obra civil pesada: construcción o recrecido de muros de cerramiento, pilares de hormigón/obra para cancelas, zunchos o nivelación de solera de hormigón bajo el carril de la puerta corredera.",
+      "Acometida eléctrica general y tendido de cableado/tubo corrugado desde el cuadro de la vivienda o videoportero hasta el punto del motor de la corredera y los marcos de las 2 puertas peatonales (el cliente/electricista dejará la preinstalación eléctrica y señal de portero a pie de puerta).",
+      "Interfonos, videoporteros, pulsadores remotos adicionales o centralitas de control de accesos no descritos expresamente.",
+      "Desmontaje o retirada de vallados o puertas existentes salvo indicación y valoración adicional.",
+      "Licencias municipales, permisos de obra o tasas administrativas."
+    ]
+  }
+}
