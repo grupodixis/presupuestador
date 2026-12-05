@@ -1,0 +1,1283 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Estudio de Licitación Interno P-2026-0072 · Juzgados de Ciutadella</title>
+<style>
+  @page { size: A4; margin: 11mm 10mm 13mm 10mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; color: #0f172a; background: #e2e8f0; font-size: 9.2pt; line-height: 1.38; }
+  .sheet { max-width: 210mm; margin: 14px auto; background: #fff; padding: 14mm 12mm; box-shadow: 0 12px 32px rgba(15,23,42,.15); }
+  @media print {
+    body { background: #fff; }
+    .sheet { max-width: none; margin: 0; padding: 0; box-shadow: none; }
+    .page-break { page-break-before: always; break-before: page; }
+  }
+  .top-bar { display: flex; justify-content: space-between; align-items: center; border-top: 5px solid #0f172a; border-bottom: 2px solid #b45309; padding: 10px 0 12px; margin-bottom: 12px; }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .brand img { height: 38px; filter: brightness(0) saturate(100%); }
+  .brand-txt h1 { margin: 0; font-size: 13.5pt; color: #0f172a; letter-spacing: -.2px; }
+  .brand-txt p { margin: 2px 0 0; font-size: 8pt; color: #475569; }
+  .doc-meta { text-align: right; }
+  .conf-tag { display: inline-block; background: #991b1b; color: #fff; font-size: 7.5pt; font-weight: 700; padding: 2px 8px; border-radius: 3px; letter-spacing: .5px; margin-bottom: 4px; }
+  .doc-code { font-size: 11pt; font-weight: 800; color: #0f172a; }
+  .doc-date { font-size: 8pt; color: #64748b; }
+
+  .meta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 5px; padding: 9px 11px; margin-bottom: 12px; font-size: 8.2pt; }
+  .meta-grid div > strong:first-child { display: block; color: #64748b; font-size: 7pt; text-transform: uppercase; letter-spacing: .4px; }
+
+  .kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 12px; }
+  .kpi { border: 1px solid #cbd5e1; border-top: 3.5px solid #0f172a; border-radius: 5px; padding: 8px 10px; background: #fff; }
+  .kpi.gold { border-top-color: #b45309; background: #fffbeb; }
+  .kpi.green { border-top-color: #166534; background: #f0fdf4; }
+  .kpi.blue { border-top-color: #1e3a8a; background: #eff6ff; }
+  .kpi .lbl { font-size: 7pt; font-weight: 700; text-transform: uppercase; color: #475569; letter-spacing: .4px; }
+  .kpi .val { font-size: 13pt; font-weight: 800; color: #0f172a; margin: 3px 0 2px; }
+  .kpi .sub { font-size: 7.4pt; color: #475569; }
+
+  h2 { font-size: 10.8pt; color: #0f172a; border-left: 4px solid #b45309; padding: 3px 0 3px 8px; margin: 14px 0 7px; background: #f8fafc; page-break-after: avoid; break-after: avoid; }
+  h3 { font-size: 9.5pt; color: #1e3a8a; margin: 10px 0 5px; page-break-after: avoid; }
+  p { margin: 4px 0 6px; }
+
+  .callout { background: #fffbeb; border: 1px solid #fcd34d; border-left: 4px solid #b45309; padding: 8px 10px; border-radius: 4px; margin: 8px 0 10px; font-size: 8.5pt; break-inside: avoid; }
+  .callout.blue { background: #eff6ff; border-color: #bfdbfe; border-left-color: #1e3a8a; }
+  .callout.red { background: #fef2f2; border-color: #fecaca; border-left-color: #991b1b; }
+
+  table { width: 100%; border-collapse: collapse; margin: 6px 0 10px; font-size: 7.8pt; }
+  thead { display: table-header-group; }
+  tr { break-inside: avoid; page-break-inside: avoid; }
+  th { background: #0f172a; color: #fff; padding: 5px 5px; text-align: left; font-weight: 700; border: 1px solid #0f172a; font-size: 7.3pt; }
+  td { padding: 4.5px 5px; border: 1px solid #cbd5e1; vertical-align: top; }
+  tbody tr:nth-child(even) { background: #f8fafc; }
+  .r { text-align: right; white-space: nowrap; }
+  .c { text-align: center; }
+  .small { font-size: 7.3pt; line-height: 1.3; }
+  .muted { color: #64748b; font-size: 7pt; }
+  .pos { color: #166534; font-weight: 700; }
+  .neg { color: #b91c1c; font-weight: 700; }
+  .tot-row td { background: #fef3c7 !important; font-weight: 800; border-top: 1.5px solid #0f172a; border-bottom: 2px solid #0f172a; }
+  .highlight-row td { background: #dcfce7 !important; }
+  .pkg-row td { background: #1e3a8a !important; color: #fff; font-weight: 700; font-size: 8pt; padding: 5px 6px; }
+  .blk-row td { background: #e2e8f0 !important; color: #0f172a; font-weight: 700; font-size: 7.7pt; padding: 4px 6px; }
+
+  .item-title { font-weight: 600; color: #0f172a; }
+  .item-obs { font-size: 7pt; color: #475569; margin-top: 2px; line-height: 1.25; }
+
+  .badge { display: inline-block; padding: 1.5px 5px; border-radius: 3px; font-size: 6.7pt; font-weight: 700; letter-spacing: .2px; }
+  .b-crit { background: #fee2e2; color: #991b1b; border: 1px solid #fca5a5; }
+  .b-high { background: #fef3c7; color: #92400e; border: 1px solid #fcd34d; }
+  .b-med { background: #e0f2fe; color: #075985; border: 1px solid #7dd3fc; }
+  .b-low { background: #dcfce7; color: #166534; border: 1px solid #86efac; }
+  .b-prop { background: #0f172a; color: #fff; }
+  .b-sub { background: #e2e8f0; color: #334155; }
+
+  .chart-box { border: 1px solid #cbd5e1; border-radius: 5px; padding: 6px; margin: 8px 0 10px; background: #fff; break-inside: avoid; }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; break-inside: avoid; }
+  .box { border: 1px solid #cbd5e1; border-radius: 5px; padding: 8px 10px; background: #f8fafc; font-size: 8.1pt; }
+  .box h4 { margin: 0 0 5px; color: #0f172a; font-size: 8.8pt; border-bottom: 1px solid #cbd5e1; padding-bottom: 3px; }
+  ul, ol { margin: 4px 0 6px; padding-left: 16px; }
+  li { margin-bottom: 3px; }
+
+  .finding-card { border: 1px solid #cbd5e1; border-radius: 5px; padding: 7px 9px; margin-bottom: 7px; background: #fff; break-inside: avoid; font-size: 8pt; }
+  .finding-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 2px; color: #0f172a; }
+  .finding-ref { font-size: 7.2pt; color: #64748b; margin-bottom: 4px; font-style: italic; }
+  .finding-foot { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; background: #f8fafc; padding: 5px 7px; border-radius: 3px; margin-top: 5px; font-size: 7.5pt; }
+
+  footer { margin-top: 14px; border-top: 1px solid #cbd5e1; padding-top: 6px; font-size: 7.3pt; color: #64748b; display: flex; justify-content: space-between; }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <div class="top-bar">
+    <div class="brand">
+      <img src="logo-ham.svg" alt="HAM Menorca">
+      <div class="brand-txt">
+        <h1>ESTUDIO INTEGRAL DE LICITACIÓN · INTERNO</h1>
+        <p>Dixis Recursos y Soluciones S.L. · HAM Estructuras Metálicas (HAM Menorca) · CIF B57825432</p>
+        <p>Av. Circunval·lació, 11 · Polígono Industrial de Sant Lluís (07710 Sant Lluís) · www.hamenorca.com</p>
+      </div>
+    </div>
+    <div class="doc-meta">
+      <div class="conf-tag">CONFIDENCIAL · USO INTERNO DIRECCIÓN</div>
+      <div class="doc-code">P-2026-0072</div>
+      <div class="doc-date">Emitido: 5 de diciembre de 2026 · Ref: EST-LIC-2026-1205-NEJ-CIUTADELLA-INTEGRAL</div>
+    </div>
+  </div>
+
+  <div class="meta-grid">
+    <div><strong>Obra y Expediente</strong>Construcción de Nuevo Edificio de Juzgados en Ciutadella de Menorca (NEJ)<br>EXPTE AOB/2026/135 · Carrer d'Orient S/N, Ciutadella</div>
+    <div><strong>Promotor y Proyectista</strong>Ministerio de la Presidencia, Justicia y R. Cortes (SGOP)<br>Arq.: E. Bardají y Asociados, S.L. (D. Enrique Bardají Álvarez · Col. COAM 4.417)</div>
+    <div><strong>Magnitud de la Licitación</strong>PEM Obra: 14.497.100,08 € · PBL: 20.874.374,40 €<br>Plazo: 30 meses · Revisión: Fórmula 821</div>
+    <div><strong>Alcance Estudiado</strong>Paquete 1 Carpintería Metálica (29 part.) + Paquete 2 Estructura + Intumescente (3 part.) · <strong>32 partidas</strong></div>
+    <div><strong>Modalidad de Ejecución</strong>Suministro, flete marítimo Barcelona→Menorca, fabricación Sant Lluís y montaje completo en Ciutadella</div>
+    <div><strong>Exposición Ambiental y Base PEM</strong>Proyecto: <strong>XS1</strong> (marino) → HAM <strong>C4/C5-M</strong><br>PEM redactado con Base Madrid (Área 2)</div>
+  </div>
+
+  <div class="kpi-grid">
+    <div class="kpi">
+      <div class="lbl">PEM Proyecto Combinado</div>
+      <div class="val">565.089,50 €</div>
+      <div class="sub">3,90% del PEM total obra · 32 partidas</div>
+    </div>
+    <div class="kpi blue">
+      <div class="lbl">Coste Directo Real Menorca</div>
+      <div class="val">396.512,68 €</div>
+      <div class="sub">Mat/Subc 262.557,45 € · Log 24.016,21 € · MO 109.939,01 €</div>
+    </div>
+    <div class="kpi gold">
+      <div class="lbl">Oferta Recomendada HAM</div>
+      <div class="val">562.632,03 €</div>
+      <div class="sub"><strong>-0,4% vs PEM</strong> · Con IVA: 680.784,76 €</div>
+    </div>
+    <div class="kpi green">
+      <div class="lbl">Margen Bruto Objetivo</div>
+      <div class="val">166.119,35 €</div>
+      <div class="sub"><strong>29,5% s/venta</strong> (Propio 32,1% · Subc 27,8%)</div>
+    </div>
+  </div>
+
+  <div class="callout">
+    <strong>Dictamen Ejecutivo de Viabilidad (Estrategia de Compensación):</strong> El paquete combinado es <strong>altamente atractivo y viable</strong> en modalidad lote conjunto. Aunque el PEM presenta <strong>trampas severas por errores de descompuesto de Madrid</strong> (Vallado corten 6 mm +211%, Portis EI-120 +158%, Cancelas +102%, Intumescente +83%, Puertas cortafuegos +29%), estas quedan <strong>íntegramente compensadas</strong> por la holgura positiva de Mamparas Stylewall (<strong>-85.505 € vs PEM</strong>), Barandillas vidrio 10.06 (<strong>-14.836 €</strong>), Barras antipánico (<strong>-7.913 €</strong>) y Estructura tubular 05.01 (<strong>-4.913 €</strong>). El resultado permite ofertar un <strong>-0,4% por debajo del PEM manteniendo un 29,5% de margen bruto (+166.119 €)</strong>. <u>Regla de oro:</u> si la constructora trocea los bloques, <strong>jamás ofertar Bloque F (Vallado/Cancelas) ni Bloque C (Celdas/Portis) a precios PEM</strong>.
+  </div>
+
+  <h2>1. Resumen Económico por Paquete, Bloque y Naturaleza (Propio vs Subcontrata)</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Paquete</th>
+        <th>Bloque Funcional</th>
+        <th class="c">Part.</th>
+        <th class="r">PEM Proyecto</th>
+        <th class="r">Coste Menorca</th>
+        <th class="r">Oferta HAM</th>
+        <th class="r">Margen €</th>
+        <th class="r">Margen %</th>
+        <th class="r">vs PEM</th>
+      </tr>
+    </thead>
+    <tbody>
+      
+        <tr>
+          <td><strong>PAQUETE 1</strong></td>
+          <td>Bloque A · Lucernario de aluminio RPT y mamparas acústicas de oficina</td>
+          <td class="c">2</td>
+          <td class="r">294.806,50 €</td>
+          <td class="r">158.344,00 €</td>
+          <td class="r"><strong>217.591,50 €</strong></td>
+          <td class="r">59.247,50 €</td>
+          <td class="r">27,2%</td>
+          <td class="r pos">-26,2%</td>
+        </tr>
+        <tr>
+          <td><strong>PAQUETE 1</strong></td>
+          <td>Bloque B · Puertas metálicas cortafuegos abatibles homologadas (67 ud)</td>
+          <td class="c">7</td>
+          <td class="r">47.013,39 €</td>
+          <td class="r">44.840,00 €</td>
+          <td class="r"><strong>60.795,00 €</strong></td>
+          <td class="r">15.955,00 €</td>
+          <td class="r">26,2%</td>
+          <td class="r neg">+29,3%</td>
+        </tr>
+        <tr>
+          <td><strong>PAQUETE 1</strong></td>
+          <td>Bloque C · Puertas especiales de seguridad (celdas) y cierres motorizados (10 ud)</td>
+          <td class="c">5</td>
+          <td class="r">22.219,98 €</td>
+          <td class="r">26.700,00 €</td>
+          <td class="r"><strong>37.810,00 €</strong></td>
+          <td class="r">11.110,00 €</td>
+          <td class="r">29,4%</td>
+          <td class="r neg">+70,2%</td>
+        </tr>
+        <tr>
+          <td><strong>PAQUETE 1</strong></td>
+          <td>Bloque D · Herrajes de evacuación, cierre y retención electromagnética</td>
+          <td class="c">5</td>
+          <td class="r">34.252,79 €</td>
+          <td class="r">18.713,00 €</td>
+          <td class="r"><strong>29.313,00 €</strong></td>
+          <td class="r">10.600,00 €</td>
+          <td class="r">36,2%</td>
+          <td class="r pos">-14,4%</td>
+        </tr>
+        <tr>
+          <td><strong>PAQUETE 1</strong></td>
+          <td>Bloque E · Cerrajería del edificio, barandillas y pasamanos (CAP_10)</td>
+          <td class="c">6</td>
+          <td class="r">90.754,32 €</td>
+          <td class="r">49.839,80 €</td>
+          <td class="r"><strong>74.901,50 €</strong></td>
+          <td class="r">25.061,70 €</td>
+          <td class="r">33,5%</td>
+          <td class="r pos">-17,5%</td>
+        </tr>
+        <tr>
+          <td><strong>PAQUETE 1</strong></td>
+          <td>Bloque F · Vallado perimetral y cancelas automáticas efecto corten (CAP_26)</td>
+          <td class="c">4</td>
+          <td class="r">38.371,41 €</td>
+          <td class="r">71.982,80 €</td>
+          <td class="r"><strong>105.052,28 €</strong></td>
+          <td class="r">33.069,48 €</td>
+          <td class="r">31,5%</td>
+          <td class="r neg">+173,8%</td>
+        </tr>
+        <tr>
+          <td><strong>PAQUETE 2</strong></td>
+          <td>Bloque A · Estructura metálica fabricada y montada (CAP_05 · 5.791,54 kg)</td>
+          <td class="c">2</td>
+          <td class="r">32.870,82 €</td>
+          <td class="r">19.775,98 €</td>
+          <td class="r"><strong>28.395,00 €</strong></td>
+          <td class="r">8.619,02 €</td>
+          <td class="r">30,4%</td>
+          <td class="r pos">-13,6%</td>
+        </tr>
+        <tr>
+          <td><strong>PAQUETE 2</strong></td>
+          <td>Bloque B · Opción de protección pasiva contra incendios (CAP_13)</td>
+          <td class="c">1</td>
+          <td class="r">4.800,29 €</td>
+          <td class="r">6.317,10 €</td>
+          <td class="r"><strong>8.773,75 €</strong></td>
+          <td class="r">2.456,65 €</td>
+          <td class="r">28,0%</td>
+          <td class="r neg">+82,8%</td>
+        </tr>
+      <tr class="tot-row">
+        <td colspan="2">TOTAL PAQUETE 1 (Carpintería Metálica y Cerrajería)</td>
+        <td class="c">29</td>
+        <td class="r">527.418,39 €</td>
+        <td class="r">370.419,60 €</td>
+        <td class="r">525.463,28 €</td>
+        <td class="r">155.043,68 €</td>
+        <td class="r">29,5%</td>
+        <td class="r pos">-0,4%</td>
+      </tr>
+      <tr class="tot-row">
+        <td colspan="2">TOTAL PAQUETE 2 (Estructura Metálica + Intumescente)</td>
+        <td class="c">3</td>
+        <td class="r">37.671,11 €</td>
+        <td class="r">26.093,08 €</td>
+        <td class="r">37.168,75 €</td>
+        <td class="r">11.075,67 €</td>
+        <td class="r">29,8%</td>
+        <td class="r pos">-1,3%</td>
+      </tr>
+      <tr class="tot-row">
+        <td colspan="2">GRAN TOTAL COMBINADO (BASE IMPONIBLE SIN IVA)</td>
+        <td class="c">32</td>
+        <td class="r">565.089,50 €</td>
+        <td class="r">396.512,68 €</td>
+        <td class="r">562.632,03 €</td>
+        <td class="r">166.119,35 €</td>
+        <td class="r">29,5%</td>
+        <td class="r pos">-0,4%</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="chart-box">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 356" style="width:100%;height:auto;font-family:Segoe UI,Arial,sans-serif;">
+<rect x="0" y="0" width="790" height="356" fill="#ffffff" rx="6"/>
+<rect x="195" y="8" width="11" height="9" fill="#94a3b8" rx="2"/><text x="210" y="16" font-size="10" fill="#334155">PEM Proyecto</text>
+<rect x="300" y="8" width="11" height="9" fill="#1e3a8a" rx="2"/><text x="315" y="16" font-size="10" fill="#334155">Coste Real Menorca</text>
+<rect x="430" y="8" width="11" height="9" fill="#b45309" rx="2"/><text x="445" y="16" font-size="10" fill="#334155">Oferta Recomendada HAM</text>
+<line x1="195.0" y1="30" x2="195.0" y2="342" stroke="#e2e8f0" stroke-width="1"/>
+<text x="195.0" y="353" font-size="8.5" fill="#64748b" text-anchor="middle">0k €</text>
+<line x1="320.0" y1="30" x2="320.0" y2="342" stroke="#e2e8f0" stroke-width="1"/>
+<text x="320.0" y="353" font-size="8.5" fill="#64748b" text-anchor="middle">74k €</text>
+<line x1="445.0" y1="30" x2="445.0" y2="342" stroke="#e2e8f0" stroke-width="1"/>
+<text x="445.0" y="353" font-size="8.5" fill="#64748b" text-anchor="middle">147k €</text>
+<line x1="570.0" y1="30" x2="570.0" y2="342" stroke="#e2e8f0" stroke-width="1"/>
+<text x="570.0" y="353" font-size="8.5" fill="#64748b" text-anchor="middle">221k €</text>
+<line x1="695.0" y1="30" x2="695.0" y2="342" stroke="#e2e8f0" stroke-width="1"/>
+<text x="695.0" y="353" font-size="8.5" fill="#64748b" text-anchor="middle">295k €</text>
+<text x="187" y="53" font-size="9.5" font-weight="600" fill="#0f172a" text-anchor="end">P1 · Bloque A (Lucernario + Mamparas)</text>
+<rect x="195" y="37" width="500.0" height="8" fill="#94a3b8" rx="1.5"/>
+<rect x="195" y="47" width="268.6" height="8" fill="#1e3a8a" rx="1.5"/>
+<rect x="195" y="57" width="369.0" height="8" fill="#b45309" rx="1.5"/>
+<text x="701.0" y="53" font-size="9" font-weight="700" fill="#166534">217.591,50 € (-26,2%)</text>
+<text x="187" y="91" font-size="9.5" font-weight="600" fill="#0f172a" text-anchor="end">P1 · Bloque B (Cortafuegos 67 ud)</text>
+<rect x="195" y="75" width="79.7" height="8" fill="#94a3b8" rx="1.5"/>
+<rect x="195" y="85" width="76.0" height="8" fill="#1e3a8a" rx="1.5"/>
+<rect x="195" y="95" width="103.1" height="8" fill="#b45309" rx="1.5"/>
+<text x="304.1" y="91" font-size="9" font-weight="700" fill="#b91c1c">60.795 € (+29,3%)</text>
+<text x="187" y="129" font-size="9.5" font-weight="600" fill="#0f172a" text-anchor="end">P1 · Bloque C (Celdas + Portis/Secc.)</text>
+<rect x="195" y="113" width="37.7" height="8" fill="#94a3b8" rx="1.5"/>
+<rect x="195" y="123" width="45.3" height="8" fill="#1e3a8a" rx="1.5"/>
+<rect x="195" y="133" width="64.1" height="8" fill="#b45309" rx="1.5"/>
+<text x="265.1" y="129" font-size="9" font-weight="700" fill="#b91c1c">37.810 € (+70,2%)</text>
+<text x="187" y="167" font-size="9.5" font-weight="600" fill="#0f172a" text-anchor="end">P1 · Bloque D (Herrajes EN 1125/55)</text>
+<rect x="195" y="151" width="58.1" height="8" fill="#94a3b8" rx="1.5"/>
+<rect x="195" y="161" width="31.7" height="8" fill="#1e3a8a" rx="1.5"/>
+<rect x="195" y="171" width="49.7" height="8" fill="#b45309" rx="1.5"/>
+<text x="259.1" y="167" font-size="9" font-weight="700" fill="#166534">29.313 € (-14,4%)</text>
+<text x="187" y="205" font-size="9.5" font-weight="600" fill="#0f172a" text-anchor="end">P1 · Bloque E (Cerrajería + Vidrio)</text>
+<rect x="195" y="189" width="153.9" height="8" fill="#94a3b8" rx="1.5"/>
+<rect x="195" y="199" width="84.5" height="8" fill="#1e3a8a" rx="1.5"/>
+<rect x="195" y="209" width="127.0" height="8" fill="#b45309" rx="1.5"/>
+<text x="354.9" y="205" font-size="9" font-weight="700" fill="#166534">74.901,50 € (-17,5%)</text>
+<text x="187" y="243" font-size="9.5" font-weight="600" fill="#0f172a" text-anchor="end">P1 · Bloque F (Vallado 6mm + Cancelas)</text>
+<rect x="195" y="227" width="65.1" height="8" fill="#94a3b8" rx="1.5"/>
+<rect x="195" y="237" width="122.1" height="8" fill="#1e3a8a" rx="1.5"/>
+<rect x="195" y="247" width="178.2" height="8" fill="#b45309" rx="1.5"/>
+<text x="379.2" y="243" font-size="9" font-weight="700" fill="#b91c1c">105.052,28 € (+173,8%)</text>
+<text x="187" y="281" font-size="9.5" font-weight="600" fill="#0f172a" text-anchor="end">P2 · Bloque A (Estructura 5.792 kg)</text>
+<rect x="195" y="265" width="55.7" height="8" fill="#94a3b8" rx="1.5"/>
+<rect x="195" y="275" width="33.5" height="8" fill="#1e3a8a" rx="1.5"/>
+<rect x="195" y="285" width="48.2" height="8" fill="#b45309" rx="1.5"/>
+<text x="256.7" y="281" font-size="9" font-weight="700" fill="#166534">28.395 € (-13,6%)</text>
+<text x="187" y="319" font-size="9.5" font-weight="600" fill="#0f172a" text-anchor="end">P2 · Bloque B (Intumescente REI-90)</text>
+<rect x="195" y="303" width="8.1" height="8" fill="#94a3b8" rx="1.5"/>
+<rect x="195" y="313" width="10.7" height="8" fill="#1e3a8a" rx="1.5"/>
+<rect x="195" y="323" width="14.9" height="8" fill="#b45309" rx="1.5"/>
+<text x="215.9" y="319" font-size="9" font-weight="700" fill="#b91c1c">8.773,75 € (+82,8%)</text>
+</svg>
+  </div>
+
+  <div class="two-col">
+    <div class="box">
+      <h4>Fabricación Propia HAM vs Subcontratas</h4>
+      <table>
+        <thead><tr><th>Origen</th><th class="c">Part.</th><th class="r">Coste</th><th class="r">Oferta HAM</th><th class="r">Margen</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Propio Taller Sant Lluís</strong></td><td class="c">15</td><td class="r">150.998,58 €</td><td class="r"><strong>222.508,78 €</strong></td><td class="r pos">32,1%</td></tr>
+          <tr><td><strong>Subcontratas / Compras</strong></td><td class="c">17</td><td class="r">245.514,10 €</td><td class="r"><strong>340.123,25 €</strong></td><td class="r">27,8%</td></tr>
+        </tbody>
+      </table>
+      <p class="small"><strong>Coherencia P-2026-0066:</strong> Las 15 partidas de fabricación propia (222.508,78 €) + Tramex 07.02.09 (2.681,60 €) + Albardillas 08.03.03 (4.054,05 €) cuadran <strong>al céntimo</strong> con los <strong>229.244,43 €</strong> ofertados previamente a Grupo Ortiz.</p>
+    </div>
+    <div class="box">
+      <h4>Logística Insular Menorca y Criterios XS1 / C5-M</h4>
+      <ul>
+        <li><strong>Flete marítimo Barcelona → Menorca:</strong> 0,20 €/kg o volumétrico (m³×250). Impacto directo calculado en <strong>24.016,21 €</strong> (~5,4% del coste directo) entre fletes marítimos y portes Sant Lluís ↔ Ciutadella (45 km).</li>
+        <li><strong>Ambiente marino XS1 (Memoria p. 106):</strong> Exige Qualicoat Seaside en Technal, tornillería A4 en exterior, sustitución obligatoria del minio de plomo (REACH) por epoxi-zinc 2C + poliuretano C4/C5-M (<strong>nunca horno en taller HAM</strong>).</li>
+        <li><strong>Sellado antihumedad intumescente:</strong> Imprescindible esmalte PU protector sobre pintura intumescente al agua (13.08) para evitar degradación por humedad salina.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>2. Escenarios Comerciales para Decisión de Dirección</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Escenario</th>
+        <th class="r">Coste Base</th>
+        <th class="r">Oferta Sin IVA</th>
+        <th class="r">Total Con IVA</th>
+        <th class="r">Margen €</th>
+        <th class="r">Margen %</th>
+        <th class="r">vs PEM</th>
+        <th>Criterio de Aplicación</th>
+      </tr>
+    </thead>
+    <tbody>
+      
+        <tr>
+          <td><strong>Escenario 1 · Competitivo (Baja Licitación)</strong></td>
+          <td class="r">396.512,68 €</td>
+          <td class="r"><strong>515.000,00 €</strong></td>
+          <td class="r">623.150,00 €</td>
+          <td class="r">118.487,32 €</td>
+          <td class="r"><strong>23,0%</strong></td>
+          <td class="r pos">-8,9%</td>
+          <td class="small">Solo aplicable si se adjudican AMBOS paquetes completos en lote único (capturando holgura de 09.03.03 y 10.06) y previa recepción de ofertas vinculantes en firme de Stylewall, fabricante de puertas cortafuegos y Portis EI-120.</td>
+        </tr>
+        <tr class="highlight-row">
+          <td><strong>Escenario 2 · Recomendado HAM (Oferta Base Equilibrada)</strong></td>
+          <td class="r">396.512,68 €</td>
+          <td class="r"><strong>562.632,03 €</strong></td>
+          <td class="r">680.784,76 €</td>
+          <td class="r">166.119,35 €</td>
+          <td class="r"><strong>29,5%</strong></td>
+          <td class="r pos">-0,4%</td>
+          <td class="small">OPCIÓN RECOMENDADA: Presenta un importe global por debajo del PEM (-0,43%), conserva íntegra la rentabilidad HAM en fabricación propia (32,1%) y remunera el riesgo/logística insular de subcontratas (27,8%). 100% coherente con P-2026-0066.</td>
+        </tr>
+        <tr>
+          <td><strong>Escenario 3 · Conservador / Blindado (30 Meses Sin Revisión)</strong></td>
+          <td class="r">422.286,00 €</td>
+          <td class="r"><strong>602.016,27 €</strong></td>
+          <td class="r">728.439,69 €</td>
+          <td class="r">179.730,27 €</td>
+          <td class="r"><strong>29,9%</strong></td>
+          <td class="r neg">+6,5%</td>
+          <td class="small">Aplicar si la constructora exige precio cerrado invariable durante los 30 meses de obra (sin trasladar la Fórmula 821) o rechaza resolver las aclaraciones RFI antes de contratar.</td>
+        </tr>
+    </tbody>
+  </table>
+
+  <div class="page-break"></div>
+  <h2>3. Escandallo Técnico-Económico Completo (32 Partidas)</h2>
+  <p class="small">Tarifas internas HAM Menorca: Oficial montaje 45 €/h · Ayudante montaje 35 €/h · Oficial taller 35-40 €/h · Ingeniería 55 €/h · Flete marítimo BCN→Menorca 0,20 €/kg. En cada celda económica figura arriba el <strong>precio unitario</strong> y debajo el <strong>importe total</strong>.</p>
+  <table>
+    <thead>
+      <tr>
+        <th class="c" style="width:6%;">Cód.</th>
+        <th style="width:34%;">Partida y Observación Forense</th>
+        <th class="c" style="width:8%;">Origen</th>
+        <th class="r" style="width:7%;">Med.</th>
+        <th class="r" style="width:9%;">PEM U./Imp.</th>
+        <th class="r" style="width:9%;">Coste U./Imp.</th>
+        <th class="r" style="width:9%;">Venta U./Imp.</th>
+        <th class="r" style="width:7%;">Margen €</th>
+        <th class="r" style="width:4%;">%</th>
+        <th class="r" style="width:4%;">vsPEM</th>
+        <th class="c" style="width:5%;">Riesgo</th>
+      </tr>
+    </thead>
+    <tbody>
+      
+        <tr class="pkg-row">
+          <td colspan="11">PAQUETE 1 · CARPINTERÍA METÁLICA, PUERTAS ESPECIALES, HERRAJES, CERRAJERÍA Y VALLADO (29 partidas · PEM 527.418,39 € → Oferta HAM 525.463,28 € · Margen 29,5%)</td>
+        </tr>
+            <tr class="blk-row">
+              <td colspan="11">Bloque A · Lucernario de aluminio RPT y mamparas acústicas de oficina</td>
+            </tr>
+                <tr>
+                  <td class="c"><strong>09.02.01</strong></td>
+                  <td>
+                    <div class="item-title">Ventana fija de aluminio lacado RPT Qualicoat Seaside tipo TECHNAL UNICITY (Hydro CIRCAL 75R), marco 65 mm, sin acristalamiento (en C09.04)</div>
+                    <div class="item-obs">ALERTA UNIDAD u¹: E.4 descompone 1,00 m²/ud (91,50 m² reales en 3 conjuntos VE.7 de 7 paños). Acristalamiento Guardian SN 70S 6/16/6 va aparte en C09.04. Confirmar oferta aluminista Technal con certificación CIRCAL 75R y Seaside.</div>
+                  </td>
+                  <td class="c"><span class="badge b-sub">SUBCONTRATA</span></td>
+                  <td class="r">91,50<br><span class="muted">m² (u¹)</span></td>
+                  <td class="r">334,40 €<br><span class="muted">30.597,60 €</span></td>
+                  <td class="r">320,00 €<br><span class="muted">29.280,00 €</span></td>
+                  <td class="r"><strong>425,00 €</strong><br><span class="muted">38.887,50 €</span></td>
+                  <td class="r">9.607,50 €</td>
+                  <td class="r"><strong>24,7%</strong></td>
+                  <td class="r neg">+27,1%</td>
+                  <td class="c"><span class="badge b-high">ALTO</span></td>
+                </tr>
+                <tr>
+                  <td class="c"><strong>09.03.03</strong></td>
+                  <td>
+                    <div class="item-title">Mampara divisoria acústica de oficina 100 mm con perfilería aluminio lacado y doble panel melamina 19 mm blanco (STYLESMART / STYLEWALL)</div>
+                    <div class="item-obs">PALANCA #1 DEL ESTUDIO (46,8% del PEM total): E.4 contiene restos de carpintería de madera/roble inflando PEM a 532,25 €/m². Oferta HAM a 360 €/m² genera -85.504,90 € de holgura vs PEM. Imprescindible RFQ vinculante Stylewall/Dynamobel confirmando índice Rw dB.</div>
+                  </td>
+                  <td class="c"><span class="badge b-sub">SUBCONTRATA</span></td>
+                  <td class="r">496,40<br><span class="muted">m²</span></td>
+                  <td class="r">532,25 €<br><span class="muted">264.208,90 €</span></td>
+                  <td class="r">260,00 €<br><span class="muted">129.064,00 €</span></td>
+                  <td class="r"><strong>360,00 €</strong><br><span class="muted">178.704,00 €</span></td>
+                  <td class="r">49.640,00 €</td>
+                  <td class="r"><strong>27,8%</strong></td>
+                  <td class="r pos">-32,4%</td>
+                  <td class="c"><span class="badge b-high">ALTO</span></td>
+                </tr>
+            <tr class="blk-row">
+              <td colspan="11">Bloque B · Puertas metálicas cortafuegos abatibles homologadas (67 ud)</td>
+            </tr>
+                <tr>
+                  <td class="c"><strong>09.02.02</strong></td>
+                  <td>
+                    <div class="item-title">Puerta metálica cortafuegos 1 hoja 800×2100 mm EI2-30-C5 con chapado madera 1 cara homologado (incl. recibido)</div>
+                    <div class="item-obs">CRÍTICO: Exige certificado EI2-30-C5 que incluya el chapado de madera a 1 cara (suministro integral de fábrica, nunca chapar en obra). E.4 asigna solo 15 min MO (14,61 €) y A-MC01 cuenta 48 ud vs 47 ud en E.5.</div>
+                  </td>
+                  <td class="c"><span class="badge b-sub">SUBCONTRATA</span></td>
+                  <td class="r">47,00<br><span class="muted">u</span></td>
+                  <td class="r">749,16 €<br><span class="muted">35.210,52 €</span></td>
+                  <td class="r">700,00 €<br><span class="muted">32.900,00 €</span></td>
+                  <td class="r"><strong>945,00 €</strong><br><span class="muted">44.415,00 €</span></td>
+                  <td class="r">11.515,00 €</td>
+                  <td class="r"><strong>25,9%</strong></td>
+                  <td class="r neg">+26,1%</td>
+                  <td class="c"><span class="badge b-high">ALTO</span></td>
+                </tr>
+                <tr>
+                  <td class="c"><strong>09.02.03</strong></td>
+                  <td>
+                    <div class="item-title">Puerta metálica cortafuegos 1 hoja 800×2100 mm EI2-30-C5 lacada epoxi al horno (incl. recibido)</div>
+                    <div class="item-obs">E.4 solo contempla 0,25 h oficial + 0,25 h ayudante (14,61 €) sin flete Menorca ni recibido real. Precio corregido a realidad de obra en Ciutadella.</div>
+                  </td>
+                  <td class="c"><span class="badge b-sub">SUBCONTRATA</span></td>
+                  <td class="r">6,00<br><span class="muted">u</span></td>
+                  <td class="r">422,88 €<br><span class="muted">2.537,28 €</span></td>
+                  <td class="r">410,00 €<br><span class="muted">2.460,00 €</span></td>
+                  <td class="r"><strong>570,00 €</strong><br><span class="muted">3.420,00 €</span></td>
+                  <td class="r">960,00 €</td>
+                  <td class="r"><strong>28,1%</strong></td>
+                  <td class="r neg">+34,8%</td>
+                  <td class="c"><span class="badge b-med">MEDIO</span></td>
+                </tr>
+                <tr>
+                  <td class="c"><strong>09.02.04</strong></td>
+                  <td>
+                    <div class="item-title">Puerta metálica cortafuegos 1 hoja 800×2100 mm EI2-45-C5 con chapado madera 1 cara homologado (incl. recibido)</div>
+                    <div class="item-obs">Mismo requisito crítico de homologación EI2-45-C5 con chapado madera de fábrica (suele suministrarse en EI2-60-C5 homologada por disponibilidad de ensayo). Confirmar con fabricante.</div>
+                  </td>
+                  <td class="c"><span class="badge b-sub">SUBCONTRATA</span></td>
+                  <td class="r">2,00<br><span class="muted">u</span></td>
+                  <td class="r">758,20 €<br><span class="muted">1.516,40 €</span></td>
+                  <td class="r">745,00 €<br><span class="muted">1.490,00 €</span></td>
+                  <td class="r"><strong>1.005,00 €</strong><br><span class="muted">2.010,00 €</span></td>
+                  <td class="r">520,00 €</td>
+                  <td class="r"><strong>25,9%</strong></td>
+                  <td class="r neg">+32,6%</td>
+                  <td class="c"><span class="badge b-high">ALTO</span></td>
+                </tr>
+                <tr>
+                  <td class="c"><strong>09.02.05</strong></td>
+                  <td>
+                    <div class="item-title">Puerta metálica cortafuegos 1 hoja 800×2100 mm EI2-60-C5 lana de roca 55 mm RAL 9002/9010 (sin recibido)</div>
+                    <div class="item-obs">DISCREPANCIA E.4 vs E.5 vs A-MC01: Texto E.5 pide RAL blanco sin madera, pero E.4 incluye tablero Pino Oregón (313,65 €) y A-MC01 exige madera en las 4 ud PI.5. Coste ponderado cubre las 4 ud chapadas + 4 ud estándar.</div>
+                  </td>
+                  <td class="c"><span class="badge b-sub">SUBCONTRATA</span></td>
+                  <td class="r">8,00<br><span class="muted">u</span></td>
+                  <td class="r">649,94 €<br><span class="muted">5.199,52 €</span></td>
+                  <td class="r">540,00 €<br><span class="muted">4.320,00 €</span></td>
+                  <td class="r"><strong>740,00 €</strong><br><span class="muted">5.920,00 €</span></td>
+                  <td class="r">1.600,00 €</td>
+                  <td class="r"><strong>27,0%</strong></td>
+                  <td class="r neg">+13,9%</td>
+                  <td class="c"><span class="badge b-med">MEDIO</span></td>
+                </tr>
+                <tr>
+                  <td class="c"><strong>09.02.10</strong></td>
+                  <td>
+                    <div class="item-title">Puerta metálica cortafuegos 1 hoja 800×2100 mm doble sentido apertura tipo Andreu Turia EI2-60-C5</div>
+                    <div class="item-obs">Puerta de doble apertura + marco especial C7DS en exterior (XS1). PEM infravalorado (solo 14,61 € MO y sin protección exterior Menorca).</div>
+                  </td>
+                  <td class="c"><span class="badge b-sub">SUBCONTRATA</span></td>
+                  <td class="r">1,00<br><span class="muted">u</span></td>
+                  <td class="r">444,60 €<br><span class="muted">444,60 €</span></td>
+                  <td class="r">685,00 €<br><span class="muted">685,00 €</span></td>
+                  <td class="r"><strong>940,00 €</strong><br><span class="muted">940,00 €</span></td>
+                  <td class="r">255,00 €</td>
+                  <td class="r"><strong>27,1%</strong></td>
+                  <td class="r neg">+111,4%</td>
+                  <td class="c"><span class="badge b-med">MEDIO</span></td>
+                </tr>
+                <tr>
+                  <td class="c"><strong>09.02.11</strong></td>
+                  <td>
+                    <div class="item-title">Puerta metálica cortafuegos 1 hoja 800×2030 mm doble sentido apertura tipo Andreu Turia EI2-60-C5 (ALERTA título 1500×2800)</div>
+                    <div class="item-obs">ERROR GRAVE DE PROYECTO: El epígrafe de E.5/E.4 dice 1500×2800 mm mientras el texto y plano A-MC01 (PE.8) indican 800×2030 mm, y el PEM es solo 323,65 €. Oferta condicionada a 800×2030 mm (si fuera 1500×2800 pasaría a >2.600 €/ud).</div>
+                  </td>
+                  <td class="c"><span class="badge b-sub">SUBCONTRATA</span></td>
+                  <td class="r">2,00<br><span class="muted">u</span></td>
+                  <td class="r">323,65 €<br><span class="muted">647,30 €</span></td>
+                  <td class="r">685,00 €<br><span class="muted">1.370,00 €</span></td>
+                  <td class="r"><strong>940,00 €</strong><br><span class="muted">1.880,00 €</span></td>
+                  <td class="r">510,00 €</td>
+                  <td class="r"><strong>27,1%</strong></td>
+                  <td class="r neg">+190,4%</td>
+                  <td class="c"><span class="badge b-crit">CRITICO</span></td>
+                </tr>
+                <tr>
+                  <td class="c"><strong>09.02.18</strong></td>
+                  <td>
+                    <div class="item-title">Puerta metálica cortafuegos 2 hojas iguales 2000×2100 mm EI2-30-C5 (previsión chapado madera s/A-MC01)</div>
+                    <div class="item-obs">Plano A-MC01 (PI.13) exige 1 cara chapada en madera + tapajuntas de madera que E.5 omite. Se incluye suplemento en coste para evitar desviación en obra.</div>
+                  </td>
+                  <td class="c"><span class="badge b-sub">SUBCONTRATA</span></td>
+                  <td class="r">1,00<br><span class="muted">u</span></td>
+                  <td class="r">1.457,77 €<br><span class="muted">1.457,77 €</span></td>
+                  <td class="r">1.615,00 €<br><span class="muted">1.615,00 €</span></td>
+                  <td class="r"><strong>2.210,00 €</strong><br><span class="muted">2.210,00 €</span></td>
+                  <td class="r">595,00 €</td>
+                  <td class="r"><strong>26,9%</strong></td>
+                  <td class="r neg">+51,6%</td>
+                  <td class="c"><span class="badge b-med">MEDIO</span></td>
+                </tr>
+            <tr class="blk-row">
+              <td colspan="11">Bloque C · Puertas especiales de seguridad (celdas) y cierres motorizados (10 ud)</td>
+            </tr>
+                <tr>
+                  <td class="c"><strong>09.02.06</strong></td>
+                  <td>
+                    <div class="item-title">Puerta blindada de celda abatible 1 hoja 96×210 cm en doble chapa acero 2 mm, mirilla Stadip 3×6 mm + trampilla</div>
+                    <div class="item-obs">Coherente al céntimo con P-2026-0066. E.4 solo mete 2 h MO. Aclarar con DF aceptación del sistema epoxi+poliuretano 2C HAM (sin horno) y exclusión de albañilería de recibido.</div>
+                  </td>
+                  <td class="c"><span class="badge b-prop">PROPIO</span></td>
+                  <td class="r">2,00<br><span class="muted">u</span></td>
+                  <td class="r">1.015,71 €<br><span class="muted">2.031,42 €</span></td>
+                  <td class="r">980,00 €<br><span class="muted">1.960,00 €</span></td>
+                  <td class="r"><strong>1.480,00 €</strong><br><span class="muted">2.960,00 €</span></td>
+                  <td class="r">1.000,00 €</td>
+                  <td class="r"><strong>33,8%</strong></td>
+                  <td class="r neg">+45,7%</td>
+                  <td class="c"><span class="badge b-med">MEDIO</span></td>
+                </tr>
+                <tr>
+                  <td class="c"><strong>09.02.07</strong></td>
+                  <td>
+                    <div class="item-title">Puerta blindada de celda abatible 1 hoja 96×210 cm en doble chapa acero 2 mm + trampilla pasabandejas + mirilla Stadip</div>
+                    <div class="item-obs">Coherente con P-2026-0066. E.4 asignó el mismo precio material (927,68 €) que a la puerta sin trampilla.</div>
+                  </td>
+                  <td class="c"><span class="badge b-prop">PROPIO</span></td>
+                  <td class="r">4,00<br><span class="muted">u</span></td>
+                  <td class="r">1.015,71 €<br><span class="muted">4.062,84 €</span></td>
+                  <td class="r">1.120,00 €<br><span class="muted">4.480,00 €</span></td>
+                  <td class="r"><strong>1.680,00 €</strong><br><span class="muted">6.720,00 €</span></td>
+                  <td class="r">2.240,00 €</td>
+                  <td class="r"><strong>33,3%</strong></td>
+                  <td class="r neg">+65,4%</td>
+                  <td class="c"><span class="badge b-med">MEDIO</span></td>
+                </tr>
+                <tr>
+                  <td class="c"><strong>09.02.08</strong></td>
+                  <td>
+                    <div class="item-title">Puerta blindada corredera de celda 1 hoja 96×220 cm doble chapa 2 mm + casoneto empotrado + mirilla Stadip + trampilla</div>
+                    <div class="item-obs">ERROR GRAVE EN E.4: El proyecto duplicó exactamente el mismo precio (1.015,71 €) para puerta corredera 96×220 con casoneto empotrado que para puerta abatible. Coherente con P-2026-0066.</div>
+                  </td>
+                  <td class="c"><span class="badge b-prop">PROPIO</span></td>
+                  <td class="r">2,00<br><span class="muted">u</span></td>
+                  <td class="r">1.015,71 €<br><span class="muted">2.031,42 €</span></td>
+                  <td class="r">1.480,00 €<br><span class="muted">2.960,00 €</span></td>
+                  <td class="r"><strong>2.240,00 €</strong><br><span class="muted">4.480,00 €</span></td>
+                  <td class="r">1.520,00 €</td>
+                  <td class="r"><strong>33,9%</strong></td>
+                  <td class="r neg">+120,5%</td>
+                  <td class="c"><span class="badge b-high">ALTO</span></td>
+                </tr>
+                <tr>
+                  <td class="c"><strong>09.02.09</strong></td>
+                  <td>
+                    <div class="item-title">Tabique móvil corredero cortafuegos PORTIS EI-120 de 1 hoja 6,39/6,55 × 3,15 m automático con contrapeso, motor y SAI</div>
+                    <div class="item-obs">TRAMPA CRÍTICA (+158% vs PEM): E.4 valora una puerta motorizada EI-120 de >20 m² con SAI en solo 5.664 € + 15 h MO. Además A-MC01 mide 6,55×3,15 m vs 6,39×3,15 m en E.5. Obligatorio RFQ vinculante Portis/Roper/Angel Mir.</div>
+                  </td>
+                  <td class="c"><span class="badge b-sub">SUBCONTRATA</span></td>
+                  <td class="r">1,00<br><span class="muted">u</span></td>
+                  <td class="r">6.280,67 €<br><span class="muted">6.280,67 €</span></td>
+                  <td class="r">12.000,00 €<br><span class="muted">12.000,00 €</span></td>
+                  <td class="r"><strong>16.200,00 €</strong><br><span class="muted">16.200,00 €</span></td>
+                  <td class="r">4.200,00 €</td>
+                  <td class="r"><strong>25,9%</strong></td>
+                  <td class="r neg">+157,9%</td>
+                  <td class="c"><span class="badge b-crit">CRITICO</span></td>
+                </tr>
+                <tr>
+                  <td class="c"><strong>09.02.12</strong></td>
+                  <td>
+                    <div class="item-title">Puerta seccional automática paso vehículos 3,00×2,90 m con motorización industrial, cuadro, fotocélula y cerco reforzado</div>
+                    <div class="item-obs">PEM generoso (7.813,63 €). ATENCIÓN: A-MC01 pide panel sándwich de aluminio + cerco aluminio soldado 100×200×3 mm + integración control accesos vs acero 26 mm en E.5. Coste incluye margen para cerco reforzado.</div>
+                  </td>
+                  <td class="c"><span class="badge b-sub">SUBCONTRATA</span></td>
+                  <td class="r">1,00<br><span class="muted">u</span></td>
+                  <td class="r">7.813,63 €<br><span class="muted">7.813,63 €</span></td>
+                  <td class="r">5.300,00 €<br><span class="muted">5.300,00 €</span></td>
+                  <td class="r"><strong>7.450,00 €</strong><br><span class="muted">7.450,00 €</span></td>
+                  <td class="r">2.150,00 €</td>
+                  <td class="r"><strong>28,9%</strong></td>
+                  <td class="r pos">-4,7%</td>
+                  <td class="c"><span class="badge b-med">MEDIO</span></td>
+                </tr>
+            <tr class="blk-row">
+              <td colspan="11">Bloque D · Herrajes de evacuación, cierre y retención electromagnética</td>
+            </tr>
+                <tr>
+                  <td class="c"><strong>09.02.13</strong></td>
+                  <td>
+                    <div class="item-title">Conjunto de barra antipánico en acero inoxidable para puerta de 1 hoja (UNE-EN 1125)</div>
+                    <div class="item-obs">HOLGURA POSITIVA: E.4 infla la barra 1H inox a 742,57 € material (802,91 € PEM). Oferta a 555 € da 45% margen estando -30,9% por debajo del PEM. Verificar compatibilidad con puerta MV.5 (vidrio/madera).</div>
+                  </td>
+                  <td class="c"><span class="badge b-sub">SUBCONTRATA</span></td>
+                  <td class="r">13,00<br><span class="muted">u</span></td>
+                  <td class="r">802,91 €<br><span class="muted">10.437,83 €</span></td>
+                  <td class="r">305,00 €<br><span class="muted">3.965,00 €</span></td>
+                  <td class="r"><strong>555,00 €</strong><br><span class="muted">7.215,00 €</span></td>
+                  <td class="r">3.250,00 €</td>
+                  <td class="r"><strong>45,0%</strong></td>
+                  <td class="r pos">-30,9%</td>
+                  <td class="c"><span class="badge b-low">BAJO</span></td>
+                </tr>
+                <tr>
+                  <td class="c"><strong>09.02.14</strong></td>
+                  <td>
+                    <div class="item-title">Conjunto de barra antipánico en acero inoxidable para puerta de 2 hojas (UNE-EN 1125)</div>
+                    <div class="item-obs">HOLGURA POSITIVA: E.4 infla el conjunto 2H inox a 1.707,36 € material (1.821,77 € PEM). Oferta a 1.040 € aporta 48,6% margen estando -42,9% por debajo del PEM. Ojo: se montan sobre carpintería de madera PE.1/PE.5/PE.6.</div>
+                  </td>
+                  <td class="c"><span class="badge b-sub">SUBCONTRATA</span></td>
+                  <td class="r">6,00<br><span class="muted">u</span></td>
+                  <td class="r">1.821,77 €<br><span class="muted">10.930,62 €</span></td>
+                  <td class="r">535,00 €<br><span class="muted">3.210,00 €</span></td>
+                  <td class="r"><strong>1.040,00 €</strong><br><span class="muted">6.240,00 €</span></td>
+                  <td class="r">3.030,00 €</td>
+                  <td class="r"><strong>48,6%</strong></td>
+                  <td class="r pos">-42,9%</td>
+                  <td class="c"><span class="badge b-low">BAJO</span></td>
+                </tr>
+                <tr>
+                  <td class="c"><strong>09.02.15</strong></td>
+                  <td>
+                    <div class="item-title">Muelle cierrapuertas hidráulico homologado cortafuegos fuerza 3/4 (UNE-EN 1154)</div>
+                    <div class="item-obs">PEM ajustado (70,23 €). Verificar cuenta total: hay 67 puertas cortafuegos en Bloque B (incluyendo PI.13 de 2 hojas que requiere 2 muelles = 68 muelles reales vs 66 medidos).</div>
+                  </td>
+                  <td class="c"><span class="badge b-sub">SUBCONTRATA</span></td>
+                  <td class="r">66,00<br><span class="muted">u</span></td>
+                  <td class="r">70,23 €<br><span class="muted">4.635,18 €</span></td>
+                  <td class="r">74,00 €<br><span class="muted">4.884,00 €</span></td>
+                  <td class="r"><strong>100,00 €</strong><br><span class="muted">6.600,00 €</span></td>
+                  <td class="r">1.716,00 €</td>
+                  <td class="r"><strong>26,0%</strong></td>
+                  <td class="r neg">+42,4%</td>
+                  <td class="c"><span class="badge b-low">BAJO</span></td>
+                </tr>
+                <tr>
+                  <td class="c"><strong>09.02.16</strong></td>
+                  <td>
+                    <div class="item-title">Selector de orden de cierre para puerta de 2 hojas sobre cerco (UNE-EN 1158)</div>
+                    <div class="item-obs">Falta prever 1 selector adicional si PI.13 (09.02.18, 2 hojas EI2-30-C5) no lo trae integrado de fábrica.</div>
+                  </td>
+                  <td class="c"><span class="badge b-sub">SUBCONTRATA</span></td>
+                  <td class="r">6,00<br><span class="muted">u</span></td>
+                  <td class="r">116,02 €<br><span class="muted">696,12 €</span></td>
+                  <td class="r">97,00 €<br><span class="muted">582,00 €</span></td>
+                  <td class="r"><strong>135,00 €</strong><br><span class="muted">810,00 €</span></td>
+                  <td class="r">228,00 €</td>
+                  <td class="r"><strong>28,1%</strong></td>
+                  <td class="r neg">+16,4%</td>
+                  <td class="c"><span class="badge b-low">BAJO</span></td>
+                </tr>
+                <tr>
+                  <td class="c"><strong>09.02.17</strong></td>
+                  <td>
+                    <div class="item-title">Retenedor electromagnético 400 N alimentación 24 VCC con pulsador de desbloqueo (UNE-EN 1155)</div>
+                    <div class="item-obs">Deslindar expresamente la frontera con el instalador eléctrico/PCI (Cap. 18/19): HAM fija y conecta a bornes en punto dejado por electricista; sin cableado ni centralita.</div>
+                  </td>
+                  <td class="c"><span class="badge b-sub">SUBCONTRATA</span></td>
+                  <td class="r">66,00<br><span class="muted">u</span></td>
+                  <td class="r">114,44 €<br><span class="muted">7.553,04 €</span></td>
+                  <td class="r">92,00 €<br><span class="muted">6.072,00 €</span></td>
+                  <td class="r"><strong>128,00 €</strong><br><span class="muted">8.448,00 €</span></td>
+                  <td class="r">2.376,00 €</td>
+                  <td class="r"><strong>28,1%</strong></td>
+                  <td class="r neg">+11,8%</td>
+                  <td class="c"><span class="badge b-med">MEDIO</span></td>
+                </tr>
+            <tr class="blk-row">
+              <td colspan="11">Bloque E · Cerrajería del edificio, barandillas y pasamanos (CAP_10)</td>
+            </tr>
+                <tr>
+                  <td class="c"><strong>10.01</strong></td>
+                  <td>
+                    <div class="item-title">Cargadero perfil angular laminado L-60.6 mm (5,42 kg/m) acero S275JR imprimado</div>
+                    <div class="item-obs">Coherente con P-2026-0066. Medición sin desglose de huecos en E.5; se factura a medición real ejecutada.</div>
+                  </td>
+                  <td class="c"><span class="badge b-prop">PROPIO</span></td>
+                  <td class="r">10,00<br><span class="muted">m</span></td>
+                  <td class="r">36,67 €<br><span class="muted">366,70 €</span></td>
+                  <td class="r">24,00 €<br><span class="muted">240,00 €</span></td>
+                  <td class="r"><strong>38,00 €</strong><br><span class="muted">380,00 €</span></td>
+                  <td class="r">140,00 €</td>
+                  <td class="r"><strong>36,8%</strong></td>
+                  <td class="r neg">+3,6%</td>
+                  <td class="c"><span class="badge b-low">BAJO</span></td>
+                </tr>
+                <tr>
+                  <td class="c"><strong>10.02</strong></td>
+                  <td>
+                    <div class="item-title">Caperuza metálica chimenea 80×60 cm en tubo 50×20×1,5, esquinas 30×30 y chapa 1,5 mm acabado C5-M</div>
+                    <div class="item-obs">Coherente con P-2026-0066 (-34,5% vs PEM). Ubicada en cubierta XS1: aplicar sistema epoxi+PU 2C apto para ambiente marino.</div>
+                  </td>
+                  <td class="c"><span class="badge b-prop">PROPIO</span></td>
+                  <td class="r">4,00<br><span class="muted">u</span></td>
+                  <td class="r">420,13 €<br><span class="muted">1.680,52 €</span></td>
+                  <td class="r">175,00 €<br><span class="muted">700,00 €</span></td>
+                  <td class="r"><strong>275,00 €</strong><br><span class="muted">1.100,00 €</span></td>
+                  <td class="r">400,00 €</td>
+                  <td class="r"><strong>36,4%</strong></td>
+                  <td class="r pos">-34,5%</td>
+                  <td class="c"><span class="badge b-low">BAJO</span></td>
+                </tr>
+                <tr>
+                  <td class="c"><strong>10.03</strong></td>
+                  <td>
+                    <div class="item-title">Rejilla ventilación cámara 20×20 cm acero galvanizado bastidor 50×15×1,5 mm y lamas fijas 0,8 mm</div>
+                    <div class="item-obs">Coherente con P-2026-0066. Plano A-MC04 (RV) indica 22 ud en aluminio anodizado vs 20 ud acero galvanizado en E.5: aclarar con DF.</div>
+                  </td>
+                  <td class="c"><span class="badge b-prop">PROPIO</span></td>
+                  <td class="r">20,00<br><span class="muted">u</span></td>
+                  <td class="r">62,73 €<br><span class="muted">1.254,60 €</span></td>
+                  <td class="r">45,00 €<br><span class="muted">900,00 €</span></td>
+                  <td class="r"><strong>78,00 €</strong><br><span class="muted">1.560,00 €</span></td>
+                  <td class="r">660,00 €</td>
+                  <td class="r"><strong>42,3%</strong></td>
+                  <td class="r neg">+24,3%</td>
+                  <td class="c"><span class="badge b-low">BAJO</span></td>
+                </tr>
+                <tr>
+                  <td class="c"><strong>10.04</strong></td>
+                  <td>
+                    <div class="item-title">Barandilla metálica h=110 cm tubos 100×40×2 / 80×40×2 y barrotes verticales 20×20×1 c/10 cm</div>
+                    <div class="item-obs">Coherente con P-2026-0066 (-12,2% vs PEM). DISCREPANCIA PLANO A-MC04: BM.1 define pletina 60×15 + barrotes 15×15 c/8 cm (55,81 ml) y añade BM.2 ventanas P1 (91,35 ml = 147,16 ml totales vs 81,80 m en E.5!). Aclarar en RFI.</div>
+                  </td>
+                  <td class="c"><span class="badge b-prop">PROPIO</span></td>
+                  <td class="r">81,80<br><span class="muted">m</span></td>
+                  <td class="r">250,65 €<br><span class="muted">20.503,17 €</span></td>
+                  <td class="r">145,00 €<br><span class="muted">11.861,00 €</span></td>
+                  <td class="r"><strong>220,00 €</strong><br><span class="muted">17.996,00 €</span></td>
+                  <td class="r">6.135,00 €</td>
+                  <td class="r"><strong>34,1%</strong></td>
+                  <td class="r pos">-12,2%</td>
+                  <td class="c"><span class="badge b-med">MEDIO</span></td>
+                </tr>
+                <tr>
+                  <td class="c"><strong>10.05</strong></td>
+                  <td>
+                    <div class="item-title">Pasamanos mural tubular acero Ø40 mm con patillas redondo macizo Ø16 mm c/50 cm</div>
+                    <div class="item-obs">Coherente con P-2026-0066. PEM de 57,54 €/m infraestima la MO de replanteo y anclaje mural en escaleras (0,40 h en E.4).</div>
+                  </td>
+                  <td class="c"><span class="badge b-prop">PROPIO</span></td>
+                  <td class="r">78,00<br><span class="muted">m</span></td>
+                  <td class="r">57,54 €<br><span class="muted">4.488,12 €</span></td>
+                  <td class="r">50,00 €<br><span class="muted">3.900,00 €</span></td>
+                  <td class="r"><strong>80,00 €</strong><br><span class="muted">6.240,00 €</span></td>
+                  <td class="r">2.340,00 €</td>
+                  <td class="r"><strong>37,5%</strong></td>
+                  <td class="r neg">+39,0%</td>
+                  <td class="c"><span class="badge b-low">BAJO</span></td>
+                </tr>
+                <tr>
+                  <td class="c"><strong>10.06</strong></td>
+                  <td>
+                    <div class="item-title">Barandilla técnica de vidrio laminar de seguridad 10+10+2,5 mm sobre perfil/petaca continua de aluminio</div>
+                    <div class="item-obs">PALANCA #2 (-14.835,71 € vs PEM): Coherente con P-2026-0066. E.4 metió vidrio antibala (517,98 €/m²) + doble coste indirecto (6%+3%), mientras A-MC04 especifica Stadip 10+10 h=110 cm. Dejar constancia escrita de que NO es vidrio blindado BR.</div>
+                  </td>
+                  <td class="c"><span class="badge b-prop">PROPIO</span></td>
+                  <td class="r">73,27<br><span class="muted">m</span></td>
+                  <td class="r">852,48 €<br><span class="muted">62.461,21 €</span></td>
+                  <td class="r">440,00 €<br><span class="muted">32.238,80 €</span></td>
+                  <td class="r"><strong>650,00 €</strong><br><span class="muted">47.625,50 €</span></td>
+                  <td class="r">15.386,70 €</td>
+                  <td class="r"><strong>32,3%</strong></td>
+                  <td class="r pos">-23,8%</td>
+                  <td class="c"><span class="badge b-med">MEDIO</span></td>
+                </tr>
+            <tr class="blk-row">
+              <td colspan="11">Bloque F · Vallado perimetral y cancelas automáticas efecto corten (CAP_26)</td>
+            </tr>
+                <tr>
+                  <td class="c"><strong>26.04.02</strong></td>
+                  <td>
+                    <div class="item-title">Vallado perimetral chapa acero 6 mm galvanizado/efecto corten h=2,25 m + pletina base continua 50 cm</div>
+                    <div class="item-obs">MAYOR TRAMPA DEL PROYECTO (+211% / +53.232 € sobre PEM): E.4 asignó erróneamente código PNP13VB180 (bastidor ligero h=1,72 m a 188,47 €/m) a un vallado macizo de chapa 6 mm de ~90 kg/m (~10,1 toneladas totales!). Coherente con P-2026-0066. Además A-MC04 mide 116,59 ml (+4,23 ml).</div>
+                  </td>
+                  <td class="c"><span class="badge b-prop">PROPIO</span></td>
+                  <td class="r">112,36<br><span class="muted">m</span></td>
+                  <td class="r">224,23 €<br><span class="muted">25.194,48 €</span></td>
+                  <td class="r">480,00 €<br><span class="muted">53.932,80 €</span></td>
+                  <td class="r"><strong>698,00 €</strong><br><span class="muted">78.427,28 €</span></td>
+                  <td class="r">24.494,48 €</td>
+                  <td class="r"><strong>31,2%</strong></td>
+                  <td class="r neg">+211,3%</td>
+                  <td class="c"><span class="badge b-crit">CRITICO</span></td>
+                </tr>
+                <tr>
+                  <td class="c"><strong>26.04.03</strong></td>
+                  <td>
+                    <div class="item-title">Cancela automática corredera 350×210 cm en chapa acero 6 mm efecto corten con motorización completa</div>
+                    <div class="item-obs">Coherente con P-2026-0066. E.4 contiene 1 h de MO (29,23 €!) y texto contradictorio 1,50×2,25 m vs cabecera 350×210 cm. Deslindar conexión a control de accesos.</div>
+                  </td>
+                  <td class="c"><span class="badge b-prop">PROPIO</span></td>
+                  <td class="r">1,00<br><span class="muted">u</span></td>
+                  <td class="r">4.140,72 €<br><span class="muted">4.140,72 €</span></td>
+                  <td class="r">4.400,00 €<br><span class="muted">4.400,00 €</span></td>
+                  <td class="r"><strong>6.500,00 €</strong><br><span class="muted">6.500,00 €</span></td>
+                  <td class="r">2.100,00 €</td>
+                  <td class="r"><strong>32,3%</strong></td>
+                  <td class="r neg">+57,0%</td>
+                  <td class="c"><span class="badge b-high">ALTO</span></td>
+                </tr>
+                <tr>
+                  <td class="c"><strong>26.04.04</strong></td>
+                  <td>
+                    <div class="item-title">Cancela automática corredera 202×210 cm en chapa acero 6 mm efecto corten con motorización completa</div>
+                    <div class="item-obs">Coherente con P-2026-0066. Mismo error de 1 h MO y dimensión 1,50×2,25 m en texto E.5.</div>
+                  </td>
+                  <td class="c"><span class="badge b-prop">PROPIO</span></td>
+                  <td class="r">1,00<br><span class="muted">u</span></td>
+                  <td class="r">3.296,15 €<br><span class="muted">3.296,15 €</span></td>
+                  <td class="r">3.450,00 €<br><span class="muted">3.450,00 €</span></td>
+                  <td class="r"><strong>5.125,00 €</strong><br><span class="muted">5.125,00 €</span></td>
+                  <td class="r">1.675,00 €</td>
+                  <td class="r"><strong>32,7%</strong></td>
+                  <td class="r neg">+55,5%</td>
+                  <td class="c"><span class="badge b-high">ALTO</span></td>
+                </tr>
+                <tr>
+                  <td class="c"><strong>26.04.05</strong></td>
+                  <td>
+                    <div class="item-title">Cancela automática gran vano 675×210 cm en chapa acero 6 mm efecto corten (CORREDERA s/A-MC04 CL.3)</div>
+                    <div class="item-obs">CONTRADICCIÓN FÍSICA RESUELTA: E.5 dice 'ABATIBLE sobre carril de 1,50×2,25 m' con cabecera 675×210 cm y 1 h MO. Plano A-MC04 (CL.3) confirma 1 PAÑO CORREDERO. Peso >1.400 kg: precio PEM 5.740 € inviable. Coherente con P-2026-0066.</div>
+                  </td>
+                  <td class="c"><span class="badge b-prop">PROPIO</span></td>
+                  <td class="r">1,00<br><span class="muted">u</span></td>
+                  <td class="r">5.740,06 €<br><span class="muted">5.740,06 €</span></td>
+                  <td class="r">10.200,00 €<br><span class="muted">10.200,00 €</span></td>
+                  <td class="r"><strong>15.000,00 €</strong><br><span class="muted">15.000,00 €</span></td>
+                  <td class="r">4.800,00 €</td>
+                  <td class="r"><strong>32,0%</strong></td>
+                  <td class="r neg">+161,3%</td>
+                  <td class="c"><span class="badge b-crit">CRITICO</span></td>
+                </tr>
+        <tr class="pkg-row">
+          <td colspan="11">PAQUETE 2 · ESTRUCTURA METÁLICA S275JR Y PROTECCIÓN PASIVA INTUMESCENTE (3 partidas · PEM 37.671,11 € → Oferta HAM 37.168,75 € · Margen 29,8%)</td>
+        </tr>
+            <tr class="blk-row">
+              <td colspan="11">Bloque A · Estructura metálica fabricada y montada (CAP_05 · 5.791,54 kg)</td>
+            </tr>
+                <tr>
+                  <td class="c"><strong>05.01</strong></td>
+                  <td>
+                    <div class="item-title">Acero laminado S275JR en perfiles tubulares estructurales (SHS 100×5 y RHS 150×100×6) para lucernario</div>
+                    <div class="item-obs">MUY FAVORABLE (-18,3% vs PEM): Coherente con P-2026-0066. Sustituir expresamente 'minio de plomo' de E.5 por imprimación epoxi-zinc compatible con posterior pintura intumescente o acabado C4/C5-M.</div>
+                  </td>
+                  <td class="c"><span class="badge b-prop">PROPIO</span></td>
+                  <td class="r">4.425,95<br><span class="muted">kg</span></td>
+                  <td class="r">6,06 €<br><span class="muted">26.821,26 €</span></td>
+                  <td class="r">3,45 €<br><span class="muted">15.269,53 €</span></td>
+                  <td class="r"><strong>4,95 €</strong><br><span class="muted">21.908,45 €</span></td>
+                  <td class="r">6.638,92 €</td>
+                  <td class="r"><strong>30,3%</strong></td>
+                  <td class="r pos">-18,3%</td>
+                  <td class="c"><span class="badge b-low">BAJO</span></td>
+                </tr>
+                <tr>
+                  <td class="c"><strong>05.02</strong></td>
+                  <td>
+                    <div class="item-title">Acero laminado en caliente S275JR (IPE 140/160/180/200, tensores Ø16 y uniones tipos 1 a 4 lucernario)</div>
+                    <div class="item-obs">Coherente con P-2026-0066 (+7,2% vs PEM). OJO: el 58% del peso son uniones singulares Tipos 1–4 (533,4 kg) y tensores Ø16 (258 kg) con mucha mano de obra; aclarar si los tensores llevan horquillas/tensores roscados certificados.</div>
+                  </td>
+                  <td class="c"><span class="badge b-prop">PROPIO</span></td>
+                  <td class="r">1.365,59<br><span class="muted">kg</span></td>
+                  <td class="r">4,43 €<br><span class="muted">6.049,56 €</span></td>
+                  <td class="r">3,30 €<br><span class="muted">4.506,45 €</span></td>
+                  <td class="r"><strong>4,75 €</strong><br><span class="muted">6.486,55 €</span></td>
+                  <td class="r">1.980,10 €</td>
+                  <td class="r"><strong>30,5%</strong></td>
+                  <td class="r neg">+7,2%</td>
+                  <td class="c"><span class="badge b-med">MEDIO</span></td>
+                </tr>
+            <tr class="blk-row">
+              <td colspan="11">Bloque B · Opción de protección pasiva contra incendios (CAP_13)</td>
+            </tr>
+                <tr>
+                  <td class="c"><strong>13.08</strong></td>
+                  <td>
+                    <div class="item-title">Protección contra incendios estructura metálica con pintura intumescente REI-90 (~1.700 micras, UNE-EN 13381-8)</div>
+                    <div class="item-obs">DOBLE ALERTA TÉCNICA: 1) Solo los tubulares del lucernario (05.01) tienen 102,90 m² de superficie (+31,0 m² en 05.02 = 133,9 m² totales vs 70,19 m² medidos: déficit -32% a -48%). 2) E.5 excluye elevación, transporte, imprimación y sellado antihumedad. 3) Tubulares SHS 100×5 (masividad ~210 m⁻¹) pueden requerir >2.200 µm para R-90; Memoria DB-SI solo exige R-60 en PB/P1 y R-30 en cubierta!</div>
+                  </td>
+                  <td class="c"><span class="badge b-sub">SUBCONTRATA</span></td>
+                  <td class="r">70,19<br><span class="muted">m²</span></td>
+                  <td class="r">68,39 €<br><span class="muted">4.800,29 €</span></td>
+                  <td class="r">90,00 €<br><span class="muted">6.317,10 €</span></td>
+                  <td class="r"><strong>125,00 €</strong><br><span class="muted">8.773,75 €</span></td>
+                  <td class="r">2.456,65 €</td>
+                  <td class="r"><strong>28,0%</strong></td>
+                  <td class="r neg">+82,8%</td>
+                  <td class="c"><span class="badge b-crit">CRITICO</span></td>
+                </tr>
+      <tr class="tot-row">
+        <td colspan="4">TOTAL GENERAL (32 PARTIDAS · SIN IVA)</td>
+        <td class="r">565.089,50 €</td>
+        <td class="r">396.512,68 €</td>
+        <td class="r">562.632,03 €</td>
+        <td class="r">166.119,35 €</td>
+        <td class="r">29,5%</td>
+        <td class="r pos">-0,4%</td>
+        <td class="c">—</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="page-break"></div>
+  <h2>4. Auditoría Forense del Proyecto (12 Hallazgos Críticos Documentados)</h2>
+  <p class="small">Cruce exhaustivo entre <em>CARPINTERIA METALICA.xlsx</em>, <em>ESTRUCTURA METALICA.xlsx</em>, <em>E.4 Descompuestos</em>, <em>E.5 Mediciones</em>, <em>Planos A-MC01..A-MC04 / EE01-PQQ</em>, <em>Memoria</em>, <em>PPT</em> y <em>Anejo II BIM</em>.</p>
+  
+        <div class="finding-card">
+          <div class="finding-head">
+            <span><strong>H-01</strong> · Global · Todo el Presupuesto — Base de precios de Madrid (Área 2) aplicada a obra insular en Menorca con plazo de 30 meses</span>
+            <span class="badge b-crit">CRITICA</span>
+          </div>
+          <div class="finding-ref">Ref. documental: E.5 Mediciones (p. 1034) y Memoria Adm. (p. 235)</div>
+          <p>El proyecto está valorado con la Base de Precios de la Comunidad de Madrid (Área 2), omitiendo el sobrecoste de flete marítimo Barcelona→Menorca (0,20 €/kg o peso volumétrico), tiempos de suministro insular, grúas/plataformas locales y tratamientos marinos XS1/C5-M. Además el plazo global de obra es de 30 meses con Fórmula de Revisión de Precios 821 para el contratista principal.</p>
+          <div class="finding-foot">
+            <div><strong>Impacto:</strong> Erosión oculta de 22.000–35.000 € en fletes y tratamientos si no se repercute; riesgo inflacionario alto si HAM firma precio cerrado 30 meses.</div>
+            <div><strong>Acción HAM:</strong> Incluir cláusula de validez 30 días y actualización de precios vinculada a Fórmula 821 / tarifa de acero-aluminio en contrato con la constructora.</div>
+          </div>
+        </div>
+        <div class="finding-card">
+          <div class="finding-head">
+            <span><strong>H-02</strong> · 26.04.02 (Bloque F) — Error de código en descompuesto del vallado corten 6 mm (+211% sobre PEM)</span>
+            <span class="badge b-crit">CRITICA</span>
+          </div>
+          <div class="finding-ref">Ref. documental: E.4 p. 976 · E.5 p. 1346 · Plano A-MC04 (VL.1)</div>
+          <p>Mientras la descripción y el plano A-MC04 (VL.1) exigen chapa de 6 mm h=2,25 m (pletinas 6,5/12/18 cm) + chapa base continua de 50 cm (~90 kg/m, >10 t en total), el descompuesto E.4 introduce el código PNP13VB180 ('Bastidor pletina 62x32/25x6 mm h=1,72 m' a 188,47 €/m) + solo 1 h MO. Además A-MC04 mide 116,59 ml vs 112,36 m en E.5 (+4,23 ml).</p>
+          <div class="finding-foot">
+            <div><strong>Impacto:</strong> +53.232,80 € de desviación real sobre PEM (78.427,28 € venta HAM vs 25.194,48 € PEM).</div>
+            <div><strong>Acción HAM:</strong> Nunca aceptar precio de PEM en Bloque F aislado. Aclarar medición (112,36 vs 116,59 ml) y confirmar acabado definitivo (acero corten S355J2W vs acero galvanizado + pátina óxido C5-M).</div>
+          </div>
+        </div>
+        <div class="finding-card">
+          <div class="finding-head">
+            <span><strong>H-03</strong> · 26.04.03 / 26.04.04 / 26.04.05 (Bloque F) — Contradicción física 'ABATIBLE sobre carril' en cancela 6,75 m y textos 1,50×2,25 m</span>
+            <span class="badge b-crit">CRITICA</span>
+          </div>
+          <div class="finding-ref">Ref. documental: E.4 pp. 976–977 · Plano A-MC04 (CL.1, CL.2, CL.3)</div>
+          <p>Las tres partidas repiten por copia-pega '1,50×2,25 m' en el cuerpo del texto mientras sus epígrafes miden 350×210, 202×210 y 675×210 cm; E.4 solo imputa 1 h de mano de obra (29,23 €) y 83,45 € de transporte. La 26.04.05 dice 'ABATIBLE sobre carril', pero el plano A-MC04 (CL.3) confirma que las tres cancelas son CORREDERAS.</p>
+          <div class="finding-foot">
+            <div><strong>Impacto:</strong> +13.448,07 € sobre PEM en las 3 cancelas (26.625,00 € venta vs 13.176,93 € PEM).</div>
+            <div><strong>Acción HAM:</strong> Confirmar por escrito ejecución corredera en CL.3 (6,75×2,10 m), excluir obra civil de carriles/bancadas y deslindar cableado al control de accesos.</div>
+          </div>
+        </div>
+        <div class="finding-card">
+          <div class="finding-head">
+            <span><strong>H-04</strong> · 09.02.09 (Bloque C) — Tabique móvil cortafuegos PORTIS EI-120 (6,55×3,15 m) severamente infravalorado</span>
+            <span class="badge b-crit">CRITICA</span>
+          </div>
+          <div class="finding-ref">Ref. documental: E.4 pp. 701–702 · Plano A-MC01 (PC.6)</div>
+          <p>Puerta corredera motorizada cortafuegos EI-120 de >20 m² con contrapeso, electroimán 24 VCC, fotocélulas y equipo SAI valorada en E.4 en solo 5.664 € material + 15 h MO. Además A-MC01 acota 6,55×3,15 m frente a 6,39×3,15 m en E.5.</p>
+          <div class="finding-foot">
+            <div><strong>Impacto:</strong> +9.919,33 € sobre PEM (16.200 € oferta HAM vs 6.280,67 € PEM).</div>
+            <div><strong>Acción HAM:</strong> Solicitar oferta vinculante inmediata a Portis / Roper / Angel Mir con transporte especial a Menorca y puesta en marcha certificada.</div>
+          </div>
+        </div>
+        <div class="finding-card">
+          <div class="finding-head">
+            <span><strong>H-05</strong> · 13.08 (Paquete 2 · Bloque B) — Pintura intumescente REI-90: déficit geométrico de superficie (-32% a -48%) y contradicción DB-SI</span>
+            <span class="badge b-crit">CRITICA</span>
+          </div>
+          <div class="finding-ref">Ref. documental: E.4 p. 737 · E.5 p. 1159 · Memoria DB-SI pp. 66, 106</div>
+          <p>E.5 mide 70,19 m² sin desglose de perfiles, pero la geometría real de 05.01 (SHS 100×5 + RHS 150×100×6) suma 102,90 m² (y toda la estructura 05.01+05.02 suma ~133,9 m²). E.4 omite preparación, imprimación compatible, sellado PU antihumedad Menorca, elevación a +10,5 m y certificado. Además la Memoria DB-SI fija R-60 en PB/P1 y R-30 en cubierta ligera, no REI-90.</p>
+          <div class="finding-foot">
+            <div><strong>Impacto:</strong> +3.973,46 € sobre PEM en base 70,19 m²; si sube a 133,9 m² reales, el importe pasaría de 8.774 € a ~16.740 €.</div>
+            <div><strong>Acción HAM:</strong> Ofertar 70,19 m² como medición abierta a comprobar tras cálculo oficial de masividad (A/V) y validación de R-30/R-60/REI-90 con la DF.</div>
+          </div>
+        </div>
+        <div class="finding-card">
+          <div class="finding-head">
+            <span><strong>H-06</strong> · 09.03.03 (Bloque A) — Mamparas Stylewall (496,40 m²): 46,8% del presupuesto con PEM inflado (+85.500 € de palanca)</span>
+            <span class="badge b-high">ALTA</span>
+          </div>
+          <div class="finding-ref">Ref. documental: E.4 p. 708 · E.5 p. 1133 · Plano A-MC03</div>
+          <p>Es la partida individual más grande de todo el estudio (264.208,90 € PEM). Su descompuesto E.4 mezcla el sistema Stylewall (387,56 €/m²) con restos de carpintería de madera (precerco pino, tapajuntas y tablero roble, pernios/cremonas latón) llevando el PEM a 532,25 €/m².</p>
+          <div class="finding-foot">
+            <div><strong>Impacto:</strong> Holgura positiva de -85.504,90 € vs PEM ofertando a 360 €/m² (coste estimado 260 €/m² puesto y montado en Menorca).</div>
+            <div><strong>Acción HAM:</strong> Cerrar RFQ vinculante con Stylewall y dos fabricantes equivalentes (Dynamobel/Ofita) confirmando atenuación acústica Rw y encuentros con suelo elevado (MA.02).</div>
+          </div>
+        </div>
+        <div class="finding-card">
+          <div class="finding-head">
+            <span><strong>H-07</strong> · 09.02.02 / 04 / 05 / 11 / 18 (Bloque B) — Puertas cortafuegos: MO irreal (15 min/ud), chapado madera homologado y error 1500×2800 en PE.8</span>
+            <span class="badge b-high">ALTA</span>
+          </div>
+          <div class="finding-ref">Ref. documental: E.4 pp. 697–703 · Plano A-MC01 (PI.3, PI.4, PI.5, PE.8, PI.13)</div>
+          <p>1) E.4 imputa 0,25 h oficial + 0,25 h ayudante (14,61 €) por puerta. 2) PI.3 (47 ud E.5 vs 48 ud A-MC01), PI.4 (2 ud), PI.5 (4 ud según A-MC01 y E.4) y PI.13 (1 ud según A-MC01) requieren chapado madera 1 cara DENTRO del certificado EI2. 3) 09.02.11 (PE.8) tiene título 1500×2800 mm vs texto/plano 800×2030 mm a solo 323,65 €.</p>
+          <div class="finding-foot">
+            <div><strong>Impacto:</strong> +13.781,61 € sobre PEM en Bloque B (y riesgo adicional >3.500 € si PE.8 fuese 1500×2800 mm).</div>
+            <div><strong>Acción HAM:</strong> Confirmar en RFI medidas exactas de PE.8, relación de puertas con chapado madera homologado (PI.3, PI.4, PI.5, PI.13) y número real de PI.3 (47 vs 48).</div>
+          </div>
+        </div>
+        <div class="finding-card">
+          <div class="finding-head">
+            <span><strong>H-08</strong> · 09.02.01 (Bloque A) — Unidad equívoca 'u¹' (son 91,50 m²) y vidrio Guardian SN 70S excluido a C09.04</span>
+            <span class="badge b-high">ALTA</span>
+          </div>
+          <div class="finding-ref">Ref. documental: E.4 pp. 695–696 · Plano A-MC02 (VE.7)</div>
+          <p>El texto menciona '700×800 mm' y unidad 'u¹', pero el descompuesto E.4 valora 1,00 m²/ud de Technal Unicity sin vidrio (el doble acristalamiento Guardian Select SN 70S 6/16/6 de los 3 lucernarios × 7 paños va en C09.04). Exige aluminio reciclado Hydro CIRCAL 75R con EPD trazable y Qualicoat Seaside.</p>
+          <div class="finding-foot">
+            <div><strong>Impacto:</strong> +8.289,90 € sobre PEM (38.887,50 € vs 30.597,60 € PEM) por coste real Seaside + CIRCAL 75R + izado cubierta en Menorca.</div>
+            <div><strong>Acción HAM:</strong> Confirmar unidad m², exclusión expresa del vidrio (C09.04) y obtener oferta de taller homologado Technal con EPD CIRCAL 75R.</div>
+          </div>
+        </div>
+        <div class="finding-card">
+          <div class="finding-head">
+            <span><strong>H-09</strong> · 09.02.08 y 09.02.12 (Bloque C) — Puerta corredera celda + casoneto a precio de abatible; discrepancia acero vs aluminio en PE.9</span>
+            <span class="badge b-high">ALTA</span>
+          </div>
+          <div class="finding-ref">Ref. documental: E.4 pp. 700, 703–704 · Plano A-MC01 (PI.7 y PE.9)</div>
+          <p>09.02.08 (corredera 96×220 + casoneto) figura exactamente al mismo precio (1.015,71 €) que la abatible 09.02.06. En 09.02.12 (PE.9 furgón policía), E.5 describe chapa de acero 26 mm blanca mientras A-MC01 exige panel sándwich aluminio + cerco aluminio soldado 100×200×3 mm + integración a control de accesos.</p>
+          <div class="finding-foot">
+            <div><strong>Impacto:</strong> +2.448,58 € en 09.02.08; PE.9 tiene colchón suficiente en PEM (7.813,63 €) para absorber el cerco reforzado ofertando a 7.450 €.</div>
+            <div><strong>Acción HAM:</strong> Confirmar con DF material definitivo de PE.9 (acero vs aluminio) y deslindar integración eléctrica de control de accesos.</div>
+          </div>
+        </div>
+        <div class="finding-card">
+          <div class="finding-head">
+            <span><strong>H-10</strong> · 10.04 y 10.06 (Bloque E) — Holgura en barandilla vidrio 10.06 (-14.835 €) vs discrepancia geométrica y falta de BM.2 en 10.04</span>
+            <span class="badge b-med">MEDIA</span>
+          </div>
+          <div class="finding-ref">Ref. documental: E.4 pp. 715–716 · Plano A-MC04 (BM.1, BM.2, BV.1, BV.2)</div>
+          <p>10.06 presupuesta vidrio antibala 10+10+2,5 (517,98 €/m²) + doble coste indirecto (6%+3%) y altura 90 cm, pero A-MC04 especifica Stadip 10+10 h=110 cm (holgura positiva). En 10.04, E.5 mide 81,80 m (tubos 100×40/20×20) pero A-MC04 dibuja pletina 60×15 + 15×15 c/8 cm y suma 55,81 ml (BM.1) + 91,35 ml (BM.2 ventanas P1) = 147,16 ml.</p>
+          <div class="finding-foot">
+            <div><strong>Impacto:</strong> Colchón positivo de -17.343 € entre 10.04 y 10.06; potencial adicional de +20.000 € si BM.2 entra como ampliación.</div>
+            <div><strong>Acción HAM:</strong> Confirmar Stadip laminar de seguridad (no blindado BR) en 10.06, altura 110 cm CTE DB-SUA y encaje contractual de BM.2.</div>
+          </div>
+        </div>
+        <div class="finding-card">
+          <div class="finding-head">
+            <span><strong>H-11</strong> · 05.01 / 05.02 / 10.01 (Estructura y Cerrajería) — Especificación obsoleta de 'minio de plomo' en entorno marino XS1</span>
+            <span class="badge b-med">MEDIA</span>
+          </div>
+          <div class="finding-ref">Ref. documental: E.4 p. 646 · Memoria p. 106 (XS1)</div>
+          <p>Las descripciones de 05.01, 05.02 y 10.01 prescriben 'dos manos de imprimación con pintura de minio de plomo', sustancia prohibida por reglamento REACH e inadecuada para la clase de exposición marina XS1 definida en la propia Memoria.</p>
+          <div class="finding-foot">
+            <div><strong>Impacto:</strong> Coste ya absorbido en tarifas HAM (imprimación epoxi-zinc 2C + acabado poliuretano C4/C5-M sin horno).</div>
+            <div><strong>Acción HAM:</strong> Proponer formalmente en oferta y Plan de Calidad la sustitución por imprimación epoxi rica en zinc homologada compatible con intumescente.</div>
+          </div>
+        </div>
+        <div class="finding-card">
+          <div class="finding-head">
+            <span><strong>H-12</strong> · Contractual · PPT §6 y Anejo II BIM — Bloqueo de certificaciones sin fichas aprobadas y entregables As-Built / BIM M4</span>
+            <span class="badge b-med">MEDIA</span>
+          </div>
+          <div class="finding-ref">Ref. documental: PPT pp. 2–3 · Anejo II BIM pp. 1–8</div>
+          <p>PPT §6 establece taxativamente que ningún elemento que requiera validación técnica (CE, DdP, ensayos EI2, certificados de soldador UNE-EN 1090, espesores intumescentes) se certificará sin aprobación previa de la DF. Además el Anejo II exige modelo BIM As-Built (M4) al contratista principal.</p>
+          <div class="finding-foot">
+            <div><strong>Impacto:</strong> Riesgo financiero de retraso en cobro de certificaciones (30–60 días) si falla el dossier documental; ~2.500 € de ingeniería/planos de taller.</div>
+            <div><strong>Acción HAM:</strong> Preparar dossier de fichas técnicas/DdP ANTES de fabricar/pedir y limitar alcance BIM de HAM a entrega de planos de taller CAD/PDF y fichas para integración por el BIM Manager de la constructora.</div>
+          </div>
+        </div>
+
+  <div class="page-break"></div>
+  <h2>5. Plan de Compras / RFQ Vinculantes Obligatorios Antes de Cierre</h2>
+  <div class="callout red">
+    <strong>Regla de Protección de Margen:</strong> El <strong>61,9% del coste directo total (245.514,10 €)</strong> corresponde a suministros y subcontratas externas especializadas. Ningún precio del bloque de subcontratas debe firmarse en contrato sin cerrar previamente las <strong>6 RFQ vinculantes</strong> detalladas abajo (borradores listos en <code>solicitudes-rfq-proveedores.md</code>).
+  </div>
+  <table>
+    <thead>
+      <tr>
+        <th class="c">RFQ</th>
+        <th class="c">Urgencia</th>
+        <th>Familia / Partidas</th>
+        <th>Proveedores Objetivo</th>
+        <th class="r">Coste Base Est.</th>
+        <th>Especificación Crítica a Validar</th>
+      </tr>
+    </thead>
+    <tbody>
+      
+        <tr>
+          <td class="c"><strong>RFQ-01</strong></td>
+          <td class="c"><span class="badge b-crit">CRÍTICA (1º prioridad)</span></td>
+          <td><strong>Mamparas divisorias acústicas 100 mm (496,40 m²)</strong><br><span class="muted">Bloque A · 09.03.03</span></td>
+          <td>Stylewall (Stylesmart) / Dynamobel / Ofita / Spazio</td>
+          <td class="r"><strong>129.064,00 €</strong></td>
+          <td class="small">Confirmar precio suministro + flete Menorca + montaje opcional, índice acústico Rw dB, paneles melamina blanca 19 mm y remates suelo técnico MA.02.</td>
+        </tr>
+        <tr>
+          <td class="c"><strong>RFQ-02</strong></td>
+          <td class="c"><span class="badge b-crit">CRÍTICA</span></td>
+          <td><strong>Puertas cortafuegos homologadas EI2-30/45/60-C5 (67 ud · 54 con madera o doble apertura)</strong><br><span class="muted">Bloque B · 09.02.02–05, 10, 11, 18</span></td>
+          <td>Andreu Barberá (mod. Turia) / Roper / Asturmadi / Padilla</td>
+          <td class="r"><strong>44.840,00 €</strong></td>
+          <td class="small">Exigir certificado de ensayo UNE-EN 1634-1 que CUBRA expresamente el chapado de madera a 1 cara en EI2-30/45/60-C5 + acabado exterior para PE.7/PE.8.</td>
+        </tr>
+        <tr>
+          <td class="c"><strong>RFQ-03</strong></td>
+          <td class="c"><span class="badge b-high">ALTA</span></td>
+          <td><strong>Carpintería fija aluminio RPT TECHNAL UNICITY (91,50 m² · 3 lucernarios × 7 paños)</strong><br><span class="muted">Bloque A · 09.02.01</span></td>
+          <td>Taller homologado Technal (Menorca / Mallorca / Barcelona)</td>
+          <td class="r"><strong>29.280,00 €</strong></td>
+          <td class="small">Aluminio Hydro CIRCAL 75R con EPD trazable, QUALICOAT Seaside 60-120 µm, marco 65 mm apto para vidrio 28 mm (6/16/6). Confirmar sin vidrio.</td>
+        </tr>
+        <tr>
+          <td class="c"><strong>RFQ-04</strong></td>
+          <td class="c"><span class="badge b-crit">CRÍTICA</span></td>
+          <td><strong>Tabique móvil cortafuegos PORTIS EI-120 (6,55×3,15 m + SAI) + Puerta seccional 3,00×2,90 m</strong><br><span class="muted">Bloque C · 09.02.09 y 09.02.12</span></td>
+          <td>Portis / Roper / Angel Mir / Hörmann</td>
+          <td class="r"><strong>17.300,00 €</strong></td>
+          <td class="small">Incluir transporte especial a Menorca, puesta en marcha certificada EI-120 con SAI y compatibilidad control accesos en PE.9.</td>
+        </tr>
+        <tr>
+          <td class="c"><strong>RFQ-05</strong></td>
+          <td class="c"><span class="badge b-med">MEDIA</span></td>
+          <td><strong>Herrajes evacuación y retención (19 barras antipánico inox + 66 muelles + 6 selectores + 66 retenedores)</strong><br><span class="muted">Bloque D · 09.02.13–17</span></td>
+          <td>Tesa Assa Abloy / CISA / Dormakaba / JNF (distribuidor Baleares)</td>
+          <td class="r"><strong>18.713,00 €</strong></td>
+          <td class="small">Descuento por lote completo con marcados CE/DdP UNE-EN 1125, 1154, 1155 y 1158 + compatibilidad con puertas de madera PE.1/PE.5/PE.6.</td>
+        </tr>
+        <tr>
+          <td class="c"><strong>RFQ-06</strong></td>
+          <td class="c"><span class="badge b-high">ALTA</span></td>
+          <td><strong>Pintura intumescente REI-90 certificada (70,19–134 m²) y vidrio laminar 10+10+2,5 (73,27 ml)</strong><br><span class="muted">Paquete 2 · 13.08 + 10.06 vidrio</span></td>
+          <td>Aplicadores pasiva homologados Baleares (Promat/Jotun/Hempel) + Cristalería Menorca/Mallorca</td>
+          <td class="r"><strong>30.100,00 €</strong></td>
+          <td class="small">Estudio de masividad real en tubulares SHS 100×5 + sellado PU antihumedad + certificado; vidrio Stadip 10+10/10+10+2,5 cantos pulidos.</td>
+        </tr>
+    </tbody>
+  </table>
+
+  <h2>6. Pliego de 10 Aclaraciones Previas (RFI) a Constructora / Dirección Facultativa</h2>
+  <div class="box">
+    <ol class="small">
+      <li>RFI-01 · 09.02.01 (VE.7): Confirmar que la medición de 91,50 u¹ corresponde a 91,50 m² de perfilería fija Technal Unicity en 3 lucernarios y que el acristalamiento Guardian SN 70S 6/16/6 se certifica en C09.04.</li><li>RFI-02 · 09.03.03 (MA.01/MA.02): Confirmar atenuación acústica exigida (Rw dB), proporción exacta de módulos ciegos vs acristalados y detalle de encuentro superior/inferior en zonas de suelo elevado (MA.02).</li><li>RFI-03 · Bloque B (PI.3, PI.4, PI.5, PI.13): Confirmar inventario exacto de puertas cortafuegos que requieren chapado de madera a 1 cara homologado en ensayo EI2 (47 vs 48 ud en PI.3; inclusión en PI.5 y PI.13).</li><li>RFI-04 · 09.02.11 (PE.8): Resolver contradicción entre epígrafe (1500×2800 mm) y texto/plano A-MC01 (800×2030 mm) para las 2 puertas de acceso exterior al CT.</li><li>RFI-05 · 09.02.09 (PC.6): Confirmar luz exacta de hueco (6,39×3,15 m E.5 vs 6,55×3,15 m A-MC01), sentido de recogida y disponibilidad de línea eléctrica para alimentación del SAI y señal de central PCI.</li><li>RFI-06 · 09.02.12 (PE.9): Confirmar acabado final de puerta seccional policía (acero 26 mm E.5 vs panel aluminio + cerco 100×200×3 mm A-MC01) y frontera de conexión con el sistema de control de accesos.</li><li>RFI-07 · 10.04 y 10.06: Confirmar que 10.06 emplea vidrio laminar de seguridad Stadip 10+10+2,5 / 10+10 (NO antibala BR certificado) con altura 110 cm (CTE DB-SUA), y aclarar diseño definitivo de 10.04 (E.5 vs A-MC04) y contratación de los 91,35 ml de BM.2.</li><li>RFI-08 · Bloque F (26.04.02–05): Confirmar que CL.3 (6,75×2,10 m) es corredera sobre carril según A-MC04, definir medición real de VL.1 (112,36 vs 116,59 ml) y validar solución anticorrosiva Menorca XS1 (acero corten S355J2W vs acero galvanizado en caliente + acabado efecto óxido).</li><li>RFI-09 · 05.01, 05.02 y 13.08: Aprobar sustitución de minio de plomo por imprimación epoxi-zinc 2C, confirmar perfiles concretos a proteger con pintura intumescente, resistencia real exigible (R-30/R-60 vs REI-90) y medición resultante (70,19 m² vs 102,9/133,9 m²).</li><li>RFI-10 · Condiciones contractuales: Confirmar mecanismo de revisión de precios para obra de 30 meses (traslación de Fórmula 821 o bloqueo por acopio), exclusión de ayudas de albañilería/electricidad y alcance documental BIM (planos CAD/PDF, sin modelado Revit nativo).</li>
+    </ol>
+  </div>
+
+  <h2>7. Oportunidades de Ampliación de Alcance (Upsell Metálico Fuera de los Excel)</h2>
+  <p class="small">Durante el cruce con los planos <code>A-MC04</code> y <code>E.5 Mediciones</code> se han identificado 5 partidas metálicas adicionales ejecutables directamente desde el taller de HAM en Sant Lluís con alto margen:</p>
+  <table>
+    <thead>
+      <tr>
+        <th class="c">Código / Plano</th>
+        <th>Concepto Metálico Adicional</th>
+        <th class="c">Medición</th>
+        <th class="r">PEM Proyecto</th>
+        <th class="r">Venta Est. HAM</th>
+        <th>Nota Comercial</th>
+      </tr>
+    </thead>
+    <tbody>
+      
+        <tr>
+          <td class="c"><strong>07.02.09</strong></td>
+          <td>Entramado metálico tipo Tramex 30×30/30×2 mm acero galvanizado en falso techo P1 (EBA_FT5)</td>
+          <td class="c">20,95 m²</td>
+          <td class="r">4.609,00 €</td>
+          <td class="r"><strong>2.681,60 €</strong></td>
+          <td class="small">Ya ofertado en P-2026-0066 (-41,8% vs PEM con 37,5% margen). Ganancia rápida y sencilla.</td>
+        </tr>
+        <tr>
+          <td class="c"><strong>08.03.03</strong></td>
+          <td>Albardilla de chapa metálica lacada desarrollo 50 cm en casetones de cubierta</td>
+          <td class="c">90,09 m</td>
+          <td class="r">5.250,45 €</td>
+          <td class="r"><strong>4.054,05 €</strong></td>
+          <td class="small">Ya ofertado en P-2026-0066 (-22,8% vs PEM con 37,8% margen).</td>
+        </tr>
+        <tr>
+          <td class="c"><strong>A-MC04 · BM.2</strong></td>
+          <td>Barandillas metálicas de seguridad en ventanas de Planta Primera (no medidas en 10.04)</td>
+          <td class="c">91,35 ml</td>
+          <td class="r">No medido</td>
+          <td class="r"><strong>20.097,00 €</strong></td>
+          <td class="small">Dibujadas en A-MC04 (BM.2) pero ausentes en la medición de 10.04 (81,80 m). Potencial precio contradictorio.</td>
+        </tr>
+        <tr>
+          <td class="c"><strong>A-MC04 · EM.1</strong></td>
+          <td>Escalera vertical exterior acero galvanizado Ø20 + protección anticaídas (P1 a Cubierta)</td>
+          <td class="c">1 ud</td>
+          <td class="r">No medido</td>
+          <td class="r"><strong>2.450,00 €</strong></td>
+          <td class="small">Definida en A-MC04 (EM.1) y no recogida en los Excel de licitación. Fabricación directa HAM.</td>
+        </tr>
+        <tr>
+          <td class="c"><strong>A-MC04 · RP/RE</strong></td>
+          <td>Rejillas tramex patio inglés (RE.1 400×2100 y RE.2 800×1850) + registros fachada/patinillos (7 ud)</td>
+          <td class="c">9 ud</td>
+          <td class="r">No medido</td>
+          <td class="r"><strong>4.200,00 €</strong></td>
+          <td class="small">Cerrajería auxiliar de obra definida en A-MC04 fácilmente integrable en el contrato de HAM.</td>
+        </tr>
+      <tr class="tot-row">
+        <td colspan="3">POTENCIAL DE AMPLIACIÓN ADICIONAL (SIN IVA)</td>
+        <td class="r">9.859,45 €</td>
+        <td class="r">33.482,65 €</td>
+        <td class="small">Proponer como anexo opcional a la constructora adjudicataria.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <footer>
+    <span>HAM Estructuras Metálicas · Dixis Recursos y Soluciones S.L. · Documento Interno Confidencial</span>
+    <span>Expediente P-2026-0072 · NEJ Ciutadella de Menorca (EXPTE AOB/2026/135)</span>
+  </footer>
+</div>
+</body>
+</html>
