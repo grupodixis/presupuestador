@@ -220,14 +220,16 @@ def create_excel():
     ws_int.cell(row=r_int, column=1, value="RESUMEN POR NATURALEZA DE RECURSOS").font = font_sec
     r_int += 1
     nature = [
-        ("Materiales e Insumos (acero, consumibles, pintura C5)", re["coste_materiales"]),
-        ("Mano de Obra Especializada (Taller + Obra en Pista 2 oficiales)", re["coste_mano_obra"]),
+        ("Materiales e Insumos (acero, consumibles, pintura C5-M compartida)", re["coste_materiales"]),
+        ("Mano de Obra Especializada (Taller en serie + Obra 2 mangas en pista)", re["coste_mano_obra"]),
         ("Plataforma Elevadora PEMP (prestada por cliente)", 0.0),
         ("Tramitaciones de Permisos AENA (por cuenta del cliente)", 0.0),
-        ("Desplazamientos furgón taller (2 días)", re["coste_medios_y_transporte"]),
-        ("COSTE DIRECTO TOTAL", re["coste_directo_total"]),
-        ("PRECIO VENTA OFERTADO (BASE IMPONIBLE 1 x 3.952,12 €)", re["venta_base_imponible"]),
-        ("BENEFICIO BRUTO ESTIMADO", re["beneficio_bruto"])
+        ("Desplazamientos furgón taller (3 jornadas encadenadas)", re["coste_medios_y_transporte"]),
+        ("COSTE DIRECTO TOTAL (2 MANGAS UNIFICADAS)", re["coste_directo_total"]),
+        (f"PRECIO VENTA OFERTADO (BASE IMPONIBLE {p['cantidad']} x {eur(p['precio_venta_unitario'])})", re["venta_base_imponible"]),
+        ("BENEFICIO BRUTO ESTIMADO", re["beneficio_bruto"]),
+        ("REFERENCIA 2 ACTUACIONES INDEPENDIENTES (2 x 3.952,12 €)", re["comparativa_2_independientes_base"]),
+        (f"AHORRO CLIENTE POR UNIFICACIÓN DE GASTOS COMUNES (-{re['ahorro_cliente_pct']:.1f}%)", re["ahorro_cliente_unificacion"])
     ]
     for lbl, val in nature:
         ws_int.cell(row=r_int, column=1, value=lbl).font = font_bold if "TOTAL" in lbl or "PRECIO" in lbl else font_regular
@@ -637,9 +639,10 @@ def create_html_and_pdf():
     </div>
 
     <div class="badge-bar">
-      <div class="badge">✔ Plataforma PEMP: Prestada por el cliente</div>
-      <div class="badge amber">✔ Permisos y ZRS: Gestión por el cliente</div>
-      <div class="badge">✔ Pintura: Bicomponente en obra (Norma HAM)</div>
+      <div class="badge">✔ Actuación en 2 Mangas (Gastos Comunes Unificados)</div>
+      <div class="badge">✔ PEMP: Prestada por cliente</div>
+      <div class="badge amber">✔ Permisos y ZRS: Cliente</div>
+      <div class="badge">✔ Pintura en obra (HAM)</div>
     </div>
 
     <div class="photos-grid">
@@ -681,7 +684,7 @@ def create_html_and_pdf():
 
     <div class="summary-box">
       <div class="summary-row">
-        <span>BASE IMPONIBLE (1 x {eur(p['precio_venta_unitario'])}):</span>
+        <span>BASE IMPONIBLE ({p['cantidad']} x {eur(p['precio_venta_unitario'])}):</span>
         <span class="bold">{eur(re['venta_base_imponible'])}</span>
       </div>
       <div class="summary-row">
@@ -753,21 +756,21 @@ def create_html_and_pdf():
   <meta charset="utf-8">
   <title>Estudio Técnico Interno {DATA['codigo']} — Manga Aeropuerto Menorca</title>
   <style>
-    @page {{ size: A4 landscape; margin: 8mm; }}
+    @page {{ size: A4 landscape; margin: 5mm 6mm; }}
     * {{ box-sizing: border-box; }}
     body {{
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       margin: 0;
       color: #1e293b;
-      font-size: 8.5pt;
-      line-height: 1.35;
+      font-size: 8pt;
+      line-height: 1.25;
       background: #f8fafc;
     }}
     .document-page {{
       width: 280mm;
       margin: 0 auto;
       background: #fff;
-      padding: 8mm 10mm;
+      padding: 6mm 8mm;
       box-shadow: 0 4px 15px rgba(0,0,0,0.08);
     }}
     @media print {{
@@ -777,52 +780,52 @@ def create_html_and_pdf():
     header {{
       background: #0f172a;
       color: #fff;
-      padding: 8px 14px;
-      border-radius: 6px;
+      padding: 6px 12px;
+      border-radius: 5px;
       border-bottom: 3px solid #b45309;
-      margin-bottom: 10px;
+      margin-bottom: 7px;
       display: flex;
       justify-content: space-between;
       align-items: center;
     }}
-    h1 {{ margin: 0; font-size: 13pt; color: #fff; }}
+    h1 {{ margin: 0; font-size: 12pt; color: #fff; }}
     .alert-banner {{
       background: #ecfdf5;
       border-left: 4px solid #059669;
-      padding: 6px 10px;
-      font-size: 8pt;
+      padding: 5px 8px;
+      font-size: 7.5pt;
       color: #065f46;
-      margin-bottom: 10px;
+      margin-bottom: 7px;
       border-radius: 4px;
     }}
     .kpi-grid {{
       display: grid;
       grid-template-columns: repeat(5, 1fr);
-      gap: 8px;
-      margin-bottom: 12px;
+      gap: 7px;
+      margin-bottom: 8px;
     }}
     .kpi-card {{
       background: #f1f5f9;
       border: 1px solid #cbd5e1;
       border-left: 3px solid #0f172a;
-      border-radius: 5px;
-      padding: 6px 8px;
+      border-radius: 4px;
+      padding: 4px 7px;
     }}
-    .kpi-title {{ font-size: 7.5pt; text-transform: uppercase; color: #64748b; font-weight: 700; }}
-    .kpi-val {{ font-size: 12pt; font-weight: 800; color: #0f172a; }}
+    .kpi-title {{ font-size: 7pt; text-transform: uppercase; color: #64748b; font-weight: 700; }}
+    .kpi-val {{ font-size: 11pt; font-weight: 800; color: #0f172a; }}
     .kpi-val.green {{ color: #15803d; }}
     .kpi-val.gold {{ color: #b45309; }}
     h2 {{
-      font-size: 9.5pt;
+      font-size: 8.8pt;
       color: #0f172a;
-      margin: 10px 0 5px 0;
-      border-bottom: 2px solid #b45309;
+      margin: 7px 0 4px 0;
+      border-bottom: 1.5px solid #b45309;
       padding-bottom: 2px;
       text-transform: uppercase;
     }}
-    table {{ width: 100%; border-collapse: collapse; margin-bottom: 10px; font-size: 8pt; }}
-    th {{ background: #0f172a; color: #fff; padding: 5px; text-align: left; }}
-    td {{ padding: 4.5px; border-bottom: 1px solid #e2e8f0; vertical-align: top; }}
+    table {{ width: 100%; border-collapse: collapse; margin-bottom: 7px; font-size: 7.5pt; }}
+    th {{ background: #0f172a; color: #fff; padding: 4px; text-align: left; }}
+    td {{ padding: 3.5px 4px; border-bottom: 1px solid #e2e8f0; vertical-align: top; }}
     .center {{ text-align: center; }}
     .right {{ text-align: right; }}
     .bold {{ font-weight: 700; }}
@@ -835,8 +838,8 @@ def create_html_and_pdf():
   <div class="document-page">
     <header>
       <div>
-        <h1>ESTUDIO TÉCNICO INTERNO Y ANÁLISIS DE COSTES — {DATA['codigo']} (REV 2)</h1>
-        <div style="font-size: 8pt; color: #cbd5e1;">HAM Estructuras Metálicas · Obra: Reparación Manga Pasarela (Aeropuerto de Menorca) · Concepto Único Cerrado</div>
+        <h1>ESTUDIO TÉCNICO INTERNO Y ANÁLISIS DE COSTES — {DATA['codigo']} (REV {DATA['version']})</h1>
+        <div style="font-size: 8pt; color: #cbd5e1;">HAM Estructuras Metálicas · Obra: Reparación Conjunta de 2 Mangas (Aeropuerto de Menorca) · Gastos Comunes Unificados</div>
       </div>
       <div style="text-align: right; font-size: 8pt; color: #fbbf24; font-weight: 700;">
         USO INTERNO EXCLUSIVO · NO ENTREGAR AL CLIENTE
@@ -844,11 +847,11 @@ def create_html_and_pdf():
     </header>
 
     <div class="alert-banner">
-      <strong>CONDICIONES CONFIRMADAS POR CLIENTE:</strong>
-      1. Presupuesto comercial agrupado en <strong>partida única cerrada: 1 x 3.952,12 €</strong> (Base).
-      2. <strong>Plataforma elevadora (PEMP):</strong> provista y prestada por el cliente (coste imputado = 0,00 €).
-      3. <strong>Permisos y acreditaciones aeroportuarias:</strong> gestionados por el cliente (coste imputado = 0,00 €).
-      4. <strong>Pintura:</strong> sistema bicomponente marino C5-M aplicado estrictamente en obra (prohibida pintura al horno según regla HAM).
+      <strong>CONDICIONES CONFIRMADAS REV {DATA['version']} (2 MANGAS UNIFICADAS):</strong>
+      1. Partida única optimizada: <strong>{p['cantidad']} ud × {eur(p['precio_venta_unitario'])} = {eur(re['venta_base_imponible'])}</strong> (Base) — ahorro al cliente de <strong>{eur(re['ahorro_cliente_unificacion'])} (-{re['ahorro_cliente_pct']:.1f}%)</strong> frente a 2 intervenciones independientes ({eur(re['comparativa_2_independientes_base'])}).
+      2. <strong>PEMP:</strong> prestada por el cliente (0,00 €).
+      3. <strong>Permisos ZRS:</strong> por cuenta del cliente (0,00 €).
+      4. <strong>Pintura:</strong> bicomponente C5-M aplicada en obra (nunca al horno).
     </div>
 
     <div class="kpi-grid">
@@ -935,12 +938,12 @@ def create_html_and_pdf():
         </table>
 
         <div style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 6px; padding: 10px; margin-top: 15px;">
-          <h3 style="margin: 0 0 6px 0; font-size: 8.5pt; color: #0f172a; text-transform: uppercase;">Puntos Clave de Ejecución y Rentabilidad</h3>
+          <h3 style="margin: 0 0 6px 0; font-size: 8.5pt; color: #0f172a; text-transform: uppercase;">Puntos Clave de Ejecución, Unificación y Rentabilidad</h3>
           <ul style="margin: 0; padding-left: 16px; font-size: 7.8pt; color: #475569; line-height: 1.4;">
-            <li><strong>Margen excelente:</strong> Con precio base de 3.952,12 € y sin repercutir coste de PEMP ni gestión de permisos, el beneficio bruto directo estimado asciende a <strong>2.212,12 €</strong> (55,97% sobre venta).</li>
-            <li><strong>Apeo previo imprescindible:</strong> Sustentar la guía telescópica con puntales regulables antes de cortar el tubo 80x80x4 mm para no alterar el rodamiento.</li>
-            <li><strong>Vigilancia de chispas y FOD:</strong> Mantas ignífugas perimetrales y barredora magnética al concluir cada jornada de corte y soldadura.</li>
-            <li><strong>Pintura:</strong> Imprimación epoxi de alto espesor y esmalte poliuretano bicomponente aplicado en obra, nunca al horno.</li>
+            <li><strong>Rentabilidad preservada tras unificación:</strong> Con 2 mangas a 3.260,00 €/ud (6.520,00 € base), el beneficio bruto sube a <strong>{eur(re['beneficio_bruto'])}</strong> ({re['margen_sobre_venta_pct']:.2f}% s/venta), mejorando el margen unitario mientras el cliente ahorra {eur(re['ahorro_cliente_unificacion'])} (-{re['ahorro_cliente_pct']:.1f}%).</li>
+            <li><strong>Gastos comunes unificados:</strong> Preparación de tubos y cartelas en lote único en taller (-2 h), optimización de accesos/controles y despliegue de equipos en pista (-6 h equipo), 1 desplazamiento menos (-22 €), kit de pintura C5-M compartido (-45 €) y equipos FOD/ignífugos reutilizados (-25 €).</li>
+            <li><strong>Apeo previo imprescindible:</strong> Sustentar cada guía telescópica con puntales regulables antes de cortar el tubo 80x80x4 mm para no alterar el eje de rodadura.</li>
+            <li><strong>Pintura HAM (regla estricta):</strong> Imprimación epoxi de alto espesor y esmalte poliuretano bicomponente aplicado en obra, nunca al horno.</li>
           </ul>
         </div>
       </div>

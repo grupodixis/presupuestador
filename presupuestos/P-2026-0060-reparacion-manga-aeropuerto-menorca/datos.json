@@ -1,11 +1,13 @@
 {
   "codigo": "P-2026-0060",
-  "referencia": "PRE-2026-1117-MANGA-AEROPUERTO-MENORCA-REV2",
-  "version": "2.0",
-  "fecha": "17 de noviembre de 2026",
+  "referencia": "PRE-2026-1211-MANGA-AEROPUERTO-MENORCA-REV3",
+  "version": "3.0",
+  "fecha": "11 de diciembre de 2026",
   "validez_dias": 30,
   "forma_pago": "100% a la aceptación del presupuesto (o según condiciones contractuales acordadas)",
-  "plazo_ejecucion_estimado": "2 jornadas de trabajo en ventana horaria coordinada sin vuelos",
+  "plazo_ejecucion_estimado": "3 a 4 jornadas consecutivas en ventanas horarias coordinadas sin vuelos",
+  "numero_mangas": 2,
+  "referencia_unitaria_1_manga": 3952.12,
   "cliente": {
     "empresa": "EFS MTO Y SERV.TEC.SLU Y COMSA INST.Y SIST.IND.S.A.U. UTE DEA 254/25",
     "nombre_comercial": "UTE EFS COMSA DEA 254-25",
@@ -17,7 +19,7 @@
     "pais": "España",
     "email": "ygarcia@adelte.com",
     "atencion": "Att. Y. García (ygarcia@adelte.com)",
-    "obra": "Reparación estructural de manga de embarque en plataforma de aeronaves",
+    "obra": "Reparación estructural de dos (2) mangas de embarque en plataforma de aeronaves",
     "emplazamiento": "Aeropuerto de Menorca (MAH) - Plataforma Lado Aire (Pista / Apron)",
     "direccion_obra": "Carretera de Sant Climent, s/n, 07712 Mahón (Menorca)"
   },
@@ -32,10 +34,10 @@
     "web": "https://www.hamenorca.com"
   },
   "proyecto": {
-    "titulo": "Reparación Estructural de Manga/Pasarela de Acceso a Aeronaves: Sustitución de Tubo 80x80x4 (1.300 mm) y Reconstrucción de Soporte de Guía Industrial",
-    "descripcion": "Trabajos especializados de reparación estructural y mecánica en el chasis inferior de la pasarela telescópica de acceso a aeronaves (manga) en plataforma de pista del Aeropuerto de Menorca, con plus de complicación alta y trabajos en altura. Incluye apeo y sujeción provisional de la guía industrial para preservar alineación, corte y saneado de tubo 80x80x4 mm colapsado (L=1.300 mm), suministro y montaje de nuevo tubo 80x80x4 mm en acero laminado S275JR, enderezado y refuerzo de soporte de guía con reposición de pernería 8.8 e inox A4, soldadura estructural continua en posición cornisa/bajo techo, pantallas ignífugas de contención de chispas, vigilancia de fuego y protocolo continuo FOD de barrido magnético, y tratamiento anticorrosivo mediante imprimación epoxi y acabado poliuretano alifático bicomponente C5-M aplicado en obra (sin secado al horno). Plataforma elevadora (PEMP) prestada por el cliente y tramitaciones de acceso aeroportuario por cuenta del cliente.",
+    "titulo": "Reparación Estructural Conjunta de Dos (2) Mangas/Pasarelas de Acceso a Aeronaves (Gastos Comunes Unificados): Sustitución de Tubo 80x80x4 (1.300 mm/ud) y Reconstrucción de Soportes de Guía Industrial",
+    "descripcion": "Trabajos especializados de reparación estructural y mecánica en el chasis inferior de dos (2) pasarelas telescópicas de acceso a aeronaves (mangas) en plataforma de pista del Aeropuerto de Menorca, ejecutados de forma continuada con unificación de gastos comunes (preparación de taller en serie, implantación en pista, equipos de soldadura y FOD, pintura bicomponente C5-M y logística). Incluye en cada manga: apeo y sujeción provisional de la guía industrial, corte y saneado de tubo 80x80x4 mm colapsado (L=1.300 mm), suministro y montaje de nuevo tubo 80x80x4 mm en acero laminado S275JR, enderezado y refuerzo de soporte de guía con reposición de pernería 8.8 e inox A4, soldadura estructural continua en posición cornisa/bajo techo, pantallas ignífugas, vigilancia de fuego y protocolo FOD permanente, y tratamiento anticorrosivo mediante imprimación epoxi y acabado poliuretano alifático bicomponente C5-M aplicado en obra (nunca al horno). Plataforma elevadora (PEMP) prestada por el cliente y tramitaciones de acceso aeroportuario por cuenta del cliente.",
     "material_base": "Acero laminado estructural S275JR",
-    "clasificacion_dificultad": "Complejidad Muy Alta (Trabajo en altura sobre pista activa, soldadura bajo techo, contención de chispas y protocolo FOD permanente)",
+    "clasificacion_dificultad": "Complejidad Muy Alta (Trabajo en altura sobre pista activa en 2 mangas, soldadura bajo techo, contención de chispas y protocolo FOD permanente)",
     "sistema_pintura": "Preparación mecánica St 3 + Imprimación epoxídica anticorrosiva de alto espesor + Esmalte de poliuretano alifático bicomponente de exterior categoría C5-M (acabado en obra, nunca al horno)"
   },
   "condiciones_operativas_especiales": {
@@ -45,54 +47,57 @@
   "partidas_cliente": [
     {
       "codigo": "01.01",
-      "concepto": "Reparación estructural de manga de acceso a aeronaves: sustitución de tubo 80x80x4 (1.300 mm), reparación de soporte de guía industrial y acabado de pintura bicomponente en obra",
-      "descripcion": "Ejecución completa en una única partida a tanto alzado de los trabajos de reparación estructural, ajuste mecánico y protección anticorrosiva en el chasis inferior de la pasarela telescópica de embarque de aeronaves en pista activa del Aeropuerto de Menorca, con plus de complicación alta. Incluye:\n• Apeo, calzado y sustentación provisional de la guía industrial para asegurar la invariabilidad geométrica y de cota de deslizamiento.\n• Corte por amoladora/oxicorte y saneado del tramo tubular colapsado de 80x80x4 mm en longitud de 1.300 mm.\n• Suministro, preparación en taller y colocación de nuevo tubo estructural de 80x80x4 mm en acero laminado S275JR (L = 1.300 mm) con biseles y desbarbado.\n• Enderezado, reconstrucción geométrica y refuerzo estructural del soporte/ménsula de la guía industrial mediante pletinas y cartelas de acero S275, y sustitución de pernería por tornillería de alta resistencia galvanizada clase 8.8 e inoxidable A4.\n• Soldadura estructural corrida al arco con electrodo básico homologado en posición forzada bajo chasis.\n• Medidas preventivas y de seguridad: pantallas ignífugas de protección perimetral contra chispas, dotación de extintores y protocolo continuo de mitigación FOD (Foreign Object Debris) mediante aspiración y barrido magnético permanente de restos metálicos.\n• Tratamiento anticorrosivo C5-M en obra: preparación mecánica de superficies grado St 3, aplicación a brocha/rodillo de imprimación epoxídica anticorrosiva de alto espesor (≥ 80 µm) y 2 capas de esmalte de acabado de poliuretano alifático bicomponente de intemperie (acabado en obra, nunca al horno conforme a las normas de fabricación de HAM).\n\n(Nota: La plataforma elevadora PEMP es provista y prestada por el cliente. Las acreditaciones ZRS y trámites de permisos aeroportuarios son gestionados directamente por el cliente).",
+      "concepto": "Reparación estructural en DOS (2) mangas de acceso a aeronaves (gastos comunes unificados): sustitución de tubo 80x80x4 (1.300 mm/ud), reparación de soporte de guía industrial y acabado de pintura bicomponente en obra",
+      "descripcion": "Ejecución completa en actuación conjunta y continuada sobre dos (2) pasarelas telescópicas de embarque en pista activa del Aeropuerto de Menorca, con precio unitario optimizado mediante la unificación de gastos comunes de movilización, implantación en pista, preparación de taller en serie, medios de protección y sistema de pintura. Incluye para cada una de las 2 mangas:\n• Apeo, calzado y sustentación provisional de la guía industrial para garantizar la invariabilidad geométrica y de cota de deslizamiento.\n• Corte controlado y saneado del tramo tubular colapsado de 80x80x4 mm en longitud de 1.300 mm por manga.\n• Suministro, preparación en taller y colocación de nuevo tubo estructural de 80x80x4 mm en acero laminado S275JR (L = 1.300 mm/ud) con biseles y desbarbado.\n• Enderezado, reconstrucción geométrica y refuerzo del soporte/ménsula de guía industrial mediante pletinas y cartelas de acero S275, con nueva pernería galvanizada clase 8.8 e inoxidable A4.\n• Soldadura estructural corrida al arco con electrodo básico homologado en posición forzada bajo chasis.\n• Seguridad operacional unificada: pantallas ignífugas contra chispas, dotación de extintores y protocolo continuo FOD (Foreign Object Debris) mediante aspiración y barrido magnético permanente.\n• Tratamiento anticorrosivo C5-M en obra: limpieza mecánica St 3, imprimación epoxídica de alto espesor (≥ 80 µm) y 2 capas de esmalte de poliuretano alifático bicomponente de intemperie (acabado en obra, nunca al horno conforme a criterio HAM).\n\n(Nota: Precio bonificado condicionado a ejecución coordinada de ambas mangas en la misma intervención. Plataforma PEMP prestada por el cliente; acreditaciones ZRS y permisos aeroportuarios gestionados por el cliente).",
       "unidad": "ud",
-      "cantidad": 1,
-      "precio_venta_unitario": 3952.12,
-      "subtotal": 3952.12
+      "cantidad": 2,
+      "precio_venta_unitario": 3260.00,
+      "subtotal": 6520.00
     }
   ],
   "desglose_costes_internos": {
     "materiales": [
-      { "concepto": "Tubo estructural 80x80x4 mm acero laminado S275JR (L=1.300 mm + corte/mermas)", "unidad": "ml", "cantidad": 1.5, "coste_unit": 22.00, "total": 33.00 },
-      { "concepto": "Pletinas S275 y cartelas de refuerzo de soporte de guía (chapa 6 y 8 mm)", "unidad": "kg", "cantidad": 15.0, "coste_unit": 3.20, "total": 48.00 },
-      { "concepto": "Tornillería alta resistencia galvanizada 8.8 + inox A4 con tuercas autoblocantes", "unidad": "juego", "cantidad": 1, "coste_unit": 25.00, "total": 25.00 },
-      { "concepto": "Consumibles de soldadura y corte (electrodos básicos homologados, discos corte/desbaste)", "unidad": "pa", "cantidad": 1, "coste_unit": 50.00, "total": 50.00 },
-      { "concepto": "Pintura C5-M: Imprimación epoxi bicomponente + Esmalte poliuretano alifático bicomponente", "unidad": "kit", "cantidad": 1, "coste_unit": 65.00, "total": 65.00 },
-      { "concepto": "Seguridad y FOD (pantallas ignífugas, mantas soldadura, recambios aspiración/barrido)", "unidad": "pa", "cantidad": 1, "coste_unit": 35.00, "total": 35.00 }
+      { "concepto": "Tubo estructural 80x80x4 mm acero laminado S275JR (2 x 1.300 mm + corte/mermas)", "unidad": "ml", "cantidad": 3.0, "coste_unit": 22.00, "total": 66.00 },
+      { "concepto": "Pletinas S275 y cartelas de refuerzo para 2 soportes de guía (chapa 6 y 8 mm)", "unidad": "kg", "cantidad": 30.0, "coste_unit": 3.20, "total": 96.00 },
+      { "concepto": "Tornillería alta resistencia galvanizada 8.8 + inox A4 con tuercas autoblocantes (2 mangas)", "unidad": "juego", "cantidad": 2, "coste_unit": 25.00, "total": 50.00 },
+      { "concepto": "Consumibles de soldadura y corte (electrodos básicos homologados, discos — lote conjunto)", "unidad": "pa", "cantidad": 1, "coste_unit": 85.00, "total": 85.00 },
+      { "concepto": "Pintura C5-M compartida: Imprimación epoxi + Esmalte poliuretano bicomponente + útiles", "unidad": "kit", "cantidad": 1, "coste_unit": 85.00, "total": 85.00 },
+      { "concepto": "Seguridad y FOD unificados (pantallas ignífugas, mantas soldadura, aspiración/barrido)", "unidad": "pa", "cantidad": 1, "coste_unit": 45.00, "total": 45.00 }
     ],
     "mano_de_obra": [
-      { "concepto": "Oficial 1º soldador/cerrajero en taller (preparación piezas, corte y biselado): 4 h x 40 €/h", "horas": 4.0, "tarifa": 40.00, "total": 160.00 },
-      { "concepto": "Oficial 1º soldador homologado en pista (trabajo en altura bajo manga, soldadura posicional): 16 h x 45 €/h", "horas": 16.0, "tarifa": 45.00, "total": 720.00 },
-      { "concepto": "Oficial 2º / Montador en pista (apeo, ajuste, vigilancia de fuego FOD y pintura): 16 h x 35 €/h", "horas": 16.0, "tarifa": 35.00, "total": 560.00 }
+      { "concepto": "Oficial 1º en taller (preparación en serie de piezas para las 2 mangas, corte y biselado): 6 h x 40 €/h", "horas": 6.0, "tarifa": 40.00, "total": 240.00 },
+      { "concepto": "Oficial 1º soldador homologado en pista (2 mangas encadenadas, unificando accesos/implantación): 26 h x 45 €/h", "horas": 26.0, "tarifa": 45.00, "total": 1170.00 },
+      { "concepto": "Oficial 2º / Montador en pista (apeos, ajustes, vigilancia FOD y pintura de ambas mangas): 26 h x 35 €/h", "horas": 26.0, "tarifa": 35.00, "total": 910.00 }
     ],
     "medios_auxiliares_y_transporte": [
-      { "concepto": "Plataforma elevadora PEMP (suministrada y prestada por el cliente)", "dias": 2, "coste_unit": 0.00, "total": 0.00 },
-      { "concepto": "Desplazamientos furgón taller equipado a plataforma aeroportuaria (2 días)", "dias": 2, "coste_unit": 22.00, "total": 44.00 }
+      { "concepto": "Plataforma elevadora PEMP (suministrada y prestada por el cliente para las 2 mangas)", "dias": 3, "coste_unit": 0.00, "total": 0.00 },
+      { "concepto": "Desplazamientos furgón taller equipado a plataforma aeroportuaria (ejecución continuada 3 jornadas)", "dias": 3, "coste_unit": 22.00, "total": 66.00 }
     ]
   },
   "resumen_economico": {
-    "coste_materiales": 256.00,
-    "coste_mano_obra": 1440.00,
-    "coste_medios_y_transporte": 44.00,
-    "coste_directo_total": 1740.00,
-    "venta_base_imponible": 3952.12,
-    "beneficio_bruto": 2212.12,
-    "margen_sobre_venta_pct": 55.97,
-    "margen_sobre_coste_pct": 127.13,
+    "coste_materiales": 427.00,
+    "coste_mano_obra": 2320.00,
+    "coste_medios_y_transporte": 66.00,
+    "coste_directo_total": 2813.00,
+    "venta_base_imponible": 6520.00,
+    "beneficio_bruto": 3707.00,
+    "margen_sobre_venta_pct": 56.86,
+    "margen_sobre_coste_pct": 131.78,
     "tipo_iva_pct": 21.0,
-    "importe_iva": 829.95,
-    "total_presupuesto_con_iva": 4782.07
+    "importe_iva": 1369.20,
+    "total_presupuesto_con_iva": 7889.20,
+    "comparativa_2_independientes_base": 7904.24,
+    "ahorro_cliente_unificacion": 1384.24,
+    "ahorro_cliente_pct": 17.51
   },
   "condiciones_generales": [
-    "Presupuesto cerrado en partida única a tanto alzado (1 ud x 3.952,12 €).",
-    "Validez de la oferta: 30 días a partir de la fecha de emisión.",
-    "Forma de pago: 100% a la aceptación del presupuesto mediante transferencia bancaria (o según acuerdo contractual).",
-    "La plataforma elevadora (PEMP) para la ejecución de los trabajos en altura bajo la manga es aportada y prestada por el cliente a pie de obra.",
-    "La gestión y obtención de las acreditaciones de seguridad ZRS, autorizaciones de vehículos y permisos de acceso al recinto aeroportuario corren por cuenta y gestión directa del cliente.",
-    "Se incluye toda la maquinaria autónoma de soldadura, herramientas especializadas, consumibles y EPIs para trabajos en altura.",
-    "Se garantiza la total limpieza y retirada de restos metálicos mediante protocolo estricto FOD (Foreign Object Debris) de AENA.",
-    "Acabado de pintura realizado en obra mediante imprimación epoxi y esmalte de poliuretano bicomponente marino C5-M, sin secado al horno conforme a las normas de fabricación de HAM."
+    "Presupuesto para actuación conjunta en 2 mangas (2 ud x 3.260,00 € = 6.520,00 € base), con gastos comunes unificados.",
+    "El precio optimizado está condicionado a la ejecución encadenada/coordinada de ambas mangas en la misma campaña.",
+    "Validez de la oferta: 30 días a partir de la fecha de emisión. Forma de pago: 100% a aceptación (o según acuerdo).",
+    "La plataforma elevadora (PEMP) para los trabajos en altura es aportada y prestada por el cliente a pie de manga.",
+    "Las acreditaciones de seguridad ZRS, pases de vehículos y permisos aeroportuarios corren por cuenta y gestión del cliente.",
+    "Incluye maquinaria autónoma de soldadura, herramientas especializadas, consumibles y EPIs de trabajos en altura.",
+    "Se garantiza limpieza integral y retirada de restos metálicos mediante protocolo estricto FOD de AENA en ambas mangas.",
+    "Pintura aplicada estrictamente en obra (imprimación epoxi + esmalte poliuretano bicomponente C5-M, nunca al horno)."
   ]
 }
