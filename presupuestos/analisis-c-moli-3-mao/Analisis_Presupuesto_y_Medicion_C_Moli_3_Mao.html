@@ -1,0 +1,1493 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Análisis de Presupuesto y Medición — C/ Molí, 3, Maó</title>
+<style>
+  @page {
+    size: A4 portrait;
+    margin: 16mm 14mm 17mm 14mm;
+    @bottom-left {
+      content: "Análisis de Presupuesto y Medición · Rehabilitación C/ Molí, 3, Maó (Menorca)";
+      font-family: 'Segoe UI', Arial, sans-serif;
+      font-size: 7.5pt;
+      color: #718096;
+    }
+    @bottom-right {
+      content: "Página " counter(page) " de " counter(pages);
+      font-family: 'Segoe UI', Arial, sans-serif;
+      font-size: 7.5pt;
+      color: #718096;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+    color: #1a202c;
+    font-size: 9.2pt;
+    line-height: 1.45;
+    margin: 0;
+    background: #fff;
+  }
+
+  /* Cabecera corporativa */
+  .doc-header {
+    background: linear-gradient(135deg, #0f2942 0%, #1b4965 100%);
+    color: #fff;
+    padding: 20px 24px;
+    border-radius: 6px;
+    margin-bottom: 16px;
+  }
+  .doc-kicker {
+    font-size: 8pt;
+    text-transform: uppercase;
+    letter-spacing: 1.4px;
+    color: #90cdf4;
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
+  .doc-title {
+    font-size: 18pt;
+    font-weight: 800;
+    margin: 0 0 4px 0;
+    letter-spacing: -0.2px;
+  }
+  .doc-subtitle {
+    font-size: 10pt;
+    color: #e2e8f0;
+    margin: 0 0 14px 0;
+  }
+  .meta-grid {
+    display: table;
+    width: 100%;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    padding-top: 10px;
+    font-size: 8.3pt;
+  }
+  .meta-cell {
+    display: table-cell;
+    width: 25%;
+    vertical-align: top;
+    padding-right: 8px;
+  }
+  .meta-label {
+    display: block;
+    font-size: 7pt;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: #90cdf4;
+    margin-bottom: 2px;
+  }
+  .meta-val {
+    font-weight: 600;
+    color: #fff;
+  }
+
+  /* KPI cards */
+  .kpi-row {
+    display: table;
+    width: 100%;
+    border-spacing: 8px 0;
+    margin: 0 -8px 14px -8px;
+  }
+  .kpi-card {
+    display: table-cell;
+    width: 25%;
+    background: #f8fafc;
+    border: 1px solid #cbd5e0;
+    border-top: 3.5px solid #1b4965;
+    border-radius: 5px;
+    padding: 10px 12px;
+    vertical-align: top;
+  }
+  .kpi-card.alert { border-top-color: #c53030; background: #fff5f5; border-color: #feb2b2; }
+  .kpi-card.warn { border-top-color: #dd6b20; background: #fffaf0; border-color: #fbd38d; }
+  .kpi-card.info { border-top-color: #2b6cb0; background: #ebf8ff; border-color: #bee3f8; }
+  .kpi-label {
+    font-size: 7.3pt;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #4a5568;
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
+  .kpi-value {
+    font-size: 13.5pt;
+    font-weight: 800;
+    color: #1a202c;
+    line-height: 1.15;
+  }
+  .kpi-card.alert .kpi-value { color: #9b2c2c; }
+  .kpi-card.info .kpi-value { color: #1a365d; }
+  .kpi-card.warn .kpi-value { color: #9c4221; }
+  .kpi-sub {
+    font-size: 7.5pt;
+    color: #4a5568;
+    margin-top: 4px;
+  }
+
+  /* Secciones */
+  h2 {
+    font-size: 12pt;
+    color: #0f2942;
+    border-bottom: 2px solid #0f2942;
+    padding-bottom: 4px;
+    margin: 18px 0 10px 0;
+    page-break-after: avoid;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+  }
+  h3 {
+    font-size: 10pt;
+    color: #1b4965;
+    margin: 12px 0 6px 0;
+    page-break-after: avoid;
+  }
+  p { margin: 0 0 8px 0; text-align: justify; }
+
+  /* Callouts */
+  .callout {
+    background: #f7fafc;
+    border-left: 4px solid #1b4965;
+    padding: 10px 14px;
+    border-radius: 0 4px 4px 0;
+    margin: 10px 0 12px 0;
+    page-break-inside: avoid;
+  }
+  .callout.danger { background: #fff5f5; border-left-color: #c53030; }
+  .callout.warning { background: #fffaf0; border-left-color: #dd6b20; }
+  .callout.success { background: #f0fff4; border-left-color: #2f855a; }
+  .callout-title {
+    font-weight: 700;
+    color: #0f2942;
+    margin-bottom: 4px;
+    font-size: 9.3pt;
+  }
+  .callout.danger .callout-title { color: #9b2c2c; }
+  .callout.warning .callout-title { color: #9c4221; }
+  .callout.success .callout-title { color: #22543d; }
+
+  /* Chart box */
+  .chart-box {
+    border: 1px solid #cbd5e0;
+    border-radius: 5px;
+    padding: 12px 14px 8px 14px;
+    background: #fcfdff;
+    margin: 10px 0 14px 0;
+    page-break-inside: avoid;
+  }
+  .chart-title {
+    font-size: 9pt;
+    font-weight: 700;
+    color: #0f2942;
+    margin-bottom: 8px;
+  }
+
+  /* Tables */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 8px 0 14px 0;
+    font-size: 8.1pt;
+  }
+  thead { display: table-header-group; }
+  tr { page-break-inside: avoid; }
+  th {
+    background: #0f2942;
+    color: #fff;
+    font-weight: 700;
+    padding: 6px 6px;
+    border: 1px solid #0f2942;
+    text-align: left;
+    font-size: 7.6pt;
+    letter-spacing: 0.2px;
+  }
+  td {
+    padding: 5px 6px;
+    border: 1px solid #cbd5e0;
+    vertical-align: top;
+  }
+  tbody tr:nth-child(even) { background: #f8fafc; }
+  .tr { text-align: right; white-space: nowrap; }
+  .tc { text-align: center; }
+  .mono { font-family: Consolas, 'Courier New', monospace; font-size: 7.7pt; }
+  .subnote { font-size: 7.2pt; color: #4a5568; margin-top: 2px; line-height: 1.3; }
+  .total-row td {
+    background: #edf2f7 !important;
+    border-top: 2px solid #0f2942;
+    border-bottom: 2px solid #0f2942;
+    font-size: 8.4pt;
+    padding: 7px 6px;
+  }
+  .cap-header-row { page-break-after: avoid; break-after: avoid; }
+  .page-break-row { page-break-before: always; break-before: page; }
+  .cap-header-row td {
+    background: #e2e8f0 !important;
+    color: #0f2942;
+    font-weight: 800;
+    font-size: 7.9pt;
+    padding: 6px 8px;
+    border-top: 1.5px solid #1b4965;
+  }
+  .neg { color: #c53030; }
+  .warn { color: #c05621; }
+  .pos { color: #2f855a; }
+
+  /* Badges */
+  .badge {
+    display: inline-block;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 7pt;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .badge-red { background: #fed7d7; color: #9b2c2c; border: 1px solid #feb2b2; }
+  .badge-orange { background: #feebc8; color: #9c4221; border: 1px solid #fbd38d; }
+  .badge-yellow { background: #fefcbf; color: #975a16; border: 1px solid #f6e05e; }
+  .badge-green { background: #c6f6d5; color: #22543d; border: 1px solid #9ae6b4; }
+
+  /* Focus cards Top 10 */
+  .focus-card {
+    border: 1px solid #cbd5e0;
+    border-left: 4px solid #c53030;
+    border-radius: 4px;
+    padding: 8px 11px;
+    margin-bottom: 8px;
+    background: #fff;
+    page-break-inside: avoid;
+  }
+  .focus-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    font-size: 8.8pt;
+    margin-bottom: 4px;
+    gap: 10px;
+  }
+  .focus-num {
+    display: inline-block;
+    background: #c53030;
+    color: #fff;
+    font-weight: 800;
+    font-size: 7.4pt;
+    padding: 1px 5px;
+    border-radius: 3px;
+    margin-right: 4px;
+  }
+  .focus-money { font-size: 8.2pt; white-space: nowrap; }
+  .focus-meta {
+    font-size: 7.7pt;
+    color: #4a5568;
+    background: #f7fafc;
+    padding: 3px 7px;
+    border-radius: 3px;
+    margin-bottom: 5px;
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .focus-desc {
+    margin: 0;
+    font-size: 8.2pt;
+    color: #2d3748;
+    text-align: justify;
+  }
+
+  /* Incidencias de medición */
+  .inc-grid {
+    display: table;
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 7px;
+  }
+  .inc-item {
+    border: 1px solid #cbd5e0;
+    border-left: 4px solid #dd6b20;
+    border-radius: 4px;
+    padding: 6.5px 10px;
+    background: #fffdf9;
+    margin-bottom: 6px;
+    page-break-inside: avoid;
+  }
+  .inc-item.err { border-left-color: #c53030; background: #fff9f9; }
+  .inc-title { font-weight: 700; font-size: 8.5pt; color: #1a202c; margin-bottom: 2px; }
+  .inc-body { font-size: 8pt; color: #2d3748; margin: 0; line-height: 1.38; }
+
+  /* Listas */
+  ul, ol { margin: 4px 0 10px 0; padding-left: 18px; }
+  li { margin-bottom: 4px; text-align: justify; }
+
+  .page-break { page-break-before: always; }
+
+  /* Tabla pequeña para escenarios */
+  .compact-table th, .compact-table td { font-size: 8.2pt; padding: 6px 8px; }
+  .small-table th, .small-table td { font-size: 7.4pt; padding: 4px 4.5px; }
+</style>
+</head>
+<body>
+
+<!-- CABECERA -->
+<div class="doc-header">
+  <div class="doc-kicker">Informe Técnico-Económico de Auditoría · Mercado de Construcción en Menorca</div>
+  <div class="doc-title">ANÁLISIS DE PRESUPUESTO Y MEDICIÓN</div>
+  <div class="doc-subtitle">Obra de Rehabilitación Integral (Estructura, Cubierta, Fachada e Instalaciones) — <strong>C/ Molí, 3, Maó (Menorca)</strong></div>
+  <div class="meta-grid">
+    <div class="meta-cell">
+      <span class="meta-label">Oferta Analizada</span>
+      <span class="meta-val">Cirlan Inversiones S.L.</span>
+    </div>
+    <div class="meta-cell">
+      <span class="meta-label">Fecha Oferta / Análisis</span>
+      <span class="meta-val">29/09/2026 · Rev. Dic. 2026</span>
+    </div>
+    <div class="meta-cell">
+      <span class="meta-label">Alcance Auditado</span>
+      <span class="meta-val">8 Capítulos · 50 Partidas</span>
+    </div>
+    <div class="meta-cell">
+      <span class="meta-label">Importe Ofertado (s/ IVA)</span>
+      <span class="meta-val">276.604,68 €</span>
+    </div>
+  </div>
+</div>
+
+<!-- KPI ROW -->
+<div class="kpi-row">
+  <div class="kpi-card">
+    <div class="kpi-label">Presupuesto Ofertado</div>
+    <div class="kpi-value">276.605 €</div>
+    <div class="kpi-sub">GG+BI en precios unitarios · Sin IVA indicado</div>
+  </div>
+  <div class="kpi-card info">
+    <div class="kpi-label">Rango Mercado Menorca</div>
+    <div class="kpi-value">135.414 € – 203.976 €</div>
+    <div class="kpi-sub">Valor medio de referencia: <strong>169.695 €</strong></div>
+  </div>
+  <div class="kpi-card alert">
+    <div class="kpi-label">Sobreprecio Estimado</div>
+    <div class="kpi-value">+106.910 € (+63,0 %)</div>
+    <div class="kpi-sub">Incluso vs. techo mercado: <strong>+72.629 € (+35,6 %)</strong></div>
+  </div>
+  <div class="kpi-card warn">
+    <div class="kpi-label">Alertas Detectadas</div>
+    <div class="kpi-value">22 críticas · 6 med.</div>
+    <div class="kpi-sub">22 partidas &gt;+45 % · 49.335 € (17,8 %) en PA opacas</div>
+  </div>
+</div>
+
+<!-- VEREDICTO -->
+<div class="callout danger">
+  <div class="callout-title">CONCLUSIÓN EJECUTIVA: EXISTEN SOBREPRECIOS MUY SEVEROS E INCIDENCIAS DE MEDICIÓN</div>
+  El presupuesto ofertado por Cirlan Inversiones S.L. (<strong>276.604,68 €</strong> sin IVA) presenta una <strong>desviación media del +63,0 % (+106.909,92 €)</strong> respecto a los precios reales de contrata en Menorca para las mismas mediciones, superando en <strong>+72.629,03 € (+35,6 %)</strong> incluso el <strong>techo de mercado insular</strong> (escenario conservador con sobrecoste de insularidad, logística de casco urbano de Maó y margen de contrata incluidos). El sobrecoste se concentra principalmente en el <strong>acero estructural</strong> (9,10 €/kg instalado), el <strong>apuntalamiento</strong> (medido vigueta a vigueta × 4 plantas), la <strong>instalación eléctrica</strong> (+302 %), las <strong>partidas alzadas sin desglose</strong> (49.335,22 €) y los trabajos de fachada y acabados. <strong>No se recomienda la adjudicación en los términos actuales</strong> sin una revisión profunda de precios, corrección de errores de medición y solicitud de ofertas comparativas.
+</div>
+
+<h2>1. Metodología y Marco de Referencia en Menorca (2025–2026)</h2>
+<p>Para realizar una comparación justa y defendible frente a la constructora y la Dirección Facultativa, todas las partidas han sido contrastadas contra <strong>precios reales de contrata directa en Menorca (venta sin IVA, incluyendo Gastos Generales y Beneficio Industrial)</strong>, dado que el presupuesto analizado iguala el PEM y el Presupuesto de Contrata (276.604,68 €) integrando el margen directamente en cada precio unitario.</p>
+<p>Los rangos de referencia (Mínimo–Máximo) incorporan explícitamente las particularidades del mercado menorquín en 2025–2026: <strong>sobrecoste estructural de insularidad (+15 % a +25 % sobre península)</strong> por transporte marítimo de acero, perfiles, carpinterías y morteros técnicos; disponibilidad limitada de mano de obra cualificada local; exigencias anticorrosivas por ambiente salino marino (clases C4/C5); compatibilidad con fábrica de marès; y restricciones logísticas propias de una obra de rehabilitación en el núcleo urbano de Maó.</p>
+<p>Criterio de clasificación (semáforo frente al valor medio de referencia en Menorca): <span class="badge badge-red">Sobreprecio crítico (&gt; +45 %)</span> &nbsp; <span class="badge badge-orange">Elevado (+20 % a +45 %)</span> &nbsp; <span class="badge badge-yellow">Banda alta (+5 % a +20 %)</span> &nbsp; <span class="badge badge-green">En mercado / económico (≤ +5 %)</span>. Del total de 50 partidas: <strong>22 están en nivel crítico</strong>, <strong>9 en nivel elevado</strong>, <strong>9 en banda alta</strong> y <strong>10 en precio de mercado o económico</strong>.</p>
+
+<h2>2. Resumen Comparativo por Capítulos</h2>
+<div class="chart-box">
+  <div class="chart-title">Comparativa Gráfica por Capítulo: Presupuesto Ofertado vs. Referencia de Mercado en Menorca (€ sin IVA)</div>
+  <svg viewBox="0 0 720 332" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:'Segoe UI',Arial,sans-serif;">
+<rect x="205" y="4" width="12" height="10" rx="2" fill="#c53030"/>
+<text x="222" y="13" font-size="10" fill="#2d3748" font-weight="600">Presupuesto Ofertado (Cirlan)</text>
+<rect x="395" y="4" width="12" height="10" rx="2" fill="#2b6cb0"/>
+<text x="412" y="13" font-size="10" fill="#2d3748" font-weight="600">Referencia Media Menorca (con horquilla Mín–Máx)</text>
+<line x1="205.0" y1="24" x2="205.0" y2="310" stroke="#e2e8f0" stroke-width="1"/>
+<text x="205.0" y="324" font-size="9" fill="#718096" text-anchor="middle">0k €</text>
+<line x1="285.3" y1="24" x2="285.3" y2="310" stroke="#e2e8f0" stroke-width="1"/>
+<text x="285.3" y="324" font-size="9" fill="#718096" text-anchor="middle">30k €</text>
+<line x1="365.6" y1="24" x2="365.6" y2="310" stroke="#e2e8f0" stroke-width="1"/>
+<text x="365.6" y="324" font-size="9" fill="#718096" text-anchor="middle">60k €</text>
+<line x1="446.0" y1="24" x2="446.0" y2="310" stroke="#e2e8f0" stroke-width="1"/>
+<text x="446.0" y="324" font-size="9" fill="#718096" text-anchor="middle">90k €</text>
+<line x1="526.3" y1="24" x2="526.3" y2="310" stroke="#e2e8f0" stroke-width="1"/>
+<text x="526.3" y="324" font-size="9" fill="#718096" text-anchor="middle">120k €</text>
+<line x1="606.6" y1="24" x2="606.6" y2="310" stroke="#e2e8f0" stroke-width="1"/>
+<text x="606.6" y="324" font-size="9" fill="#718096" text-anchor="middle">150k €</text>
+<text x="197" y="43" font-size="9.5" fill="#1a202c" text-anchor="end" font-weight="600">Cap. 01 · Rehabilitación estructur…</text>
+<rect x="205" y="30" width="391.6" height="10" rx="2" fill="#c53030"/>
+<rect x="205" y="42" width="238.1" height="10" rx="2" fill="#2b6cb0" opacity="0.88"/>
+<line x1="395.4" y1="47" x2="490.8" y2="47" stroke="#1a365d" stroke-width="2"/>
+<line x1="395.4" y1="43" x2="395.4" y2="51" stroke="#1a365d" stroke-width="1.5"/>
+<line x1="490.8" y1="43" x2="490.8" y2="51" stroke="#1a365d" stroke-width="1.5"/>
+<text x="602.6" y="39" font-size="9" fill="#1a202c" font-weight="700">146.247 €</text>
+<text x="602.6" y="50" font-size="8.5" fill="#c53030" font-weight="700">+64,5 %</text>
+<text x="197" y="77" font-size="9.5" fill="#1a202c" text-anchor="end" font-weight="600">Cap. 02 · Rehabilitación estructur…</text>
+<rect x="205" y="64" width="42.5" height="10" rx="2" fill="#c53030"/>
+<rect x="205" y="76" width="26.5" height="10" rx="2" fill="#2b6cb0" opacity="0.88"/>
+<line x1="226.0" y1="81" x2="236.9" y2="81" stroke="#1a365d" stroke-width="2"/>
+<line x1="226.0" y1="77" x2="226.0" y2="85" stroke="#1a365d" stroke-width="1.5"/>
+<line x1="236.9" y1="77" x2="236.9" y2="85" stroke="#1a365d" stroke-width="1.5"/>
+<text x="253.5" y="73" font-size="9" fill="#1a202c" font-weight="700">15.866 €</text>
+<text x="253.5" y="84" font-size="8.5" fill="#c53030" font-weight="700">+60,6 %</text>
+<text x="197" y="111" font-size="9.5" fill="#1a202c" text-anchor="end" font-weight="600">Cap. 03 · Rehabilitación cubierta</text>
+<rect x="205" y="98" width="25.6" height="10" rx="2" fill="#c53030"/>
+<rect x="205" y="110" width="20.8" height="10" rx="2" fill="#2b6cb0" opacity="0.88"/>
+<line x1="221.9" y1="115" x2="229.8" y2="115" stroke="#1a365d" stroke-width="2"/>
+<line x1="221.9" y1="111" x2="221.9" y2="119" stroke="#1a365d" stroke-width="1.5"/>
+<line x1="229.8" y1="111" x2="229.8" y2="119" stroke="#1a365d" stroke-width="1.5"/>
+<text x="236.6" y="107" font-size="9" fill="#1a202c" font-weight="700">9.558 €</text>
+<text x="236.6" y="118" font-size="8.5" fill="#c05621" font-weight="700">+22,8 %</text>
+<text x="197" y="145" font-size="9.5" fill="#1a202c" text-anchor="end" font-weight="600">Cap. 04 · Rehabilitación fachada</text>
+<rect x="205" y="132" width="192.4" height="10" rx="2" fill="#c53030"/>
+<rect x="205" y="144" width="136.1" height="10" rx="2" fill="#2b6cb0" opacity="0.88"/>
+<line x1="315.8" y1="149" x2="366.4" y2="149" stroke="#1a365d" stroke-width="2"/>
+<line x1="315.8" y1="145" x2="315.8" y2="153" stroke="#1a365d" stroke-width="1.5"/>
+<line x1="366.4" y1="145" x2="366.4" y2="153" stroke="#1a365d" stroke-width="1.5"/>
+<text x="403.4" y="141" font-size="9" fill="#1a202c" font-weight="700">71.872 €</text>
+<text x="403.4" y="152" font-size="8.5" fill="#c05621" font-weight="700">+41,4 %</text>
+<text x="197" y="179" font-size="9.5" fill="#1a202c" text-anchor="end" font-weight="600">Cap. 05 · Instalación eléctrica</text>
+<rect x="205" y="166" width="60.2" height="10" rx="2" fill="#c53030"/>
+<rect x="205" y="178" width="15.0" height="10" rx="2" fill="#2b6cb0" opacity="0.88"/>
+<line x1="214.9" y1="183" x2="225.1" y2="183" stroke="#1a365d" stroke-width="2"/>
+<line x1="214.9" y1="179" x2="214.9" y2="187" stroke="#1a365d" stroke-width="1.5"/>
+<line x1="225.1" y1="179" x2="225.1" y2="187" stroke="#1a365d" stroke-width="1.5"/>
+<text x="271.2" y="175" font-size="9" fill="#1a202c" font-weight="700">22.500 €</text>
+<text x="271.2" y="186" font-size="8.5" fill="#c53030" font-weight="700">+301,8 %</text>
+<text x="197" y="213" font-size="9.5" fill="#1a202c" text-anchor="end" font-weight="600">Cap. 06 · Gestión de residuos</text>
+<rect x="205" y="200" width="5.9" height="10" rx="2" fill="#c53030"/>
+<rect x="205" y="212" width="2.6" height="10" rx="2" fill="#2b6cb0" opacity="0.88"/>
+<line x1="207.0" y1="217" x2="208.3" y2="217" stroke="#1a365d" stroke-width="2"/>
+<line x1="207.0" y1="213" x2="207.0" y2="221" stroke="#1a365d" stroke-width="1.5"/>
+<line x1="208.3" y1="213" x2="208.3" y2="221" stroke="#1a365d" stroke-width="1.5"/>
+<text x="216.9" y="209" font-size="9" fill="#1a202c" font-weight="700">2.206 €</text>
+<text x="216.9" y="220" font-size="8.5" fill="#c53030" font-weight="700">+124,1 %</text>
+<text x="197" y="247" font-size="9.5" fill="#1a202c" text-anchor="end" font-weight="600">Cap. 07 · Seguridad y salud</text>
+<rect x="205" y="234" width="21.3" height="10" rx="2" fill="#c53030"/>
+<rect x="205" y="246" width="13.4" height="10" rx="2" fill="#2b6cb0" opacity="0.88"/>
+<line x1="215.4" y1="251" x2="221.5" y2="251" stroke="#1a365d" stroke-width="2"/>
+<line x1="215.4" y1="247" x2="215.4" y2="255" stroke="#1a365d" stroke-width="1.5"/>
+<line x1="221.5" y1="247" x2="221.5" y2="255" stroke="#1a365d" stroke-width="1.5"/>
+<text x="232.3" y="243" font-size="9" fill="#1a202c" font-weight="700">7.955 €</text>
+<text x="232.3" y="254" font-size="8.5" fill="#c53030" font-weight="700">+58,6 %</text>
+<text x="197" y="281" font-size="9.5" fill="#1a202c" text-anchor="end" font-weight="600">Cap. 08 · Control de calidad</text>
+<rect x="205" y="268" width="2.0" height="10" rx="2" fill="#c53030"/>
+<rect x="205" y="280" width="2.0" height="10" rx="2" fill="#2b6cb0" opacity="0.88"/>
+<line x1="206.3" y1="285" x2="207.4" y2="285" stroke="#1a365d" stroke-width="2"/>
+<line x1="206.3" y1="281" x2="206.3" y2="289" stroke="#1a365d" stroke-width="1.5"/>
+<line x1="207.4" y1="281" x2="207.4" y2="289" stroke="#1a365d" stroke-width="1.5"/>
+<text x="213.4" y="277" font-size="9" fill="#1a202c" font-weight="700">400 €</text>
+<text x="213.4" y="288" font-size="8.5" fill="#2f855a" font-weight="700">-41,2 %</text>
+</svg>
+</div>
+
+<table>
+  <thead>
+    <tr>
+      <th class="tc" style="width:5%;">Cap.</th>
+      <th style="width:27%;">Descripción del Capítulo</th>
+      <th class="tr" style="width:12%;">Ofertado PDF</th>
+      <th class="tr" style="width:6%;">Peso</th>
+      <th class="tr" style="width:15%;">Horquilla Menorca</th>
+      <th class="tr" style="width:11%;">Media Ref.</th>
+      <th class="tr" style="width:10%;">Desv. (€)</th>
+      <th class="tr" style="width:7%;">Desv. %</th>
+      <th class="tc" style="width:7%;">Estado</th>
+    </tr>
+  </thead>
+  <tbody>
+    
+    <tr>
+      <td class="tc"><strong>01</strong></td>
+      <td>Rehabilitación estructural forjado PP3</td>
+      <td class="tr"><strong>146.247,08 €</strong></td>
+      <td class="tr">52,9 %</td>
+      <td class="tr">71.098 € – 106.752 €</td>
+      <td class="tr">88.925,01 €</td>
+      <td class="tr neg"><strong>+57.322,07 €</strong></td>
+      <td class="tr neg"><strong>+64,5 %</strong></td>
+      <td class="tc"><span class="badge badge-red">Sobreprecio crítico</span></td>
+    </tr>
+    <tr>
+      <td class="tc"><strong>02</strong></td>
+      <td>Rehabilitación estructural otros forjados</td>
+      <td class="tr"><strong>15.866,02 €</strong></td>
+      <td class="tr">5,7 %</td>
+      <td class="tr">7.833 € – 11.926 €</td>
+      <td class="tr">9.879,15 €</td>
+      <td class="tr neg"><strong>+5.986,87 €</strong></td>
+      <td class="tr neg"><strong>+60,6 %</strong></td>
+      <td class="tc"><span class="badge badge-red">Sobreprecio crítico</span></td>
+    </tr>
+    <tr>
+      <td class="tc"><strong>03</strong></td>
+      <td>Rehabilitación cubierta</td>
+      <td class="tr"><strong>9.558,40 €</strong></td>
+      <td class="tr">3,5 %</td>
+      <td class="tr">6.299 € – 9.264 €</td>
+      <td class="tr">7.781,53 €</td>
+      <td class="tr neg"><strong>+1.776,87 €</strong></td>
+      <td class="tr neg"><strong>+22,8 %</strong></td>
+      <td class="tc"><span class="badge badge-orange">Elevado</span></td>
+    </tr>
+    <tr>
+      <td class="tc"><strong>04</strong></td>
+      <td>Rehabilitación fachada</td>
+      <td class="tr"><strong>71.872,50 €</strong></td>
+      <td class="tr">26,0 %</td>
+      <td class="tr">41.393 € – 60.267 €</td>
+      <td class="tr">50.829,70 €</td>
+      <td class="tr neg"><strong>+21.042,80 €</strong></td>
+      <td class="tr neg"><strong>+41,4 %</strong></td>
+      <td class="tc"><span class="badge badge-orange">Elevado</span></td>
+    </tr>
+    <tr>
+      <td class="tc"><strong>05</strong></td>
+      <td>Instalación eléctrica</td>
+      <td class="tr"><strong>22.500,00 €</strong></td>
+      <td class="tr">8,1 %</td>
+      <td class="tr">3.700 € – 7.500 €</td>
+      <td class="tr">5.600,00 €</td>
+      <td class="tr neg"><strong>+16.900,00 €</strong></td>
+      <td class="tr neg"><strong>+301,8 %</strong></td>
+      <td class="tc"><span class="badge badge-red">Sobreprecio crítico</span></td>
+    </tr>
+    <tr>
+      <td class="tc"><strong>06</strong></td>
+      <td>Gestión de residuos</td>
+      <td class="tr"><strong>2.205,68 €</strong></td>
+      <td class="tr">0,8 %</td>
+      <td class="tr">731 € – 1.238 €</td>
+      <td class="tr">984,38 €</td>
+      <td class="tr neg"><strong>+1.221,30 €</strong></td>
+      <td class="tr neg"><strong>+124,1 %</strong></td>
+      <td class="tc"><span class="badge badge-red">Sobreprecio crítico</span></td>
+    </tr>
+    <tr>
+      <td class="tc"><strong>07</strong></td>
+      <td>Seguridad y salud</td>
+      <td class="tr"><strong>7.955,00 €</strong></td>
+      <td class="tr">2,9 %</td>
+      <td class="tr">3.880 € – 6.150 €</td>
+      <td class="tr">5.015,00 €</td>
+      <td class="tr neg"><strong>+2.940,00 €</strong></td>
+      <td class="tr neg"><strong>+58,6 %</strong></td>
+      <td class="tc"><span class="badge badge-red">Sobreprecio crítico</span></td>
+    </tr>
+    <tr>
+      <td class="tc"><strong>08</strong></td>
+      <td>Control de calidad</td>
+      <td class="tr"><strong>400,00 €</strong></td>
+      <td class="tr">0,1 %</td>
+      <td class="tr">480 € – 880 €</td>
+      <td class="tr">680,00 €</td>
+      <td class="tr pos"><strong>-280,00 €</strong></td>
+      <td class="tr pos"><strong>-41,2 %</strong></td>
+      <td class="tc"><span class="badge badge-green">En mercado / bajo</span></td>
+    </tr>
+    <tr class="total-row">
+      <td colspan="2"><strong>TOTAL PRESUPUESTO (SIN IVA)</strong></td>
+      <td class="tr"><strong>276.604,68 €</strong></td>
+      <td class="tr"><strong>100,0 %</strong></td>
+      <td class="tr"><strong>135.414 € – 203.976 €</strong></td>
+      <td class="tr"><strong>169.694,76 €</strong></td>
+      <td class="tr neg"><strong>+106.909,92 €</strong></td>
+      <td class="tr neg"><strong>+63,0 %</strong></td>
+      <td class="tc"><span class="badge badge-red">Sobreprecio global</span></td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="page-break"></div>
+
+<h2>3. Top 10 Focos de Sobreprecio (Análisis Técnico-Económico)</h2>
+<p>Las diez partidas siguientes representan <strong>170.967,14 €</strong> (el <strong>61,8 %</strong> del presupuesto) y concentran aproximadamente <strong>84.000 €</strong> del sobrecoste medio detectado. Son los puntos prioritarios de impugnación o negociación:</p>
+
+
+    <div class="focus-card">
+      <div class="focus-head">
+        <div><span class="focus-num">#1</span> <span class="mono">01.03.04</span> · <strong>Suministro acero IPE S275JR + pletinas (sin colocación)</strong></div>
+        <div class="focus-money">Ofertado: <strong>40.657,79 €</strong> &nbsp;|&nbsp; Exceso medio: <span class="neg"><strong>+18.998 €</strong></span></div>
+      </div>
+      <div class="focus-meta">
+        <span>Medición: <strong>6.188,40 kg</strong></span>
+        <span>Precio ofertado: <strong>6,57 €/kg</strong></span>
+        <span>Referencia Menorca: <strong>2,80 – 4,20 €/kg</strong></span>
+      </div>
+      <p class="focus-desc">Cobra 6,57 €/kg solo por suministro (corte, taladro e imprimación). En Menorca el suministro elaborado ronda 2,80–4,20 €/kg. Sumando colocación (01.03.05: 13.763 €) y empalmes (01.03.06: 1.876 €), el acero instalado alcanza 9,10 €/kg frente a 5,00–6,80 €/kg de mercado insular. Además hay 2 perfiles IPE-180 de sobra en Tramo 1 (+1.101 €).</p>
+    </div>
+    <div class="focus-card">
+      <div class="focus-head">
+        <div><span class="focus-num">#2</span> <span class="mono">01.02.01</span> · <strong>Apuntalamiento y desapuntalamiento h=3 m (4 niveles)</strong></div>
+        <div class="focus-money">Ofertado: <strong>30.609,44 €</strong> &nbsp;|&nbsp; Exceso medio: <span class="neg"><strong>+16.692 €</strong></span></div>
+      </div>
+      <div class="focus-meta">
+        <span>Medición: <strong>927,84 ml</strong></span>
+        <span>Precio ofertado: <strong>32,99 €/ml</strong></span>
+        <span>Referencia Menorca: <strong>12 – 18 €/ml (10k–16k €)</strong></span>
+      </div>
+      <p class="focus-desc">Mide cada vigueta individual multiplicada por 4 niveles (927,84 ml para un forjado de 143 m² = 214 €/m²), pese a ejecutarse con sopandas transversales y de forma secuencial por crujías reutilizando los puntales. Doble penalización: criterio de medición inflado + precio unitario alto.</p>
+    </div>
+    <div class="focus-card">
+      <div class="focus-head">
+        <div><span class="focus-num">#3</span> <span class="mono">05.01</span> · <strong>Instalación de puesta a tierra (edificio 8 viviendas)</strong></div>
+        <div class="focus-money">Ofertado: <strong>15.000,00 €</strong> &nbsp;|&nbsp; Exceso medio: <span class="neg"><strong>+10.500 €</strong></span></div>
+      </div>
+      <div class="focus-meta">
+        <span>Medición: <strong>1,00 ud</strong></span>
+        <span>Precio ofertado: <strong>15.000,00 €</strong></span>
+        <span>Referencia Menorca: <strong>3.000 – 6.000 €</strong></span>
+      </div>
+      <p class="focus-desc">Precio entre 2,5× y 5× el mercado real en Menorca. Incluso contemplando excavación en marès/roca, picas, arqueta practicable, línea principal y certificado REBT en un edificio de 8 viviendas, el rango de contrata es 3.000–6.000 €.</p>
+    </div>
+    <div class="focus-card">
+      <div class="focus-head">
+        <div><span class="focus-num">#4</span> <span class="mono">01.05.02</span> · <strong>PA Reposición de instalaciones interiores (2 viviendas)</strong></div>
+        <div class="focus-money">Ofertado: <strong>13.497,60 €</strong> &nbsp;|&nbsp; Exceso medio: <span class="neg"><strong>+8.998 €</strong></span></div>
+      </div>
+      <div class="focus-meta">
+        <span>Medición: <strong>1,00 PA</strong></span>
+        <span>Precio ofertado: <strong>13.497,60 €</strong></span>
+        <span>Referencia Menorca: <strong>3.000 – 6.000 €</strong></span>
+      </div>
+      <p class="focus-desc">Partida alzada completamente opaca (una sola línea de descripción) que imputa 6.749 € por vivienda solo por desmontar y recolocar instalaciones afectadas por el falso techo en dos pisos de ~70 m².</p>
+    </div>
+    <div class="focus-card">
+      <div class="focus-head">
+        <div><span class="focus-num">#5</span> <span class="mono">04.01.01</span> · <strong>Andamio multidireccional acero galvanizado (4 fachadas)</strong></div>
+        <div class="focus-money">Ofertado: <strong>22.705,95 €</strong> &nbsp;|&nbsp; Exceso medio: <span class="neg"><strong>+6.803 €</strong></span></div>
+      </div>
+      <div class="focus-meta">
+        <span>Medición: <strong>589,00 m²</strong></span>
+        <span>Precio ofertado: <strong>38,55 €/m²</strong></span>
+        <span>Referencia Menorca: <strong>22 – 32 €/m²</strong></span>
+      </div>
+      <p class="focus-desc">En Menorca, montaje/desmontaje + 2-3 meses de alquiler en casco urbano se sitúa en 22–32 €/m². La partida lleva marca &#x27;*&#x27; roja de precio sin descomponer y no especifica meses de alquiler incluidos ni tasas municipales de ocupación de vía pública.</p>
+    </div>
+    <div class="focus-card">
+      <div class="focus-head">
+        <div><span class="focus-num">#6</span> <span class="mono">05.02</span> · <strong>Revisión y verificación instalación eléctrica comunitaria</strong></div>
+        <div class="focus-money">Ofertado: <strong>7.500,00 €</strong> &nbsp;|&nbsp; Exceso medio: <span class="neg"><strong>+6.400 €</strong></span></div>
+      </div>
+      <div class="focus-meta">
+        <span>Medición: <strong>1,00 ud</strong></span>
+        <span>Precio ofertado: <strong>7.500,00 €</strong></span>
+        <span>Referencia Menorca: <strong>700 – 1.500 €</strong></span>
+      </div>
+      <p class="focus-desc">El sobreprecio porcentual más extremo (+582 %). La propia partida excluye expresamente cualquier reparación o sustitución de cuadros o líneas: 7.500 € solo por inspeccionar, medir y entregar un informe en 8 viviendas.</p>
+    </div>
+    <div class="focus-card">
+      <div class="focus-head">
+        <div><span class="focus-num">#7</span> <span class="mono">01.04.01</span> · <strong>Falso techo continuo PYL resistente al fuego EI 60</strong></div>
+        <div class="focus-money">Ofertado: <strong>13.775,19 €</strong> &nbsp;|&nbsp; Exceso medio: <span class="neg"><strong>+4.051 €</strong></span></div>
+      </div>
+      <div class="focus-meta">
+        <span>Medición: <strong>143,00 m²</strong></span>
+        <span>Precio ofertado: <strong>96,33 €/m²</strong></span>
+        <span>Referencia Menorca: <strong>58 – 78 €/m²</strong></span>
+      </div>
+      <p class="focus-desc">Un falso techo continuo homologado EI 60 (doble placa RF, perfilería, lana mineral y sellados) en Menorca se contrata entre 58 y 78 €/m² terminado. A 96,33 €/m² supera en más de un 40 % la media insular.</p>
+    </div>
+    <div class="focus-card">
+      <div class="focus-head">
+        <div><span class="focus-num">#8</span> <span class="mono">02.04</span> · <strong>Reparación y protección est. metálica trasteros (R60)</strong></div>
+        <div class="focus-money">Ofertado: <strong>8.307,68 €</strong> &nbsp;|&nbsp; Exceso medio: <span class="neg"><strong>+4.468 €</strong></span></div>
+      </div>
+      <div class="focus-meta">
+        <span>Medición: <strong>16,00 ud</strong></span>
+        <span>Precio ofertado: <strong>519,23 €/ud</strong></span>
+        <span>Referencia Menorca: <strong>180 – 300 €/ud</strong></span>
+      </div>
+      <p class="focus-desc">Cobra 519,23 € por cada perfil metálico (sin indicar metros lineales ni m² a tratar, y excluyendo sustituciones) por lijado, anticorrosivo y pintura intumescente R60.</p>
+    </div>
+    <div class="focus-card">
+      <div class="focus-head">
+        <div><span class="focus-num">#9</span> <span class="mono">04.02.04</span> · <strong>Persiana librillo aluminio 2 hojas 110×110 cm (marino)</strong></div>
+        <div class="focus-money">Ofertado: <strong>13.125,92 €</strong> &nbsp;|&nbsp; Exceso medio: <span class="neg"><strong>+3.526 €</strong></span></div>
+      </div>
+      <div class="focus-meta">
+        <span>Medición: <strong>16,00 ud</strong></span>
+        <span>Precio ofertado: <strong>820,37 €/ud</strong></span>
+        <span>Referencia Menorca: <strong>520 – 680 €/ud</strong></span>
+      </div>
+      <p class="focus-desc">Equivale a 678 €/m² (referencia Menorca aluminio lacado marino con herraje inox colocado: 420–550 €/m²). Sumando arranque, cierre de cajón y remates (425 €/ud), cada hueco asciende a 1.245 €/ventana.</p>
+    </div>
+    <div class="focus-card">
+      <div class="focus-head">
+        <div><span class="focus-num">#10</span> <span class="mono">04.03.01/02</span> · <strong>PA Revisión/fijación + desmontaje cableados fachada</strong></div>
+        <div class="focus-money">Ofertado: <strong>5.837,62 €</strong> &nbsp;|&nbsp; Exceso medio: <span class="neg"><strong>+3.638 €</strong></span></div>
+      </div>
+      <div class="focus-meta">
+        <span>Medición: <strong>2 PA</strong></span>
+        <span>Precio ofertado: <strong>5.837,62 €</strong></span>
+        <span>Referencia Menorca: <strong>1.400 – 3.000 €</strong></span>
+      </div>
+      <p class="focus-desc">Dos partidas alzadas con alcance parcialmente solapado para una única fachada a calle de 186 m², sin inventario previo de cajas, antenas o líneas afectadas.</p>
+    </div>
+
+<div class="callout warning">
+  <div class="callout-title">Otras partidas con desviaciones significativas a revisar</div>
+  <ul>
+    <li><strong>Limpieza de paredes interiores (<code>01.06.03</code>):</strong> 338 m² × 9,88 €/m² = <strong>3.339,44 €</strong>. Resulta más caro limpiar con pulverizador las paredes de dos viviendas que pintarlas enteras con imprimación y dos manos (<code>01.06.04</code>: 9,68 €/m² = 3.271,84 €). Referencia: 3,00–5,50 €/m².</li>
+    <li><strong>Limpieza exterior de fachadas y trasteros (<code>04.05.01</code> y <code>04.05.03</code>):</strong> 707,88 m² × 9,96 €/m² = <strong>7.050,48 €</strong>, teniendo el andamio pagado aparte (22.706 €). Referencia Menorca: 4,50–7,50 €/m². En contraste, la pintura exterior transpirable (17,57 €/m²) sí es coherente con el mercado insular.</li>
+    <li><strong>Refuerzo CFRP Sika CarboDur (<code>02.03</code>):</strong> 12,94 ml × 250,55 €/ml = <strong>3.242,12 €</strong> frente a 130–185 €/ml habituales en Menorca.</li>
+    <li><strong>Gestión de residuos RCD (<code>06.01</code>):</strong> 11,25 m³ × 196,06 €/m³ = <strong>2.205,68 €</strong>. En Menorca el servicio de cuba de 5–6 m³ con transporte y canon de gestor autorizado (Es Milà) ronda 180–280 €/cuba (35–55 €/m³, o 65–110 €/m³ incluyendo bajada manual en casco urbano).</li>
+    <li><strong>Seguridad y Salud (<code>07.03</code>):</strong> Partida alzada de <strong>7.500,00 €</strong> con descripción genérica de obra nueva (redes S/V/T, huecos de ascensor, marquesinas) cuando el andamio (22.706 €) y las protecciones interiores (2.383 €) se abonan en partidas independientes.</li>
+  </ul>
+</div>
+
+<div class="page-break"></div>
+
+<h2>4. Auditoría de Mediciones, Errores Aritméticos y Duplicidades</h2>
+<p>La revisión línea por línea de las hojas de medición del PDF ha puesto de manifiesto <strong>seis incidencias objetivas</strong> (errores de unidades, líneas omitidas, líneas sin descripción y posibles duplicidades entre partidas) que deben corregirse antes de cualquier contratación:</p>
+
+<div class="inc-item err">
+  <div class="inc-title">M1 · Error de unidades y longitudes en el acero estructural (<code>01.03.04</code> vs. resto del Cap. 01) — Impacto: +1.101,45 €</div>
+  <p class="inc-body">En todas las partidas estructurales (<code>01.02.01</code>, <code>01.03.01</code>, <code>01.03.02</code>, <code>01.03.03</code> y <code>01.03.05</code>) el forjado cuenta con <strong>50 viguetas</strong> (Tramo 1: 18 · Tramo 2: 13 · Tramo 3: 17 · Tramo 4: 2). Sin embargo, en el suministro de acero (<code>01.03.04</code>) se miden <strong>20 perfiles en Tramo 1</strong> (15 IPE-180 + 3 IPE-200 + 2 IPE-240 = <strong>52 perfiles totales</strong>), mientras que las pletinas de ese mismo tramo suman <code>26 + 6 + 4 = 36 uds</code> (= <strong>18 perfiles × 2</strong>). Hay <strong>2 perfiles IPE-180 medidos por error</strong> (<code>2 × 4,35 m × 19,27 kg/m = 167,65 kg × 6,57 € = 1.101,45 €</code>). Además, en Tramo 1 se suministran 4,35 m para una colocación de 4,37 m (el acero resultaría 2 cm más corto que el vano), mientras en Tramo 3.2 se suministran 5,20 m para colocar 5,05 m.</p>
+</div>
+
+<div class="inc-item err">
+  <div class="inc-title">M2 · Posible duplicidad en el enlucido de apoyos de perfiles (<code>01.06.02</code> vs. <code>01.03.03</code> y <code>01.03.05</code>) — Impacto: hasta 2.345,75 €</div>
+  <p class="inc-body">La partida <code>01.06.02</code> factura <strong>2.345,75 €</strong> (<code>100 × 0,25 × 0,50 = 12,50 m²</code> a <strong>187,66 €/m²</strong>, es decir, 23,46 €/apoyo) por enlucir con mortero blanco los 100 apoyos de perfiles. Sin embargo, la partida <code>01.03.03</code> (<em>Huecos muros para apoyo de viguetas</em>, 100 ud × 68,57 € = 6.857 €) ya establece literalmente que incluye <em>«reposición de fábrica y revestimientos y todos los medios auxiliares necesarios»</em>, y <code>01.03.05</code> incluye <em>«remates de albañilería necesarios»</em>. Se está cobrando dos veces el remate de los mismos 100 alojamientos.</p>
+</div>
+
+<div class="inc-item err">
+  <div class="inc-title">M3 · Sobredimensionamiento del criterio de medición del apuntalamiento (<code>01.02.01</code>) — Impacto: ~14.000 – 18.000 €</div>
+  <p class="inc-body">La medición multiplica la longitud de <strong>cada una de las 50 viguetas individuales × 4 niveles</strong> (<code>927,84 ml</code> a 32,99 €/ml = 30.609,44 €). Técnicamente, el apeo de un forjado unidireccional se realiza mediante <strong>sopandas transversales</strong> (perpendiculares a las viguetas cada 1,5–2,0 m) que recogen todas las viguetas simultáneamente, y la propia descripción especifica un sistema <strong>secuencial por crujías con traslado progresivo</strong> del mismo material. Medir por metro lineal de vigueta individual infla artificialmente la cantidad y eleva el coste a <strong>214 €/m² de forjado intervenido</strong>.</p>
+</div>
+
+<div class="inc-item err">
+  <div class="inc-title">M4 · Línea fantasma sin descripción que duplica los residuos (<code>06.01</code>) — Impacto: +1.111,66 €</div>
+  <p class="inc-body">Las cuatro líneas descritas de escombros (cielo raso 1,06 m³ + hormigón saneado 3,75 m³ + morteros 0,72 m³ + persianas 0,05 m³) suman exactamente <strong>5,58 m³</strong>. A continuación figura una quinta línea <strong>sin ningún concepto descriptivo</strong> (<code>1,5 × 3,78 = 5,67 m³</code>) que dobla el volumen hasta 11,25 m³. Asimismo, en la línea de <em>persianas</em> se multiplica por <code>1,5</code> (coeficiente de esponjamiento) omitiendo multiplicar por las <strong>16 unidades</strong> desmontadas.</p>
+</div>
+
+<div class="inc-item">
+  <div class="inc-title">M5 · Línea de coronación de muros omitida en la suma de fachadas (<code>04.05.01</code> y <code>04.05.02</code>) — Impacto: -269,79 €</div>
+  <p class="inc-body">En ambas partidas de limpieza y pintura exterior aparece una última línea de medición (<code>32,65 × 0,30</code>, correspondiente a la albardilla/coronación de los muros de cubierta: <code>12,80 + 19,85 = 32,65 ml</code>) sin columna de unidades ni parcial calculado, por lo que sus <strong>9,80 m²</strong> no están sumados en los 571,93 m² totales. Debe regularizarse en medición cerrada para evitar reclamaciones posteriores de obra ejecutada.</p>
+</div>
+
+<div class="inc-item">
+  <div class="inc-title">M6 · Incoherencia de superficie en Vivienda 8 y demolición de falsos techos (<code>01.01.01</code>, <code>01.01.02</code>, <code>01.04.01</code>)</div>
+  <p class="inc-body">La Vivienda 8 se mide como <strong>65,00 m²</strong> en protección de elementos existentes (<code>01.01.01</code>), pero como <strong>70,00 m²</strong> en falso techo nuevo (<code>01.04.01</code>) y pintura de techos (<code>01.06.01</code>). Además, se presupuestan únicamente <strong>23,45 m²</strong> de demolición de falso techo (<code>01.01.02</code>) frente a <strong>143,00 m²</strong> de falso techo nuevo: conviene verificar en visita que los 119,55 m² restantes son realmente techo de yeso directo sobre forjado y no falsos techos previos que generarían un sobrecoste de demolición.</p>
+</div>
+
+<div class="page-break"></div>
+
+<h2>5. Riesgos Contractuales, Partidas Opacas y Omisiones Relevantes</h2>
+<ul>
+  <li><strong>IVA no indicado:</strong> El resumen final (Pág. 1) no indica si se aplica el <strong>10 %</strong> (tipo reducido para obras de rehabilitación/renovación en comunidades de propietarios que cumplan los requisitos del Art. 91 Ley IVA) o el <strong>21 %</strong> general. La diferencia supone <strong>30.426,51 €</strong> sobre la oferta actual.</li>
+  <li><strong>17,8 % del presupuesto en Partidas Alzadas sin descomposición (49.335,22 €):</strong> Las partidas <code>01.05.02</code> (13.498 €), <code>04.03.01</code> (3.944 €), <code>04.03.02</code> (1.893 €), <code>05.01</code> (15.000 €), <code>05.02</code> (7.500 €) y <code>07.03</code> (7.500 €) carecen de medición verificable o presupuesto desglosado, otorgando total discrecionalidad económica al contratista.</li>
+  <li><strong>Tasas municipales y ocupación de vía pública (Ajuntament de Maó):</strong> No se especifica si el presupuesto incluye tasas de ocupación de vía pública para los 589 m² de andamio y las cubas de escombro, proyecto/certificado de montaje de andamio ni posibles cortes de tráfico. Tampoco se fija el <strong>número de meses de alquiler de andamio incluidos</strong> en los 22.705,95 €.</li>
+  <li><strong>Referencia a unidad inexistente («N-13»):</strong> La partida <code>04.02.03</code> indica que <em>«el refuerzo de dintel se abonará con la unidad N-13»</em>, código que no existe en el documento. Si al retirar los 16 cajones aparecen dinteles deteriorados, quedará abierto a precio contradictorio.</li>
+  <li><strong>Exclusión de reparaciones eléctricas:</strong> Tras abonar 7.500 € por la revisión eléctrica (<code>05.02</code>), cualquier defecto detectado en cuadros, centralización de contadores o derivaciones comunitarias generará un presupuesto adicional completo.</li>
+  <li><strong>Control de calidad estructural ausente del Cap. 08:</strong> Las partidas <code>01.03.06</code>, <code>02.02</code> y <code>02.03</code> exigen ensayos de adherencia, controles de soldadura y Plan de Calidad, pero el Cap. 08 (400 €) solo contempla pruebas de estanqueidad de cubierta.</li>
+  <li><strong>Falta de condiciones contractuales básicas:</strong> El documento no fija plazo de ejecución, calendario de ocupación/afección a viviendas (crítico con apuntalamiento a 4 niveles), forma de pago, retenciones de garantía ni validez de oferta.</li>
+</ul>
+
+<div class="page-break"></div>
+
+<h2>6. Auditoría Completa Partida a Partida (50 Partidas)</h2>
+<p>Tabla comparativa íntegra de todas las partidas del presupuesto de Cirlan Inversiones S.L. frente a la horquilla y media de mercado en Menorca (2025–2026, precios de contrata sin IVA, manteniendo las mediciones literales del PDF para aislar el efecto precio):</p>
+
+<table class="small-table">
+  <thead>
+    <tr>
+      <th class="tc" style="width:7%;">Código</th>
+      <th style="width:31%;">Descripción y Observación Técnica</th>
+      <th class="tc" style="width:4%;">Ud</th>
+      <th class="tr" style="width:7%;">Med. PDF</th>
+      <th class="tr" style="width:9%;">P.U. PDF</th>
+      <th class="tr" style="width:10%;">Imp. PDF</th>
+      <th class="tr" style="width:10%;">Ref. Menorca</th>
+      <th class="tr" style="width:9%;">Imp. Medio</th>
+      <th class="tr" style="width:7%;">Dif. (€)</th>
+      <th class="tc" style="width:6%;">Estado</th>
+    </tr>
+  </thead>
+  <tbody>
+    
+    <tr class="cap-header-row">
+      <td colspan="10">CAPÍTULO 01 — REHABILITACIÓN ESTRUCTURAL FORJADO PP3 (Ofertado: 146.247,08 € | Media Menorca: 88.925,01 € | Desviación: +64,5 %)</td>
+    </tr>
+        <tr>
+          <td class="mono tc">01.01.01</td>
+          <td><strong>Protección temporal elementos existentes (escalera + viv. 7 y 8)</strong><div class="subnote">Alto (+58 %); viv. 8 mide 65 m² aquí vs 70 m² en techo</div></td>
+          <td class="tc">m²</td>
+          <td class="tr">178,00</td>
+          <td class="tr">13,39 €</td>
+          <td class="tr"><strong>2.383,42 €</strong></td>
+          <td class="tr">6,00–11,00 €</td>
+          <td class="tr">1.513,00 €</td>
+          <td class="tr neg">+870 €</td>
+          <td class="tc"><span class="badge badge-red">Crítico</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">01.01.02</td>
+          <td><strong>Demolición manual falso techo yeso laminado</strong><div class="subnote">En precio; verificar si el resto (119,55 m²) no tiene falso techo</div></td>
+          <td class="tc">m²</td>
+          <td class="tr">23,45</td>
+          <td class="tr">17,22 €</td>
+          <td class="tr"><strong>403,81 €</strong></td>
+          <td class="tr">12–18 €</td>
+          <td class="tr">351,75 €</td>
+          <td class="tr neg">+52 €</td>
+          <td class="tc"><span class="badge badge-yellow">B. alta</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">01.02.01</td>
+          <td><strong>Apuntalamiento y desapuntalamiento h=3 m (secuencial, 4 niveles)</strong><div class="subnote">Crítico: medido por ml de cada vigueta × 4 niveles (214 €/m² planta)</div></td>
+          <td class="tc">ml</td>
+          <td class="tr">927,84</td>
+          <td class="tr">32,99 €</td>
+          <td class="tr"><strong>30.609,44 €</strong></td>
+          <td class="tr">12–18 €</td>
+          <td class="tr">13.917,60 €</td>
+          <td class="tr neg">+16.692 €</td>
+          <td class="tc"><span class="badge badge-red">Crítico</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">01.03.01</td>
+          <td><strong>Saneado de hormigón deteriorado en viguetas (50 %)</strong><div class="subnote">En precio de mercado Menorca</div></td>
+          <td class="tc">ml</td>
+          <td class="tr">115,98</td>
+          <td class="tr">22,01 €</td>
+          <td class="tr"><strong>2.552,72 €</strong></td>
+          <td class="tr">18–26 €</td>
+          <td class="tr">2.551,56 €</td>
+          <td class="tr neg">+1 €</td>
+          <td class="tc"><span class="badge badge-green">OK</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">01.03.02</td>
+          <td><strong>Reparación estructural R1 (pasivador + mortero Sika Rep)</strong><div class="subnote">Elevado (+33 %); sumado a saneado = 95,19 €/ml</div></td>
+          <td class="tc">ml</td>
+          <td class="tr">115,98</td>
+          <td class="tr">73,18 €</td>
+          <td class="tr"><strong>8.487,42 €</strong></td>
+          <td class="tr">45–65 €</td>
+          <td class="tr">6.378,90 €</td>
+          <td class="tr neg">+2.109 €</td>
+          <td class="tc"><span class="badge badge-orange">Elevado</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">01.03.03</td>
+          <td><strong>Huecos en muros portantes para apoyo de viguetas</strong><div class="subnote">Banda alta (+25 %); incluye reposición de fábrica y revestimientos</div></td>
+          <td class="tc">ud</td>
+          <td class="tr">100,00</td>
+          <td class="tr">68,57 €</td>
+          <td class="tr"><strong>6.857,00 €</strong></td>
+          <td class="tr">45–65 €</td>
+          <td class="tr">5.500,00 €</td>
+          <td class="tr neg">+1.357 €</td>
+          <td class="tc"><span class="badge badge-orange">Elevado</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">01.03.04</td>
+          <td><strong>Suministro acero laminado IPE S275JR con pletinas (sin coloc.)</strong><div class="subnote">Crítico (+88 %): 6,57 €/kg solo suministro + 2 perfiles de más en T1</div></td>
+          <td class="tc">kg</td>
+          <td class="tr">6.188,40</td>
+          <td class="tr">6,57 €</td>
+          <td class="tr"><strong>40.657,79 €</strong></td>
+          <td class="tr">2,80–4,20 €</td>
+          <td class="tr">21.659,40 €</td>
+          <td class="tr neg">+18.998 €</td>
+          <td class="tc"><span class="badge badge-red">Crítico</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">01.03.05</td>
+          <td><strong>Colocación de perfil metálico laminado bajo vigueta</strong><div class="subnote">Banda alta (+16 %); unido a 01.03.04+06 total acero = 9,10 €/kg</div></td>
+          <td class="tc">ml</td>
+          <td class="tr">215,41</td>
+          <td class="tr">63,89 €</td>
+          <td class="tr"><strong>13.762,54 €</strong></td>
+          <td class="tr">45–65 €</td>
+          <td class="tr">11.847,55 €</td>
+          <td class="tr neg">+1.915 €</td>
+          <td class="tc"><span class="badge badge-yellow">B. alta</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">01.03.06</td>
+          <td><strong>Empalmes estructurales en obra de perfiles S275JR</strong><div class="subnote">En precio / competitivo para soldadura in situ</div></td>
+          <td class="tc">ud</td>
+          <td class="tr">50,00</td>
+          <td class="tr">37,52 €</td>
+          <td class="tr"><strong>1.876,00 €</strong></td>
+          <td class="tr">35–60 €</td>
+          <td class="tr">2.375,00 €</td>
+          <td class="tr pos">-499 €</td>
+          <td class="tc"><span class="badge badge-green">OK</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">01.04.01</td>
+          <td><strong>Falso techo continuo yeso laminado resistencia EI 60</strong><div class="subnote">Elevado (+42 %); mercado Menorca 58–78 €/m²</div></td>
+          <td class="tc">m²</td>
+          <td class="tr">143,00</td>
+          <td class="tr">96,33 €</td>
+          <td class="tr"><strong>13.775,19 €</strong></td>
+          <td class="tr">58–78 €</td>
+          <td class="tr">9.724,00 €</td>
+          <td class="tr neg">+4.051 €</td>
+          <td class="tc"><span class="badge badge-orange">Elevado</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">01.04.02</td>
+          <td><strong>Registro falso techo 60×60 cm EI 60</strong><div class="subnote">En precio de mercado</div></td>
+          <td class="tc">ud</td>
+          <td class="tr">6,00</td>
+          <td class="tr">108,62 €</td>
+          <td class="tr"><strong>651,72 €</strong></td>
+          <td class="tr">80–120 €</td>
+          <td class="tr">600,00 €</td>
+          <td class="tr neg">+52 €</td>
+          <td class="tc"><span class="badge badge-yellow">B. alta</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">01.05.01</td>
+          <td><strong>Luminaria LED empotrable 7W compatible techo EI</strong><div class="subnote">Económico; verificar si incluye caja/capuchón cortafuegos EI 60</div></td>
+          <td class="tc">ud</td>
+          <td class="tr">14,00</td>
+          <td class="tr">27,94 €</td>
+          <td class="tr"><strong>391,16 €</strong></td>
+          <td class="tr">30–50 €</td>
+          <td class="tr">560,00 €</td>
+          <td class="tr pos">-169 €</td>
+          <td class="tc"><span class="badge badge-green">OK</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">01.05.02</td>
+          <td><strong>PA Reposición de instalaciones interiores (2 viviendas)</strong><div class="subnote">Crítico (+200 %): partida alzada sin desglose (6.749 €/vivienda)</div></td>
+          <td class="tc">PA</td>
+          <td class="tr">1,00</td>
+          <td class="tr">13.497,60 €</td>
+          <td class="tr"><strong>13.497,60 €</strong></td>
+          <td class="tr">3.000–6.000 €</td>
+          <td class="tr">4.500,00 €</td>
+          <td class="tr neg">+8.998 €</td>
+          <td class="tc"><span class="badge badge-red">Crítico</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">01.06.01</td>
+          <td><strong>Pintura plástica mate alta calidad en techos</strong><div class="subnote">En precio / competitivo</div></td>
+          <td class="tc">m²</td>
+          <td class="tr">143,00</td>
+          <td class="tr">9,68 €</td>
+          <td class="tr"><strong>1.384,24 €</strong></td>
+          <td class="tr">9,00–13,00 €</td>
+          <td class="tr">1.573,00 €</td>
+          <td class="tr pos">-189 €</td>
+          <td class="tc"><span class="badge badge-green">OK</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">01.06.02</td>
+          <td><strong>Enlucido mortero CP blanco en zonas de apoyo de perfiles</strong><div class="subnote">Crítico (+226 %): posible duplicidad con 01.03.03 y 01.03.05</div></td>
+          <td class="tc">m²</td>
+          <td class="tr">12,50</td>
+          <td class="tr">187,66 €</td>
+          <td class="tr"><strong>2.345,75 €</strong></td>
+          <td class="tr">40–75 €</td>
+          <td class="tr">718,75 €</td>
+          <td class="tr neg">+1.627 €</td>
+          <td class="tc"><span class="badge badge-red">Crítico</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">01.06.03</td>
+          <td><strong>Limpieza de paredes interiores con limpiador concentrado</strong><div class="subnote">Crítico (+132 %): cuesta más limpiar paredes que pintarlas</div></td>
+          <td class="tc">m²</td>
+          <td class="tr">338,00</td>
+          <td class="tr">9,88 €</td>
+          <td class="tr"><strong>3.339,44 €</strong></td>
+          <td class="tr">3,00–5,50 €</td>
+          <td class="tr">1.436,50 €</td>
+          <td class="tr neg">+1.903 €</td>
+          <td class="tc"><span class="badge badge-red">Crítico</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">01.06.04</td>
+          <td><strong>Pintura plástica mate alta calidad en paredes</strong><div class="subnote">En precio / competitivo</div></td>
+          <td class="tc">m²</td>
+          <td class="tr">338,00</td>
+          <td class="tr">9,68 €</td>
+          <td class="tr"><strong>3.271,84 €</strong></td>
+          <td class="tr">9,00–13,00 €</td>
+          <td class="tr">3.718,00 €</td>
+          <td class="tr pos">-446 €</td>
+          <td class="tc"><span class="badge badge-green">OK</span></td>
+        </tr>
+    <tr class="cap-header-row">
+      <td colspan="10">CAPÍTULO 02 — REHABILITACIÓN ESTRUCTURAL OTROS FORJADOS (Ofertado: 15.866,02 € | Media Menorca: 9.879,15 € | Desviación: +60,6 %)</td>
+    </tr>
+        <tr>
+          <td class="mono tc">02.01</td>
+          <td><strong>Cata de inspección 50×50 cm en cielo raso y reposición</strong><div class="subnote">Económico (por debajo de mercado Menorca)</div></td>
+          <td class="tc">ud</td>
+          <td class="tr">16,00</td>
+          <td class="tr">36,31 €</td>
+          <td class="tr"><strong>580,96 €</strong></td>
+          <td class="tr">45–75 €</td>
+          <td class="tr">960,00 €</td>
+          <td class="tr pos">-379 €</td>
+          <td class="tc"><span class="badge badge-green">OK</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">02.02</td>
+          <td><strong>R1 Reparación estructural localizada con mortero R4</strong><div class="subnote">Elevado (+23 %); coherente con 01.03.01 + 01.03.02</div></td>
+          <td class="tc">ml</td>
+          <td class="tr">39,24</td>
+          <td class="tr">95,19 €</td>
+          <td class="tr"><strong>3.735,26 €</strong></td>
+          <td class="tr">65–90 €</td>
+          <td class="tr">3.041,10 €</td>
+          <td class="tr neg">+694 €</td>
+          <td class="tc"><span class="badge badge-orange">Elevado</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">02.03</td>
+          <td><strong>R2 Refuerzo CFRP laminado fibra carbono (Sika CarboDur)</strong><div class="subnote">Crítico (+59 %); referencia Menorca 130–185 €/ml</div></td>
+          <td class="tc">ml</td>
+          <td class="tr">12,94</td>
+          <td class="tr">250,55 €</td>
+          <td class="tr"><strong>3.242,12 €</strong></td>
+          <td class="tr">130–185 €</td>
+          <td class="tr">2.038,05 €</td>
+          <td class="tr neg">+1.204 €</td>
+          <td class="tc"><span class="badge badge-red">Crítico</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">02.04</td>
+          <td><strong>Reparación y protección estructura metálica trasteros (R60)</strong><div class="subnote">Crítico (+116 %): sin definir longitud (ml) ni superficie (m²) por ud</div></td>
+          <td class="tc">ud</td>
+          <td class="tr">16,00</td>
+          <td class="tr">519,23 €</td>
+          <td class="tr"><strong>8.307,68 €</strong></td>
+          <td class="tr">180–300 €</td>
+          <td class="tr">3.840,00 €</td>
+          <td class="tr neg">+4.468 €</td>
+          <td class="tc"><span class="badge badge-red">Crítico</span></td>
+        </tr>
+    <tr class="cap-header-row">
+      <td colspan="10">CAPÍTULO 03 — REHABILITACIÓN CUBIERTA (Ofertado: 9.558,40 € | Media Menorca: 7.781,53 € | Desviación: +22,8 %)</td>
+    </tr>
+        <tr>
+          <td class="mono tc">03.01</td>
+          <td><strong>Revisión, limpieza y reparación/sustitución desagüe cubierta</strong><div class="subnote">Crítico (+52 %): medido como 1 ud global sin concretar alcance</div></td>
+          <td class="tc">ud</td>
+          <td class="tr">1,00</td>
+          <td class="tr">990,36 €</td>
+          <td class="tr"><strong>990,36 €</strong></td>
+          <td class="tr">450–850 €</td>
+          <td class="tr">650,00 €</td>
+          <td class="tr neg">+340 €</td>
+          <td class="tc"><span class="badge badge-red">Crítico</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">03.02</td>
+          <td><strong>Limpieza y preparación mecánica del soporte de cubierta</strong><div class="subnote">Elevado (+27 %); techo de rango aceptable</div></td>
+          <td class="tc">m²</td>
+          <td class="tr">105,45</td>
+          <td class="tr">13,94 €</td>
+          <td class="tr"><strong>1.469,97 €</strong></td>
+          <td class="tr">8,00–14,00 €</td>
+          <td class="tr">1.159,95 €</td>
+          <td class="tr neg">+310 €</td>
+          <td class="tc"><span class="badge badge-orange">Elevado</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">03.03</td>
+          <td><strong>Sistema continuo impermeabilización líquida armada UV</strong><div class="subnote">Banda alta (+20 %); defendible solo con sistema certificado y garantía</div></td>
+          <td class="tc">m²</td>
+          <td class="tr">105,45</td>
+          <td class="tr">63,99 €</td>
+          <td class="tr"><strong>6.747,75 €</strong></td>
+          <td class="tr">45–62 €</td>
+          <td class="tr">5.641,57 €</td>
+          <td class="tr neg">+1.106 €</td>
+          <td class="tc"><span class="badge badge-yellow">B. alta</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">03.04</td>
+          <td><strong>Ejecución de rebosadero de seguridad PVC Ø75 mm</strong><div class="subnote">En precio de mercado</div></td>
+          <td class="tc">ud</td>
+          <td class="tr">4,00</td>
+          <td class="tr">87,58 €</td>
+          <td class="tr"><strong>350,32 €</strong></td>
+          <td class="tr">65–100 €</td>
+          <td class="tr">330,00 €</td>
+          <td class="tr neg">+20 €</td>
+          <td class="tc"><span class="badge badge-yellow">B. alta</span></td>
+        </tr>
+    <tr class="cap-header-row page-break-row">
+      <td colspan="10">CAPÍTULO 04 — REHABILITACIÓN FACHADA (Ofertado: 71.872,50 € | Media Menorca: 50.829,70 € | Desviación: +41,4 %)</td>
+    </tr>
+        <tr>
+          <td class="mono tc">04.01.01</td>
+          <td><strong>Andamio multidireccional acero galvanizado (4 fachadas)</strong><div class="subnote">Elevado (+43 %); no precisa meses incluidos ni tasas vía pública</div></td>
+          <td class="tc">m²</td>
+          <td class="tr">589,00</td>
+          <td class="tr">38,55 €</td>
+          <td class="tr"><strong>22.705,95 €</strong></td>
+          <td class="tr">22–32 €</td>
+          <td class="tr">15.903,00 €</td>
+          <td class="tr neg">+6.803 €</td>
+          <td class="tc"><span class="badge badge-orange">Elevado</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">04.02.01</td>
+          <td><strong>Arranque manual de persiana enrollable &lt;2 m²</strong><div class="subnote">En precio de mercado</div></td>
+          <td class="tc">ud</td>
+          <td class="tr">16,00</td>
+          <td class="tr">38,10 €</td>
+          <td class="tr"><strong>609,60 €</strong></td>
+          <td class="tr">28–45 €</td>
+          <td class="tr">584,00 €</td>
+          <td class="tr neg">+26 €</td>
+          <td class="tc"><span class="badge badge-green">OK</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">04.02.02</td>
+          <td><strong>Arranque de cerco &lt;2 m² para recuperación</strong><div class="subnote">Banda alta (+13 %)</div></td>
+          <td class="tc">ud</td>
+          <td class="tr">2,00</td>
+          <td class="tr">67,89 €</td>
+          <td class="tr"><strong>135,78 €</strong></td>
+          <td class="tr">45–75 €</td>
+          <td class="tr">120,00 €</td>
+          <td class="tr neg">+16 €</td>
+          <td class="tc"><span class="badge badge-yellow">B. alta</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">04.02.03</td>
+          <td><strong>Saneado, aislamiento y cierre hueco resultante cajón</strong><div class="subnote">Crítico (+72 %); cita una &#x27;unidad N-13&#x27; inexistente en el presupuesto</div></td>
+          <td class="tc">ud</td>
+          <td class="tr">16,00</td>
+          <td class="tr">257,93 €</td>
+          <td class="tr"><strong>4.126,88 €</strong></td>
+          <td class="tr">120–180 €</td>
+          <td class="tr">2.400,00 €</td>
+          <td class="tr neg">+1.727 €</td>
+          <td class="tc"><span class="badge badge-red">Crítico</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">04.02.04</td>
+          <td><strong>Suministro y coloc. persiana librillo aluminio 2H 110×110 marino</strong><div class="subnote">Elevado (+37 %): equivale a 678 €/m² (ref. Menorca 420–550 €/m²)</div></td>
+          <td class="tc">ud</td>
+          <td class="tr">16,00</td>
+          <td class="tr">820,37 €</td>
+          <td class="tr"><strong>13.125,92 €</strong></td>
+          <td class="tr">520–680 €</td>
+          <td class="tr">9.600,00 €</td>
+          <td class="tr neg">+3.526 €</td>
+          <td class="tc"><span class="badge badge-orange">Elevado</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">04.02.05</td>
+          <td><strong>Enfoscado exterior en zonas reparadas de huecos</strong><div class="subnote">Crítico (+90 %); alto incluso por escasa entidad</div></td>
+          <td class="tc">m²</td>
+          <td class="tr">12,80</td>
+          <td class="tr">85,44 €</td>
+          <td class="tr"><strong>1.093,63 €</strong></td>
+          <td class="tr">35–55 €</td>
+          <td class="tr">576,00 €</td>
+          <td class="tr neg">+518 €</td>
+          <td class="tc"><span class="badge badge-red">Crítico</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">04.02.06</td>
+          <td><strong>Enlucido o guarnecido interior zona antiguo cajón</strong><div class="subnote">Elevado (+31 %)</div></td>
+          <td class="tc">m²</td>
+          <td class="tr">9,60</td>
+          <td class="tr">51,21 €</td>
+          <td class="tr"><strong>491,62 €</strong></td>
+          <td class="tr">30–48 €</td>
+          <td class="tr">374,40 €</td>
+          <td class="tr neg">+117 €</td>
+          <td class="tc"><span class="badge badge-orange">Elevado</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">04.02.07</td>
+          <td><strong>Pintado interior zona afectada eliminación cajón</strong><div class="subnote">Banda alta (+9 %)</div></td>
+          <td class="tc">ud</td>
+          <td class="tr">16,00</td>
+          <td class="tr">30,04 €</td>
+          <td class="tr"><strong>480,64 €</strong></td>
+          <td class="tr">20–35 €</td>
+          <td class="tr">440,00 €</td>
+          <td class="tr neg">+41 €</td>
+          <td class="tc"><span class="badge badge-yellow">B. alta</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">04.03.01</td>
+          <td><strong>PA Revisión, retirada o fijación de cableados fachada calle</strong><div class="subnote">Crítico (+203 %): partida alzada sin desglose ni unidades</div></td>
+          <td class="tc">PA</td>
+          <td class="tr">1,00</td>
+          <td class="tr">3.944,35 €</td>
+          <td class="tr"><strong>3.944,35 €</strong></td>
+          <td class="tr">800–1.800 €</td>
+          <td class="tr">1.300,00 €</td>
+          <td class="tr neg">+2.644 €</td>
+          <td class="tc"><span class="badge badge-red">Crítico</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">04.03.02</td>
+          <td><strong>PA Desmontaje y reposición puntual elementos fachada</strong><div class="subnote">Crítico (+110 %): solapada funcionalmente con 04.03.01</div></td>
+          <td class="tc">PA</td>
+          <td class="tr">1,00</td>
+          <td class="tr">1.893,27 €</td>
+          <td class="tr"><strong>1.893,27 €</strong></td>
+          <td class="tr">600–1.200 €</td>
+          <td class="tr">900,00 €</td>
+          <td class="tr neg">+993 €</td>
+          <td class="tc"><span class="badge badge-red">Crítico</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">04.04.01</td>
+          <td><strong>Sellado de fisuras finas no estructurales</strong><div class="subnote">Crítico (+55 %)</div></td>
+          <td class="tc">ml</td>
+          <td class="tr">20,00</td>
+          <td class="tr">27,90 €</td>
+          <td class="tr"><strong>558,00 €</strong></td>
+          <td class="tr">14–22 €</td>
+          <td class="tr">360,00 €</td>
+          <td class="tr neg">+198 €</td>
+          <td class="tc"><span class="badge badge-red">Crítico</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">04.04.02</td>
+          <td><strong>Reparación de grietas mediante apertura en V y mortero</strong><div class="subnote">Crítico (+76 %)</div></td>
+          <td class="tc">ml</td>
+          <td class="tr">10,00</td>
+          <td class="tr">72,13 €</td>
+          <td class="tr"><strong>721,30 €</strong></td>
+          <td class="tr">32–50 €</td>
+          <td class="tr">410,00 €</td>
+          <td class="tr neg">+311 €</td>
+          <td class="tc"><span class="badge badge-red">Crítico</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">04.04.03</td>
+          <td><strong>Cosido de grietas con grapas/barras helicoidales inox</strong><div class="subnote">Crítico (+57 %)</div></td>
+          <td class="tc">ud</td>
+          <td class="tr">3,00</td>
+          <td class="tr">70,81 €</td>
+          <td class="tr"><strong>212,43 €</strong></td>
+          <td class="tr">35–55 €</td>
+          <td class="tr">135,00 €</td>
+          <td class="tr neg">+77 €</td>
+          <td class="tc"><span class="badge badge-red">Crítico</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">04.04.04</td>
+          <td><strong>Reparación de aristas, jambas, dinteles y alféizares</strong><div class="subnote">Elevado (+27 %)</div></td>
+          <td class="tc">ml</td>
+          <td class="tr">40,00</td>
+          <td class="tr">57,13 €</td>
+          <td class="tr"><strong>2.285,20 €</strong></td>
+          <td class="tr">35–55 €</td>
+          <td class="tr">1.800,00 €</td>
+          <td class="tr neg">+485 €</td>
+          <td class="tc"><span class="badge badge-orange">Elevado</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">04.05.01</td>
+          <td><strong>Limpieza exterior fachadas agua a presión y biocida</strong><div class="subnote">Crítico (+66 %) con andamio aparte; falta sumar línea 32,65×0,30</div></td>
+          <td class="tc">m²</td>
+          <td class="tr">571,93</td>
+          <td class="tr">9,96 €</td>
+          <td class="tr"><strong>5.696,42 €</strong></td>
+          <td class="tr">4,50–7,50 €</td>
+          <td class="tr">3.431,58 €</td>
+          <td class="tr neg">+2.265 €</td>
+          <td class="tc"><span class="badge badge-red">Crítico</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">04.05.02</td>
+          <td><strong>Pintura exterior transpirable compatible con marès</strong><div class="subnote">En precio de mercado Menorca; falta sumar línea 32,65×0,30</div></td>
+          <td class="tc">m²</td>
+          <td class="tr">571,93</td>
+          <td class="tr">17,57 €</td>
+          <td class="tr"><strong>10.048,81 €</strong></td>
+          <td class="tr">14–19 €</td>
+          <td class="tr">9.436,84 €</td>
+          <td class="tr neg">+612 €</td>
+          <td class="tc"><span class="badge badge-yellow">B. alta</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">04.05.03</td>
+          <td><strong>Limpieza exterior trasteros y elementos de cubierta</strong><div class="subnote">Crítico (+66 %); muy alto para limpieza superficial</div></td>
+          <td class="tc">m²</td>
+          <td class="tr">135,95</td>
+          <td class="tr">9,96 €</td>
+          <td class="tr"><strong>1.354,06 €</strong></td>
+          <td class="tr">4,50–7,50 €</td>
+          <td class="tr">815,70 €</td>
+          <td class="tr neg">+538 €</td>
+          <td class="tc"><span class="badge badge-red">Crítico</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">04.05.04</td>
+          <td><strong>Pintura exterior transpirable trasteros cubierta</strong><div class="subnote">En precio de mercado Menorca</div></td>
+          <td class="tc">m²</td>
+          <td class="tr">135,95</td>
+          <td class="tr">17,57 €</td>
+          <td class="tr"><strong>2.388,64 €</strong></td>
+          <td class="tr">14–19 €</td>
+          <td class="tr">2.243,17 €</td>
+          <td class="tr neg">+145 €</td>
+          <td class="tc"><span class="badge badge-yellow">B. alta</span></td>
+        </tr>
+    <tr class="cap-header-row">
+      <td colspan="10">CAPÍTULO 05 — INSTALACIÓN ELÉCTRICA (Ofertado: 22.500,00 € | Media Menorca: 5.600,00 € | Desviación: +301,8 %)</td>
+    </tr>
+        <tr>
+          <td class="mono tc">05.01</td>
+          <td><strong>Instalación general de puesta a tierra (edificio 8 viv.)</strong><div class="subnote">Crítico (+233 %): fuera de mercado (2,5× a 5× coste habitual Menorca)</div></td>
+          <td class="tc">ud</td>
+          <td class="tr">1,00</td>
+          <td class="tr">15.000,00 €</td>
+          <td class="tr"><strong>15.000,00 €</strong></td>
+          <td class="tr">3.000–6.000 €</td>
+          <td class="tr">4.500,00 €</td>
+          <td class="tr neg">+10.500 €</td>
+          <td class="tc"><span class="badge badge-red">Crítico</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">05.02</td>
+          <td><strong>Revisión y verificación instalación eléctrica comunitaria</strong><div class="subnote">Crítico (+582 %): solo inspección + informe; excluye reparaciones</div></td>
+          <td class="tc">ud</td>
+          <td class="tr">1,00</td>
+          <td class="tr">7.500,00 €</td>
+          <td class="tr"><strong>7.500,00 €</strong></td>
+          <td class="tr">700–1.500 €</td>
+          <td class="tr">1.100,00 €</td>
+          <td class="tr neg">+6.400 €</td>
+          <td class="tc"><span class="badge badge-red">Crítico</span></td>
+        </tr>
+    <tr class="cap-header-row">
+      <td colspan="10">CAPÍTULO 06 — GESTIÓN DE RESIDUOS (Ofertado: 2.205,68 € | Media Menorca: 984,38 € | Desviación: +124,1 %)</td>
+    </tr>
+        <tr>
+          <td class="mono tc">06.01</td>
+          <td><strong>Carga mecánica, transporte a planta RCD y canon (Es Milà)</strong><div class="subnote">Crítico (+124 %): precio excesivo + línea fantasma de 5,67 m³</div></td>
+          <td class="tc">m³</td>
+          <td class="tr">11,25</td>
+          <td class="tr">196,06 €</td>
+          <td class="tr"><strong>2.205,68 €</strong></td>
+          <td class="tr">65–110 €</td>
+          <td class="tr">984,38 €</td>
+          <td class="tr neg">+1.221 €</td>
+          <td class="tc"><span class="badge badge-red">Crítico</span></td>
+        </tr>
+    <tr class="cap-header-row">
+      <td colspan="10">CAPÍTULO 07 — SEGURIDAD Y SALUD (Ofertado: 7.955,00 € | Media Menorca: 5.015,00 € | Desviación: +58,6 %)</td>
+    </tr>
+        <tr>
+          <td class="mono tc">07.01</td>
+          <td><strong>Redacción y tramitación Plan de Seguridad y Salud</strong><div class="subnote">En precio de mercado</div></td>
+          <td class="tc">ud</td>
+          <td class="tr">1,00</td>
+          <td class="tr">355,00 €</td>
+          <td class="tr"><strong>355,00 €</strong></td>
+          <td class="tr">300–500 €</td>
+          <td class="tr">400,00 €</td>
+          <td class="tr pos">-45 €</td>
+          <td class="tc"><span class="badge badge-green">OK</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">07.02</td>
+          <td><strong>Comunicación de apertura / alta centro de trabajo</strong><div class="subnote">En precio de mercado</div></td>
+          <td class="tc">ud</td>
+          <td class="tr">1,00</td>
+          <td class="tr">100,00 €</td>
+          <td class="tr"><strong>100,00 €</strong></td>
+          <td class="tr">80–150 €</td>
+          <td class="tr">115,00 €</td>
+          <td class="tr pos">-15 €</td>
+          <td class="tc"><span class="badge badge-green">OK</span></td>
+        </tr>
+        <tr>
+          <td class="mono tc">07.03</td>
+          <td><strong>Medidas de protección Seguridad y Salud (alzada)</strong><div class="subnote">Crítico (+67 %): texto genérico obra nueva; andamio ya pagado aparte</div></td>
+          <td class="tc">ud</td>
+          <td class="tr">1,00</td>
+          <td class="tr">7.500,00 €</td>
+          <td class="tr"><strong>7.500,00 €</strong></td>
+          <td class="tr">3.500–5.500 €</td>
+          <td class="tr">4.500,00 €</td>
+          <td class="tr neg">+3.000 €</td>
+          <td class="tc"><span class="badge badge-red">Crítico</span></td>
+        </tr>
+    <tr class="cap-header-row">
+      <td colspan="10">CAPÍTULO 08 — CONTROL DE CALIDAD (Ofertado: 400,00 € | Media Menorca: 680,00 € | Desviación: -41,2 %)</td>
+    </tr>
+        <tr>
+          <td class="mono tc">08.01</td>
+          <td><strong>Prueba de servicio para comprobar estanqueidad cubierta</strong><div class="subnote">Económico; faltan ensayos estructurales de Cap. 01 y 02</div></td>
+          <td class="tc">ud</td>
+          <td class="tr">4,00</td>
+          <td class="tr">100,00 €</td>
+          <td class="tr"><strong>400,00 €</strong></td>
+          <td class="tr">120–220 €</td>
+          <td class="tr">680,00 €</td>
+          <td class="tr pos">-280 €</td>
+          <td class="tc"><span class="badge badge-green">OK</span></td>
+        </tr>
+    <tr class="total-row">
+      <td colspan="5"><strong>TOTAL GENERAL (50 PARTIDAS · SIN IVA)</strong></td>
+      <td class="tr"><strong>276.604,68 €</strong></td>
+      <td class="tr"><strong>135.414 €–203.976 €</strong></td>
+      <td class="tr"><strong>169.694,76 €</strong></td>
+      <td class="tr neg"><strong>+106.910 €</strong></td>
+      <td class="tc"><span class="badge badge-red">+63,0 %</span></td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="page-break"></div>
+
+<h2>7. Escenarios Económicos y Plan de Acción Recomendado</h2>
+<p>Consolidando tanto la <strong>corrección de precios unitarios a mercado real de Menorca</strong> como el <strong>ajuste de errores y criterios de medición</strong> (2 perfiles IPE duplicados, línea fantasma de residuos, posible duplicidad de enlucido de apoyos y racionalización del apuntalamiento), el presupuesto real de esta rehabilitación se sitúa en las siguientes bandas:</p>
+
+<table class="compact-table">
+  <thead>
+    <tr>
+      <th style="width:28%;">Escenario</th>
+      <th style="width:36%;">Hipótesis Aplicada</th>
+      <th class="tr" style="width:18%;">Importe s/ IVA</th>
+      <th class="tr" style="width:18%;">Ahorro vs. Oferta</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Oferta Actual (Cirlan)</strong></td>
+      <td>Presupuesto original tal como está redactado (con errores y sobreprecios)</td>
+      <td class="tr neg"><strong>276.604,68 €</strong></td>
+      <td class="tr">—</td>
+    </tr>
+    <tr>
+      <td><strong>Escenario Conservador (Techo Menorca)</strong></td>
+      <td>Precios en banda alta de Menorca + corrección de errores objetivos de medición</td>
+      <td class="tr"><strong>190.000 – 204.000 €</strong></td>
+      <td class="tr pos"><strong>72.600 – 86.600 € (-26 % a -31 %)</strong></td>
+    </tr>
+    <tr>
+      <td><strong>Escenario Objetivo Negociación</strong></td>
+      <td>Precios medios de contrata Menorca tras licitación con 3 constructoras locales</td>
+      <td class="tr pos"><strong>165.000 – 185.000 €</strong></td>
+      <td class="tr pos"><strong>91.600 – 111.600 € (-33 % a -40 %)</strong></td>
+    </tr>
+    <tr>
+      <td><strong>Escenario Optimizado por Gremios</strong></td>
+      <td>Contratación directa de especialidades clave (acero, electricidad, aluminio) + albañilería</td>
+      <td class="tr pos"><strong>140.000 – 160.000 €</strong></td>
+      <td class="tr pos"><strong>116.600 – 136.600 € (-42 % a -49 %)</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="callout success">
+  <div class="callout-title">Hoja de Ruta Recomendada para la Propiedad / Comunidad (7 Pasos Concretos)</div>
+  <ol>
+    <li><strong>Solicitar al técnico redactor unas mediciones ciegas corregidas:</strong> Subsanar las 6 incidencias de medición (M1 a M6), sustituir el criterio de apuntalamiento por m²/fase o ml de sopanda, y eliminar las referencias rotas (<em>unidad N-13</em>) antes de pedir precios comparativos.</li>
+    <li><strong>Pedir un mínimo de 2–3 ofertas adicionales a constructoras locales de Menorca</strong> sobre las mediciones ciegas corregidas, comparando en estricta igualdad de condiciones.</li>
+    <li><strong>Exigir el desglose inmediato de todas las Partidas Alzadas (49.335 €):</strong> No aceptar precios cerrados sin medición ni desglose en <code>01.05.02</code> (13.498 €), <code>05.01</code> (15.000 €), <code>05.02</code> (7.500 €), <code>04.03.01/02</code> (5.838 €) y <code>07.03</code> (7.500 €).</li>
+    <li><strong>Segregar o contrastar directamente el Capítulo 05 (Electricidad) y el Acero/Aluminio:</strong> Un instalador electricista habilitado en Menorca puede ejecutar puesta a tierra + revisión completa por <strong>4.000 – 7.500 €</strong> frente a los 22.500 € ofertados (ahorro directo de hasta 15.000 €). Lo mismo aplica al suministro de los 6.020 kg de IPE + pletinas (ahorro directo de 15.000–20.000 €) y a las 16 persianas mallorquinas de aluminio marino.</li>
+    <li><strong>Auditar el precio del acero y la justificación de las 100 pletinas:</strong> Confirmar con el calculista si los 1.633 kg de pletinas laterales (120×4 mm a toda longitud a ambos lados) son estrictamente necesarios en todas las crujías y exigir el suministro en rango de mercado (≤ 4,00 €/kg) y el conjunto instalado ≤ 6,50 €/kg.</li>
+    <li><strong>Cerrar por contrato los «costes ocultos»:</strong> Dejar explícitos por escrito el tipo de IVA aplicable (10 % vs. 21 %), el número de meses de alquiler de andamio incluidos, quién asume las tasas municipales de ocupación de vía pública en Maó, y los ensayos de control de calidad estructural.</li>
+    <li><strong>Establecer contrato a precio cerrado con certificaciones a origen:</strong> Fijar plazo de ejecución, plan de afección a viviendas ocupadas, retención de garantía del 5 % durante 1 año y prohibición de precios contradictorios no aprobados previamente por escrito por la propiedad y la Dirección Facultativa.</li>
+  </ol>
+</div>
+
+</body>
+</html>
