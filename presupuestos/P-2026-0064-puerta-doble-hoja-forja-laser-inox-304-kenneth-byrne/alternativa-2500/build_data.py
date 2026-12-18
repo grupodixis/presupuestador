@@ -32,15 +32,15 @@ DATA = {
         "web": "https://www.hamenorca.com"
     },
     "proyecto": {
-        "titulo": "Puerta Exterior Abatible de Doble Hoja Estilo Forja Clásica (≈ 1,83 × 1,52/1,83 m) en Acero Inoxidable AISI 304 con Adornos en Placa de 10 mm Cortados con Láser CNC y Acabado Negro Exterior",
+        "titulo": "Puerta Exterior Abatible de Doble Hoja Estilo Forja Clásica (1,73 m ancho × 2,30 m altura centro / ≈ 2,00 m laterales) en Acero Inoxidable AISI 304 con Adornos en Placa de 10 mm Cortados con Láser CNC y Acabado Negro Exterior",
         "medidas_aprox": {
-            "ancho_total": "≈ 1,83 m (dos hojas simétricas de aprox. 0,91 m cada una)",
-            "altura_laterales": "≈ 1,52 m",
-            "altura_centro": "≈ 1,83 m (incluyendo arco y crestería decorativa superior)"
+            "ancho_total": "1,73 m (dos hojas simétricas de aprox. 0,865 m cada una)",
+            "altura_laterales": "≈ 2,00 m (proporcional al arco y crestería)",
+            "altura_centro": "2,30 m (altura máxima en el centro incluyendo arco y crestería)"
         },
         "pesos_estimados": {
-            "peso_hoja_kg": 57.0,
-            "peso_total_conjunto_kg": 114.0,
+            "peso_hoja_kg": 65.0,
+            "peso_total_conjunto_kg": 130.0,
             "peso_neto_laser_10mm_kg": 50.0,
             "peso_bruto_chapa_10mm_kg": 138.0
         },
@@ -67,8 +67,8 @@ DATA = {
         },
         {
             "id": "02",
-            "concepto": "Fabricación a medida de puerta abatible de doble hoja (≈ 1,83 × 1,52/1,83 m) en Acero Inoxidable AISI 304 con adornos tipo forja cortados con láser CNC en placa de 10 mm",
-            "descripcion": "Suministro de perfiles y fabricación en taller mediante soldadura TIG de dos hojas simétricas (~0,91 m/hoja) con bastidor en tubo inox AISI 304 40×40×2 mm curvado en arco, arco interior en tubo 40×20×2 mm, 12 barrotes macizos de 14×14 mm, jambas de fijación y conjunto integral de ornamentos clásicos tipo forja (crestería con remate central, cenefas curvas, rizos, anillas y zócalos de volutas) cortados con láser CNC en placa maciza de acero inoxidable AISI 304 de 10 mm de espesor. Incluye desbarbado fino de cantos, decapado y pasivado químico de soldaduras y premontaje de ajuste.",
+            "concepto": "Fabricación a medida de puerta abatible de doble hoja (1,73 m ancho × 2,30 m altura centro) en Acero Inoxidable AISI 304 con adornos tipo forja cortados con láser CNC en placa de 10 mm",
+            "descripcion": "Suministro de perfiles y fabricación en taller mediante soldadura TIG de dos hojas simétricas (~0,865 m/hoja; ≈ 2,00 m en laterales y 2,30 m al centro) con bastidor en tubo inox AISI 304 40×40×2 mm curvado en arco, arco interior en tubo 40×20×2 mm, 12 barrotes macizos de 14×14 mm, jambas de fijación y conjunto integral de ornamentos clásicos tipo forja (crestería con remate central, cenefas curvas, rizos, anillas y zócalos de volutas) cortados con láser CNC en placa maciza de acero inoxidable AISI 304 de 10 mm de espesor. Incluye desbarbado fino de cantos, decapado y pasivado químico de soldaduras y premontaje de ajuste.",
             "unidad": "conj",
             "cantidad": 1,
             "precio_unitario": 1580.00,
@@ -136,11 +136,11 @@ DATA = {
         {
             "id": "C04",
             "concepto": "Perfilería estructural Inox AISI 304 y curvado",
-            "descripcion": "Tubo 40×40×2 mm (18 ml / 3 barras), tubo 40×20×2 mm (6 ml / 1 barra), barra maciza 14×14 mm (18 ml / 3 barras), pletinas, curvado 4 arcos y porte",
+            "descripcion": "Tubo 40×40×2 mm (24 ml / 4 barras por altura 2,30 m), tubo 40×20×2 mm (6 ml / 1 barra), barra maciza 14×14 mm (24 ml / 4 barras), pletinas, curvado 4 arcos y porte",
             "unidad": "lote",
             "cantidad": 1.0,
-            "coste_unitario": 490.00,
-            "coste_total": 490.00,
+            "coste_unitario": 600.00,
+            "coste_total": 600.00,
             "origen": "Tarifa perfiles inox 304 + curvado"
         },
         {
@@ -176,11 +176,11 @@ DATA = {
         {
             "id": "C08",
             "concepto": "Tratamiento pintura taller HAM (sin horno)",
-            "descripcion": "Matizado inox + imprimación epoxi fosfatante adherencia inox + 2 capas poliuretano 2C RAL 9005 (mat. 160 € + 8,0 h @ 30,00 €/h = 240 €)",
+            "descripcion": "Matizado inox + imprimación epoxi fosfatante adherencia inox + 2 capas poliuretano 2C RAL 9005 (mat. 190 € + 8,0 h @ 30,00 €/h = 240 €)",
             "unidad": "lote",
             "cantidad": 1.0,
-            "coste_unitario": 400.00,
-            "coste_total": 400.00,
+            "coste_unitario": 430.00,
+            "coste_total": 430.00,
             "origen": "Norma taller HAM (imprimación + acabado sin horno)"
         },
         {
@@ -196,7 +196,7 @@ DATA = {
         {
             "id": "C10",
             "concepto": "MO Montaje e instalación completa en obra",
-            "descripcion": "2 operarios (14,0 h totales @ 35,00 €/h): anclaje químico jambas, colgado hojas (~57 kg/hoja), nivelación, ajuste cerradura/pasador y retoques",
+            "descripcion": "2 operarios (14,0 h totales @ 35,00 €/h): anclaje químico jambas, colgado hojas (~65 kg/hoja), nivelación, ajuste cerradura/pasador y retoques",
             "unidad": "h",
             "cantidad": 14.0,
             "coste_unitario": 35.00,
@@ -215,24 +215,24 @@ DATA = {
         "suplemento_venta_bi": 1100.00
     },
     "totales_base_304": {
-        "coste_directo_total": 4540.00,
+        "coste_directo_total": 4680.00,
         "base_imponible": 2500.00,
         "iva_porcentaje": 21,
         "iva_importe": 525.00,
         "total_con_iva": 3025.00,
-        "beneficio_bruto": -2040.00,
-        "margen_sobre_venta_pct": -81.60,
-        "margen_sobre_coste_pct": -44.93
+        "beneficio_bruto": -2180.00,
+        "margen_sobre_venta_pct": -87.20,
+        "margen_sobre_coste_pct": -46.58
     },
     "totales_alternativa_316": {
-        "coste_directo_total": 5260.00,
+        "coste_directo_total": 5400.00,
         "base_imponible": 3600.00,
         "iva_porcentaje": 21,
         "iva_importe": 756.00,
         "total_con_iva": 4356.00,
-        "beneficio_bruto": -1660.00,
-        "margen_sobre_venta_pct": -46.11,
-        "margen_sobre_coste_pct": -31.56
+        "beneficio_bruto": -1800.00,
+        "margen_sobre_venta_pct": -50.00,
+        "margen_sobre_coste_pct": -33.33
     },
     "incluidos": [
         "Visita técnica previa a la propiedad en Menorca para toma de medidas reales y revisión de pilares.",
@@ -250,7 +250,7 @@ DATA = {
         "IVA (21%) mostrado de forma separada en el cuadro de totales."
     ],
     "analisis_interno": {
-        "nota_precio_fijado": "ALTERNATIVA COMERCIAL SOLICITADA POR DIRECCIÓN A 2.500,00 € + IVA (3.025,00 € IVA INCL.). Este importe queda deliberadamente por debajo del coste técnico directo estimado (4.540,00 €), generando una desviación negativa teórica de -2.040,00 € (-81,60% s/venta) si se ejecuta con la especificación completa de placa 10 mm láser CNC + AISI 304 + montaje. Conservar la oferta base de 7.550,00 € + IVA como referencia técnica real.",
+        "nota_precio_fijado": "ALTERNATIVA COMERCIAL SOLICITADA POR DIRECCIÓN A 2.500,00 € + IVA (3.025,00 € IVA INCL.) para medidas actualizadas 1,73 m ancho × 2,30 m altura centro (≈ 2,00 m laterales; ~65 kg/hoja). Este importe queda deliberadamente por debajo del coste técnico directo estimado (4.680,00 €), generando una desviación negativa teórica de -2.180,00 € (-87,20% s/venta) con la especificación completa de placa 10 mm láser CNC + AISI 304 + montaje.",
         "complejidad": {
             "puntuacion": 10,
             "factor_recomendado": "1,3x",
@@ -262,7 +262,7 @@ DATA = {
             ]
         },
         "riesgos": [
-            "RIESGO ECONÓMICO CRÍTICO: Precio de venta (2.500,00 € + IVA) inferior al coste técnico directo estimado (4.540,00 €; desviación -2.040,00 €). Válido únicamente como alternativa comercial consciente o sujeta a rediseño/optimización posterior.",
+            "RIESGO ECONÓMICO CRÍTICO: Precio de venta (2.500,00 € + IVA) inferior al coste técnico directo estimado (4.680,00 € para 1,73×2,30 m; desviación -2.180,00 €). Válido únicamente como alternativa comercial consciente o sujeta a rediseño/optimización posterior.",
             "Desplomes o descuadres en los pilares existentes de piedra/marés o fábrica (requiere replanteo exacto antes de cortar el láser y jambas regulables).",
             "Variación del precio final del corte láser CNC en chapa inox 304 de 10 mm según la densidad exacta de corte y perímetro de perforaciones del DXF definitivo (confirmar oferta cerrada con Recam Laser antes de lanzar pedido).",
             "Riesgo de adherencia de pintura sobre inoxidable si no se realiza desengrasado estricto y matizado uniforme en los cantos cortados por láser con nitrógeno antes de aplicar la imprimación epoxi fosfatante."

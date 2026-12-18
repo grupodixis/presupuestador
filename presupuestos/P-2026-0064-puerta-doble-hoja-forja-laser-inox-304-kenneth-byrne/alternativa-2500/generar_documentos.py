@@ -252,7 +252,7 @@ def create_excel():
 
     ws2["B2"] = f"ESTUDIO INTERNO (ALTERNATIVA 2.500 € + IVA) — {DATA['codigo']} (HAM ESTRUCTURAS METÁLICAS)"
     ws2["B2"].font = font_title
-    ws2["B3"] = "AVISO: Precio comercial fijado en 2.500,00 € + IVA por dirección (POR DEBAJO DEL COSTE TÉCNICO ESTIMADO DE 4.540,00 €)"
+    ws2["B3"] = "AVISO: Precio comercial fijado en 2.500,00 € + IVA por dirección (POR DEBAJO DEL COSTE TÉCNICO ESTIMADO DE 4.680,00 € para 1,73 × 2,30 m)"
     ws2["B3"].font = font_red
 
     headers_int = ["ID", "Concepto de Coste", "Descripción Técnica / Operativa", "Ud.", "Cant.", "Coste Unit.", "Coste Total", "Origen / Justificación"]
@@ -501,7 +501,7 @@ def create_html_and_pdf():
 
   <h1>PRESUPUESTO ORIENTATIVO {DATA['codigo']} — PUERTA DE DOBLE HOJA ESTILO FORJA EN ACERO INOXIDABLE</h1>
   <div class="banner-ori">
-    <strong>PRESUPUESTO ORIENTATIVO SUJETO A VISITA TÉCNICA:</strong> Valoración aproximada para fabricación, acabado e instalación en Menorca según fotografía y medidas facilitadas (≈ 1,83 × 1,52/1,83 m). Incluye desplazamiento a la propiedad para toma de medidas exactas, comprobación de pilares y emisión de oferta definitiva cerrada.
+    <strong>PRESUPUESTO ORIENTATIVO SUJETO A VISITA TÉCNICA:</strong> Valoración para fabricación, acabado e instalación en Menorca según diseño de referencia y medidas facilitadas (<strong>1,73 m ancho × 2,30 m altura al centro</strong>; ≈ 2,00 m en laterales). Incluye desplazamiento a la propiedad para comprobación definitiva de hueco, pilares y emisión de oferta cerrada.
   </div>
 
   <table class="meta">
@@ -518,8 +518,8 @@ def create_html_and_pdf():
       <td>{DATA['fecha']} · {DATA['validez_dias']} días</td>
     </tr>
     <tr>
-      <td class="lbl">Dimensiones aprox.</td>
-      <td colspan="3">Ancho total: {med['ancho_total']} · Altura laterales: {med['altura_laterales']} · Altura máx. centro: {med['altura_centro']}</td>
+      <td class="lbl">Dimensiones</td>
+      <td colspan="3">Ancho total: <strong>{med['ancho_total']}</strong> · Altura centro: <strong>{med['altura_centro']}</strong> · Altura laterales: {med['altura_laterales']}</td>
     </tr>
   </table>
 
@@ -532,8 +532,8 @@ def create_html_and_pdf():
     <div class="img-box">
       <img src="referencia-diseno-cliente.png" alt="Referencia diseño puerta doble hoja">
       <div class="img-cap">
-        <strong>Diseño de referencia facilitado por el cliente</strong><br>
-        Adornos estilo forja clásica ejecutados mediante corte láser CNC en placa maciza de acero inoxidable de 10 mm sobre bastidor inox 304 acabado en negro exterior.
+        <strong>Diseño estético de referencia facilitado por el cliente</strong><br>
+        Proporciones adaptadas a las medidas del hueco: <strong>1,73 m de ancho × 2,30 m de altura máxima al centro</strong> (≈ 2,00 m en laterales). Adornos estilo forja cortados con láser CNC en placa maciza inox 304 de 10 mm.
       </div>
     </div>
   </div>
@@ -686,7 +686,7 @@ def create_html_and_pdf():
     <div><span class="tag tag-danger">PRECIO BAJO COSTE</span> <span class="tag">USO INTERNO EXCLUSIVO</span> <span class="tag">{DATA['codigo']}</span></div>
   </div>
 
-  <h1>ESTUDIO INTERNO ALTERNATIVA 2.500 € + IVA: PUERTA DOBLE HOJA FORJA LÁSER 10 MM INOX AISI 304 (≈ 1,83 × 1,52/1,83 M)</h1>
+  <h1>ESTUDIO INTERNO ALTERNATIVA 2.500 € + IVA: PUERTA DOBLE HOJA FORJA LÁSER 10 MM INOX AISI 304 (1,73 M ANCHO × 2,30 M CENTRO)</h1>
   <div class="banner-danger">
     <strong>AVISO DE RENTABILIDAD:</strong> {DATA['analisis_interno']['nota_precio_fijado']}
   </div>
@@ -877,7 +877,7 @@ En un entorno insular como Menorca, el hierro forjado tradicional o acero al car
 ---
 
 ### 2. Presupuesto orientativo (fabricación, acabado e instalación en Menorca)
-Adjuntamos el documento detallado (**{DATA['codigo']}**) para unas medidas aproximadas de **1,83 m de ancho total** (dos hojas de ~0,91 m), **1,52 m en laterales** y **1,83 m de altura máxima en el centro**:
+Adjuntamos el documento detallado (**{DATA['codigo']}**) para unas medidas de **1,73 m de ancho total** (dos hojas de ~0,865 m), **2,30 m de altura máxima en el centro** y **≈ 2,00 m en laterales**:
 
 - **Opción Base — Acero Inoxidable AISI 304** (adornos láser en placa de 10 mm, bastidores, herrajes inox, acabado negro epoxi + poliuretano 2C, transporte e instalación completa en propiedad):
   - **Base imponible:** **{eur(tot304['base_imponible'])}**
@@ -928,7 +928,7 @@ To eliminate this issue while achieving the exact classic ornamental presence sh
 *(Technical note: If your property is directly on the seafront, we will evaluate during our site visit whether upgrading to **Marine-Grade AISI 316 Stainless Steel** is advisable.)*
 
 ### 2. Preliminary Estimate (Fabrication, Finish & On-Site Installation in Menorca)
-Attached you will find the detailed estimate document (**Ref. {DATA['codigo']}**) based on the approximate dimensions of **1.83 m total width** (two leaves of ~0.91 m each), **1.52 m side height**, and **1.83 m central peak height**:
+Attached you will find the detailed estimate document (**Ref. {DATA['codigo']}**) based on the dimensions of **1.73 m total width** (two leaves of ~0.865 m each), **2.30 m central peak height**, and **approx. 2.00 m side height**:
 
 - **Base Option — AISI 304 Stainless Steel** (complete fabrication, 10 mm CNC laser-cut ornaments, stainless hardware, 2-pack epoxy + polyurethane black finish, transport, and installation in Menorca):
   - **Net amount (excl. VAT):** **€2,500.00**

@@ -22,7 +22,7 @@ To eliminate this issue while achieving the exact classic ornamental presence sh
 *(Technical note: If your property is directly on the seafront, we will evaluate during our site visit whether upgrading to **Marine-Grade AISI 316 Stainless Steel** is advisable.)*
 
 ### 2. Preliminary Estimate (Fabrication, Finish & On-Site Installation in Menorca)
-Attached you will find the detailed estimate document (**Ref. P-2026-0064-ALT**) based on the approximate dimensions of **1.83 m total width** (two leaves of ~0.91 m each), **1.52 m side height**, and **1.83 m central peak height**:
+Attached you will find the detailed estimate document (**Ref. P-2026-0064-ALT**) based on the dimensions of **1.73 m total width** (two leaves of ~0.865 m each), **2.30 m central peak height**, and **approx. 2.00 m side height**:
 
 - **Base Option — AISI 304 Stainless Steel** (complete fabrication, 10 mm CNC laser-cut ornaments, stainless hardware, 2-pack epoxy + polyurethane black finish, transport, and installation in Menorca):
   - **Net amount (excl. VAT):** **€2,500.00**

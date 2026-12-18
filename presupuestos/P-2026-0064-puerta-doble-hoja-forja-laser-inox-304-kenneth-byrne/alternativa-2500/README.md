@@ -6,8 +6,8 @@
 
 | Opción | Coste Directo Real | Base Imponible | IVA (21%) | Total IVA Inc. | Desviación vs Coste | Margen s/ Venta |
 |---|---:|---:|---:|---:|---:|---:|
-| **Opción Base (AISI 304)** | 4.540,00 € | **2.500,00 €** | 525,00 € | **3.025,00 €** | -2.040,00 € | -81.60% |
-| **Opción Marina (AISI 316)** | 5.260,00 € | **3.600,00 €** | 756,00 € | **4.356,00 €** | -1.660,00 € | -46.11% |
+| **Opción Base (AISI 304)** | 4.680,00 € | **2.500,00 €** | 525,00 € | **3.025,00 €** | -2.180,00 € | -87.20% |
+| **Opción Marina (AISI 316)** | 5.400,00 € | **3.600,00 €** | 756,00 € | **4.356,00 €** | -1.800,00 € | -50.00% |
 
 ### Desglose comercial Opción Base AISI 304 (2.500,00 € + IVA)
 - **01** Visita técnica de replanteo y diseño CAD/CAM: **120,00 €**

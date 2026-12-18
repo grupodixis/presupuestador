@@ -21,7 +21,7 @@ En un entorno insular como Menorca, el hierro forjado tradicional o acero al car
 ---
 
 ### 2. Presupuesto orientativo (fabricación, acabado e instalación en Menorca)
-Adjuntamos el documento detallado (**P-2026-0064-ALT**) para unas medidas aproximadas de **1,83 m de ancho total** (dos hojas de ~0,91 m), **1,52 m en laterales** y **1,83 m de altura máxima en el centro**:
+Adjuntamos el documento detallado (**P-2026-0064-ALT**) para unas medidas de **1,73 m de ancho total** (dos hojas de ~0,865 m), **2,30 m de altura máxima en el centro** y **≈ 2,00 m en laterales**:
 
 - **Opción Base — Acero Inoxidable AISI 304** (adornos láser en placa de 10 mm, bastidores, herrajes inox, acabado negro epoxi + poliuretano 2C, transporte e instalación completa en propiedad):
   - **Base imponible:** **2.500,00 €**
