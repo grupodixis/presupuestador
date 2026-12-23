@@ -1,14 +1,14 @@
 {
   "proyecto": {
     "codigo": "P-2026-0072",
-    "referencia": "PRE-2026-1223-CELOSIA-CANCELAS-LUIS-RECABARREN-R2",
-    "titulo": "Celosía Perimetral de Lamas Diagonales (70 ml), Puerta Corredera Motorizada (3,80×2,20 m) y Puertas Peatonales Doble (1,80×2,20 m) y Simple (1,00×2,20 m) en Aluminio Gris Antracita Texturizado · Menorca",
+    "referencia": "PRE-2026-1223-CELOSIA-CANCELAS-LUIS-RECABARREN-R3",
+    "titulo": "Celosía Perimetral de Lamas Diagonales (80 ml), Puerta Corredera Motorizada (3,80×2,20 m) y Puertas Peatonales Doble (1,80×2,20 m) y Simple (1,00×2,20 m) en Aluminio Gris Antracita Texturizado · Menorca",
     "caracter": "Presupuesto llave en mano (fabricación, suministro, automatización/pestillos eléctricos y montaje en obra) sujeto a medición definitiva en obra",
     "fecha": "23 de diciembre de 2026",
     "fecha_iso": "2026-12-23",
     "validez_dias": 30,
     "plazo_entrega": "4 a 6 semanas desde toma definitiva de medidas en obra y aceptación",
-    "plazo_montaje": "4 a 5 jornadas laborales en obra (equipo de 2 oficiales)",
+    "plazo_montaje": "5 jornadas laborales en obra (equipo de 2 oficiales)",
     "forma_pago": "100% a la aceptación del presupuesto (o condiciones acordadas expresamente con dirección)",
     "lugar_obra": "Menorca (Illes Balears · ubicación exacta a confirmar en replanteo)",
     "ambiente": "Ambiente marino exterior Menorca (Categoría C4/C5 — aluminio lacado Gris Antracita Texturizado RAL 7016 QUALICOAT SEASIDE y herrajes/tornillería inox A4 / AISI 316)"
@@ -39,17 +39,17 @@
   "partidas_cliente": [
     {
       "num": "01",
-      "codigo_partida": "CEL-ALU-70ML",
+      "codigo_partida": "CEL-ALU-80ML",
       "concepto": "Celosía perimetral de lamas diagonales en aluminio Gris Antracita Texturizado (h = 1,00 m) con soportes verticales embutidos cada 1,20 ml",
-      "descripcion": "Suministro, fabricación en taller e instalación en obra de 70,00 ml de valla/celosía exterior de 1,00 m de altura formada por lamas diagonales de aluminio extrusionado serie CORTIZO (ref. 2747) en acabado lacado Gris Antracita Texturizado (RAL 7016 Texturado · certificación marina QUALICOAT SEASIDE apta para Menorca), fijadas mediante soportes específicos de lama a juego sobre tubos verticales cuadrados de aluminio 40×40×1,4 mm dispuestos cada 1,20 ml (~60 montantes con tapón superior y remates perimetrales). Incluye empotramiento/embutido de postes en muro u obra existente (recibido con mortero sin retracción / anclaje químico), tornillería inoxidable A4, transporte a obra, replanteo, nivelación y montaje completo.",
+      "descripcion": "Suministro, fabricación en taller e instalación en obra de 80,00 ml de valla/celosía exterior de 1,00 m de altura formada por lamas diagonales de aluminio extrusionado serie CORTIZO (ref. 2747) en acabado lacado Gris Antracita Texturizado (RAL 7016 Texturado · certificación marina QUALICOAT SEASIDE apta para Menorca), fijadas mediante soportes específicos de lama a juego sobre tubos verticales cuadrados de aluminio 40×40×1,4 mm dispuestos cada 1,20 ml (~68 montantes con tapón superior y remates perimetrales). Incluye empotramiento/embutido de postes en muro u obra existente (recibido con mortero sin retracción / anclaje químico), tornillería inoxidable A4, transporte a obra, replanteo, nivelación y montaje completo.",
       "unidad": "ml",
-      "cantidad": 70.00,
+      "cantidad": 80.00,
       "precio_unitario": 235.00,
-      "importe": 16450.00,
-      "coste_unitario": 182.21,
-      "coste_total": 12754.53,
-      "margen_euros": 3695.47,
-      "margen_pct": 22.46
+      "importe": 18800.00,
+      "coste_unitario": 182.32,
+      "coste_total": 14585.85,
+      "margen_euros": 4214.15,
+      "margen_pct": 22.42
     },
     {
       "num": "02",
@@ -95,15 +95,15 @@
     }
   ],
   "totales_economicos": {
-    "base_imponible": 29980.00,
+    "base_imponible": 32330.00,
     "iva_porcentaje": 21,
-    "iva_importe": 6295.80,
-    "total_presupuesto": 36275.80
+    "iva_importe": 6789.30,
+    "total_presupuesto": 39119.30
   },
   "referencia_proveedor": {
     "proveedor": "Madereros Reunidos, S.A. (MADERESA · Pol. Ind. La Trotxa, P-37, 07730 Alaior, Menorca)",
     "comercial": "Juan Carlos Sintes Guardia (jcsguardia@maderesa.net · 618 614 573)",
-    "oferta_num": "2.026/OFM/4.548 · Presupuesto 2157/1 (Rev. 2: +35% mat. puertas · Gris Antracita Texturizado)",
+    "oferta_num": "2.026/OFM/4.548 · Presupuesto 2157/1 (Rev. 3: 80 ml celosía · +35% mat. puertas · Gris Antracita Texturizado)",
     "fecha": "03/12/2026 (Rev. 23/12/2026)",
     "base_imponible_ofertada": 11530.23,
     "iva_ofertado": 2421.35,
@@ -118,35 +118,35 @@
     "materiales_y_logistica": [
       {
         "partida": "01",
-        "concepto": "Base aluminio Cortizo Celosía 70 ml (Maderesa 2157/1 Pos. 1 · 11 tramos × 6,35 m · lama 2747 + soportes 292711 + tubos 40×40 + remates, Gris Antracita Texturizado RAL 7016)",
+        "concepto": "Base aluminio Cortizo Celosía 80 ml (escalado desde Maderesa Pos. 1 · 124,76 €/ml × 80 ml · ~12,6 tramos × 6,35 m · lama 2747 + soportes 292711 + tubos 40×40 + remates, Gris Antracita Texturizado RAL 7016)",
         "unidad": "pa",
         "cantidad": 1.00,
-        "coste_unitario": 8714.53,
-        "coste_total": 8714.53
+        "coste_unitario": 9980.85,
+        "coste_total": 9980.85
       },
       {
         "partida": "01",
-        "concepto": "Ajuste material postes cada 1,20 m embutidos (~60 postes × 1,25 m = 75 ml vs 52 ml / 44 tapones de Maderesa: +4 barras tubo 40×40×1,4 + 16 tapones + p.p. soportes)",
+        "concepto": "Ajuste material postes cada 1,20 m embutidos (~68 postes × 1,25 m = 85 ml → 14 barras tubo 40×40×1,4 vs proporción Maderesa: +5 barras + tapones + p.p. soportes)",
         "unidad": "pa",
         "cantidad": 1.00,
-        "coste_unitario": 360.00,
-        "coste_total": 360.00
+        "coste_unitario": 415.00,
+        "coste_total": 415.00
       },
       {
         "partida": "01",
-        "concepto": "Material auxiliar empotramiento 60 postes (mortero sin retracción / resina epoxi, brocas corona, tornillería/remaches inox A4 lacados gris antracita)",
+        "concepto": "Material auxiliar empotramiento 68 postes (mortero sin retracción / resina epoxi, brocas corona, tornillería/remaches inox A4 lacados gris antracita)",
         "unidad": "pa",
         "cantidad": 1.00,
-        "coste_unitario": 320.00,
-        "coste_total": 320.00
+        "coste_unitario": 365.00,
+        "coste_total": 365.00
       },
       {
         "partida": "01",
-        "concepto": "Transporte local Alaior/Sant Lluís → obra (perfilería 6,50 m / módulos celosía 70 ml)",
+        "concepto": "Transporte local Alaior/Sant Lluís → obra (perfilería 6,50 m / módulos celosía 80 ml)",
         "unidad": "viaje",
         "cantidad": 1.00,
-        "coste_unitario": 180.00,
-        "coste_total": 180.00
+        "coste_unitario": 190.00,
+        "coste_total": 190.00
       },
       {
         "partida": "02",
@@ -256,19 +256,19 @@
     "mano_obra": [
       {
         "partida": "01",
-        "concepto": "MO Taller — Corte y mecanizado 60 postes 40×40 (1,25 m), corte ~1.050 ml de lamas a módulos 1,20 m y montaje soportes lama",
+        "concepto": "MO Taller — Corte y mecanizado 68 postes 40×40 (1,25 m), corte ~1.200 ml de lamas a módulos 1,20 m y montaje soportes lama",
         "tipo": "Taller",
-        "horas": 36.00,
+        "horas": 41.00,
         "tarifa_hora": 35.00,
-        "coste_total": 1260.00
+        "coste_total": 1435.00
       },
       {
         "partida": "01",
-        "concepto": "MO Montaje Obra — Replanteo 70 ml, cajeado/embutido y aplomado 60 postes c/1,20 m, recibido y montaje ~58 paños de celosía",
+        "concepto": "MO Montaje Obra — Replanteo 80 ml, cajeado/embutido y aplomado 68 postes c/1,20 m, recibido y montaje ~67 paños de celosía",
         "tipo": "Montaje",
-        "horas": 48.00,
+        "horas": 55.00,
         "tarifa_hora": 40.00,
-        "coste_total": 1920.00
+        "coste_total": 2200.00
       },
       {
         "partida": "02",
@@ -328,29 +328,29 @@
       }
     ],
     "totales_escandallo": {
-      "coste_materiales_logistica": 16211.98,
-      "horas_taller": 68.00,
-      "coste_mo_taller": 2380.00,
-      "horas_montaje": 79.00,
-      "coste_mo_montaje": 3160.00,
-      "horas_totales": 147.00,
-      "coste_mo_total": 5540.00,
-      "coste_directo_total": 21751.98,
-      "precio_venta_total": 29980.00,
-      "margen_bruto_euros": 8228.02,
-      "margen_bruto_porcentaje": 27.45
+      "coste_materiales_logistica": 17588.30,
+      "horas_taller": 73.00,
+      "coste_mo_taller": 2555.00,
+      "horas_montaje": 86.00,
+      "coste_mo_montaje": 3440.00,
+      "horas_totales": 159.00,
+      "coste_mo_total": 5995.00,
+      "coste_directo_total": 23583.30,
+      "precio_venta_total": 32330.00,
+      "margen_bruto_euros": 8746.70,
+      "margen_bruto_porcentaje": 27.05
     },
     "alertas_tecnicas_y_riesgos": [
-      "ACTUALIZACIÓN REV. 2 (23/12/2026) — +35% MATERIAL EN PUERTAS, CELOSÍA A 235 €/ML Y ACABADO GRIS ANTRACITA TEXTURIZADO: Conforme a directriz de dirección, se ha incrementado el coste de perfilería/lamas de aluminio en las 3 puertas un +35% (P02: 1.630 → 2.200,50 €, P03: 1.235 → 1.667,25 €, P04: 662,74 → 894,70 €; total +1.234,71 € de coste directo), manteniendo el margen objetivo ~33,5% en puertas (P02: 6.960 €, P03: 4.130 €, P04: 2.440 €). La Partida 01 (celosía) se fija en 235,00 €/ml + IVA (16.450,00 €; margen 22,46% s/venta). Acabado actualizado a Lacado Gris Antracita Texturizado (RAL 7016 Texturado · QUALICOAT SEASIDE).",
+      "ACTUALIZACIÓN REV. 3 (23/12/2026) — 80 ML CELOSÍA A 235 €/ML, +35% MATERIAL EN PUERTAS Y GRIS ANTRACITA TEXTURIZADO: La medición de celosía (Partida 01) se amplía a 80,00 ml a 235,00 €/ml + IVA = 18.800,00 € (coste directo escalado a 14.585,85 € · margen 22,42% s/venta; ~68 postes cada 1,20 ml). En las 3 puertas se mantiene el +35% en aluminio (P02: 2.200,50 €, P03: 1.667,25 €, P04: 894,70 €; ventas: 6.960 €, 4.130 €, 2.440 €) y todo el proyecto en Lacado Gris Antracita Texturizado (RAL 7016 Texturado · QUALICOAT SEASIDE).",
       "DISCREPANCIA CRÍTICA 1 EN MADERESA (PARTIDAS 3 Y 4 — FALTA 1 HOJA PEATONAL): En Presupuesto 2157/1 Pos. 3, Maderesa únicamente presupuestó 2 uds de 1,00×2,20 m (1.325,48 € netos, con 6 bisagras y 12 escuadras totales para toda la obra). Sin embargo, el cliente solicita 1 puerta peatonal DOBLE de 1,80×2,20 m (2 hojas de ~0,90 m) + 1 puerta peatonal SIMPLE de 1,00×2,20 m (1 hoja) = 3 hojas peatonales en total (9 bisagras y 16 escuadras contando la corredera). En este escandallo ya está corregida la 3ª hoja + el incremento del 35%.",
       "DISCREPANCIA CRÍTICA 2 EN MADERESA (PARTIDA 2 — ANCHO CORREDERA 3,50 m vs 3,80 m): Maderesa cotizó Pos. 2 con ancho 3.500×2.200 mm (1.490,26 €) mientras el cliente solicita 3.800×2.200 mm (+30 cm = +8,6%). Ya recogido en el escandallo junto con el +35% de material de puertas (2.200,50 € aluminio).",
-      "DISCREPANCIA CRÍTICA 3 EN MADERESA (PARTIDA 1 — POSTES CADA 1,20 m EMBUTIDOS): Para 70 ml con postes verticales cada 1,20 ml hacen falta ~59-60 postes; embutidos 20-25 cm en obra (1,25 m/poste) requieren ~75 ml de tubo 40×40 (12 barras de 6,50 m). Maderesa solo incluyó 8 barras = 52 ml y 44 tapones (equivalente a paso ~1,60 m). Provisionado suplemento de +360,00 € en materiales.",
+      "DISCREPANCIA CRÍTICA 3 EN MADERESA (PARTIDA 1 — 80 ML Y POSTES CADA 1,20 m EMBUTIDOS): Maderesa cotizó 11 tramos × 6,35 m = 69,85 ml con solo 8 barras de tubo 40×40 (52 ml y 44 tapones). Al ampliarse la medición real a 80,00 ml (~12,6 tramos → pedir 13 tramos o despiece exacto a 80 ml) con postes cada 1,20 ml embutidos (~68 postes × 1,25 m = 85 ml → 14 barras de 6,50 m y 68 tapones), el escandallo ya escala el aluminio base a 9.980,85 € + 415,00 € de ajuste de postes/soportes.",
       "VALIDACIÓN TÉCNICA CON ALFONSO — SISTEMA DE LAMA EN CANCELAS (FOTO MODELO vs MADERESA): En la foto adjunta del cliente, tanto la corredera como las peatonales llevan LAMAS VERTICALES MACHIHEMBRADAS CIEGAS enrasadas en el marco perimetral (sistema natural de Cortizo Portales con lama apilable COR-2290). Maderesa cotizó inicialmente lama de celosía/ventilación 2747 sobrepuesta. Confirmar pedido en COR-2290 machihembrada en Gris Antracita Texturizado RAL 7016 Qualicoat Seaside (el incremento del +35% ya cubre el sobrecoste de este sistema).",
       "EXCLUSIONES DE MADERESA YA CUBIERTAS EN ESTE ESCANDALLO: Carril y rodadura inox AISI 316 (460 €), kit motor 24V + cremallera + fotocélulas + lámpara + 2 mandos (575 €), cerrajería completa + fallebas + 2 pestillos eléctricos 12V (460 €) y tornillería inox A4 / sellado marino gris antracita.",
       "OBRA CIVIL Y PREINSTALACIÓN ELÉCTRICA (EXCLUSIONES AL CLIENTE): Se presupuesta el embutido de postes en muro/soporte existente preparado y la conexión del motor corredera y los 2 pestillos eléctricos a acometidas/preinstalaciones eléctricas ya dejadas a pie de puertas por el electricista de la obra. Excluye obra civil de pilares, zapatas, solera del carril corredera y tendido eléctrico desde vivienda/cuadro general."
     ],
     "proveedores_a_confirmar": [
-      "Madereros Reunidos, S.A. (Juan Carlos Sintes Guardia · jcsguardia@maderesa.net): Solicitar oferta revisada en acabado LACADO GRIS ANTRACITA TEXTURIZADO (RAL 7016 Texturado · QUALICOAT SEASIDE) con (1) Pos. 1 con 12 barras de tubo 40×40 (60 postes c/1,20 m embutidos), (2) Pos. 2 en 3.800×2.200 mm, (3) Pos. 3 desglosada en 1 puerta doble 1.800×2.200 mm (2 hojas) + 1 simple 1.000×2.200 mm (1 hoja), y (4) lama vertical machihembrada COR-2290 en las 3 puertas.",
+      "Madereros Reunidos, S.A. (Juan Carlos Sintes Guardia · jcsguardia@maderesa.net): Solicitar oferta revisada en acabado LACADO GRIS ANTRACITA TEXTURIZADO (RAL 7016 Texturado · QUALICOAT SEASIDE) con (1) Pos. 1 ampliada a 80,00 ml con 14 barras de tubo 40×40 (68 postes c/1,20 m embutidos), (2) Pos. 2 en 3.800×2.200 mm, (3) Pos. 3 desglosada en 1 puerta doble 1.800×2.200 mm (2 hojas) + 1 simple 1.000×2.200 mm (1 hoja), y (4) lama vertical machihembrada COR-2290 en las 3 puertas.",
       "Proveedor automatismos y cerrajería exterior (Nice / Came / BFT / Erreka + Fermax/Dorcas 12V): Confirmar kit motor corredera 24V 500-600 kg con 4 m cremallera nylon/acero, fotocélulas, lámpara LED y 2 mandos + 2 cerraderos/pestillos eléctricos 12V AC/DC de intemperie.",
       "Suministrador herraje inox AISI 316: Confirmar carril inferior inox 316 (8,00 ml), 2 ruedas embutidas inox 316 Ø80-90 mm y puente guía superior."
     ]
@@ -359,7 +359,7 @@
     "incluidos": [
       "Visita técnica previa de replanteo y medición milimétrica definitiva en obra tras la aceptación del presupuesto.",
       "Fabricación a medida en aluminio extrusionado serie CORTIZO en acabado lacado Gris Antracita Texturizado (RAL 7016 Texturado · certificación marina QUALICOAT SEASIDE apta para Menorca) de las 4 partidas descritas.",
-      "Partida 01: 70,00 ml de celosía de lamas diagonales (h = 1,00 m) con ~60 montantes verticales 40×40 mm dispuestos cada 1,20 ml embutidos/recibidos en obra existente.",
+      "Partida 01: 80,00 ml de celosía de lamas diagonales (h = 1,00 m) con ~68 montantes verticales 40×40 mm dispuestos cada 1,20 ml embutidos/recibidos en obra existente.",
       "Partida 02: Puerta corredera de 3,80 × 2,20 m con lamas verticales machihembradas, carril y rodadura en Acero Inoxidable AISI 316, y motorización 24V completa con 4 m de cremallera, fotocélulas de seguridad, lámpara LED y 2 mandos remotos.",
       "Partidas 03 y 04: Puerta peatonal doble (1,80 × 2,20 m) y simple (1,00 × 2,20 m) con lamas verticales machihembradas, bisagras reforzadas lacadas a juego, cerraduras con bombín y llaves, manillas/tiradores, fallebas en hoja pasiva y 2 pestillos/cerraderos eléctricos de 12V instalados.",
       "Tornillería en acero inoxidable A4, sellados perimetrales con polímero MS marino gris antracita, transporte a obra en Menorca, instalación completa, puesta en marcha y ensayos de funcionamiento."

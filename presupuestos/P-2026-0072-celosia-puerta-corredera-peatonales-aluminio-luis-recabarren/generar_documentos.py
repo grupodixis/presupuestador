@@ -83,7 +83,7 @@ def create_excel():
     ws1["A2"] = f"{e['razon_social'].upper()} · CIF: {e['cif']} · {e['domicilio']}, {e['codigo_postal']} {e['localidad']} (Menorca) · {e['web']}"
     ws1["A2"].font = font_sub
 
-    ws1["A4"] = f"PRESUPUESTO {p['codigo']} — CELOSÍA PERIMETRAL (70 ML), PUERTA CORREDERA MOTORIZADA Y PUERTAS PEATONALES (GRIS ANTRACITA TEXTURIZADO)"
+    ws1["A4"] = f"PRESUPUESTO {p['codigo']} — CELOSÍA PERIMETRAL (80 ML), PUERTA CORREDERA MOTORIZADA Y PUERTAS PEATONALES (GRIS ANTRACITA TEXTURIZADO)"
     ws1["A4"].font = font_sec
 
     meta_rows = [
@@ -433,7 +433,7 @@ def esquema_svg():
     return f"""
     <svg viewBox="0 0 680 156" width="100%" height="104" xmlns="http://www.w3.org/2000/svg" style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:4px;">
       <!-- P1: CELOSIA -->
-      <text x="99" y="14" font-family="Segoe UI, Arial" font-size="7.2" font-weight="700" fill="#0f172a" text-anchor="middle">P01 · CELOSÍA LAMAS DIAGONALES (70 ML)</text>
+      <text x="99" y="14" font-family="Segoe UI, Arial" font-size="7.2" font-weight="700" fill="#0f172a" text-anchor="middle">P01 · CELOSÍA LAMAS DIAGONALES (80 ML)</text>
       <rect x="20" y="70" width="158" height="55" fill="#383e42" stroke="#2f363d" stroke-width="1.2"/>
       {''.join(cel_lines)}
       {''.join(cel_posts)}
@@ -578,7 +578,7 @@ def create_cliente_html():
     </div>
   </div>
 
-  <h1>PRESUPUESTO {p['codigo']} — CELOSÍA DE LAMAS DIAGONALES (70 ML), PUERTA CORREDERA MOTORIZADA Y PUERTAS PEATONALES</h1>
+  <h1>PRESUPUESTO {p['codigo']} — CELOSÍA DE LAMAS DIAGONALES (80 ML), PUERTA CORREDERA MOTORIZADA Y PUERTAS PEATONALES</h1>
   <div class="banner">
     <strong>CALIDAD EXTERIOR MENORCA (AMBIENTE MARINO C4/C5):</strong> Fabricación integral en perfilería de aluminio <strong>CORTIZO</strong> acabado lacado <strong>Gris Antracita Texturizado (RAL 7016 · QUALICOAT SEASIDE)</strong>, tornillería inoxidable A4 y rodadura de la puerta corredera en <strong>Acero Inoxidable AISI 316</strong>. Sujeto a medición definitiva en obra.
   </div>
@@ -778,8 +778,8 @@ def create_interno_html():
   </div>
 
   <div class="meta">
-    <strong>Conciliación Maderesa (Rev. 2 · Gris Antracita Texturizado RAL 7016):</strong> Base oferta 2.026/OFM/4.548 = <strong>{eur(ref['base_imponible_ofertada'])}</strong> ·
-    <strong>Aluminio actualizado:</strong> <strong>13.836,98 €</strong> (<span style="color:#b45309;font-weight:700;">+1.072,00 €</span> ajuste medidas/postes/3ª hoja + <span style="color:#b45309;font-weight:700;">+1.234,71 €</span> incremento +35% material puertas) ·
+    <strong>Conciliación Maderesa (Rev. 3 · 80 ml celosía · Gris Antracita Texturizado RAL 7016):</strong> Base oferta 2.026/OFM/4.548 (69,85 ml) = <strong>{eur(ref['base_imponible_ofertada'])}</strong> ·
+    <strong>Aluminio actualizado (80 ml + puertas):</strong> <strong>15.158,30 €</strong> (ampliación 80 ml/68 postes + ajuste puertas + <span style="color:#b45309;font-weight:700;">+35%</span> material puertas) ·
     <strong>Celosía fijada:</strong> 235,00 €/ml · <strong>MO:</strong> Taller 35 €/h ({num_es(tot_e['horas_taller'],0)} h) · Montaje 40 €/h ({num_es(tot_e['horas_montaje'],0)} h) = {num_es(tot_e['horas_totales'],0)} h.
   </div>
 
