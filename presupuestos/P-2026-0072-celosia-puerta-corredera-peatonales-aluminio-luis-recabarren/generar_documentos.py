@@ -83,13 +83,13 @@ def create_excel():
     ws1["A2"] = f"{e['razon_social'].upper()} · CIF: {e['cif']} · {e['domicilio']}, {e['codigo_postal']} {e['localidad']} (Menorca) · {e['web']}"
     ws1["A2"].font = font_sub
 
-    ws1["A4"] = f"PRESUPUESTO {p['codigo']} — CELOSÍA PERIMETRAL (70 ML), PUERTA CORREDERA MOTORIZADA Y PUERTAS PEATONALES (ANODIZADO NEGRO MATE)"
+    ws1["A4"] = f"PRESUPUESTO {p['codigo']} — CELOSÍA PERIMETRAL (70 ML), PUERTA CORREDERA MOTORIZADA Y PUERTAS PEATONALES (GRIS ANTRACITA TEXTURIZADO)"
     ws1["A4"].font = font_sec
 
     meta_rows = [
         ("Cliente:", c["nombre_fiscal"], "Fecha:", p["fecha"]),
         ("Ubicación Obra:", p["lugar_obra"], "Validez:", f"{p['validez_dias']} días naturales"),
-        ("Acabado:", "Aluminio CORTIZO · Anodizado Negro Mate (ambiente marino Menorca)", "Plazo Entrega:", p["plazo_entrega"]),
+        ("Acabado:", "Aluminio CORTIZO · Lacado Gris Antracita Texturizado (RAL 7016 · QUALICOAT SEASIDE)", "Plazo Entrega:", p["plazo_entrega"]),
         ("Montaje Estimado:", p["plazo_montaje"], "Forma de Pago:", p["forma_pago"]),
     ]
 
@@ -424,17 +424,17 @@ def esquema_svg():
     cel_lines = []
     for k in range(10):
         ly = 74 + k * 5.2
-        cel_lines.append(f'<line x1="20" y1="{ly:.1f}" x2="178" y2="{ly:.1f}" stroke="#475569" stroke-width="0.8"/>')
+        cel_lines.append(f'<line x1="20" y1="{ly:.1f}" x2="178" y2="{ly:.1f}" stroke="#64748b" stroke-width="0.8"/>')
     # Posts every 1.2m (4 posts shown schematically)
     cel_posts = []
     for px in [20, 72, 125, 178]:
-        cel_posts.append(f'<rect x="{px-2.5}" y="68" width="5" height="72" fill="#0f172a"/>')
+        cel_posts.append(f'<rect x="{px-2.5}" y="68" width="5" height="72" fill="#2f363d"/>')
 
     return f"""
     <svg viewBox="0 0 680 156" width="100%" height="104" xmlns="http://www.w3.org/2000/svg" style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:4px;">
       <!-- P1: CELOSIA -->
       <text x="99" y="14" font-family="Segoe UI, Arial" font-size="7.2" font-weight="700" fill="#0f172a" text-anchor="middle">P01 · CELOSÍA LAMAS DIAGONALES (70 ML)</text>
-      <rect x="20" y="70" width="158" height="55" fill="#1e293b" stroke="#0f172a" stroke-width="1.2"/>
+      <rect x="20" y="70" width="158" height="55" fill="#383e42" stroke="#2f363d" stroke-width="1.2"/>
       {''.join(cel_lines)}
       {''.join(cel_posts)}
       <!-- Muro base embutido -->
@@ -446,8 +446,8 @@ def esquema_svg():
 
       <!-- P2: CORREDERA 3.80 x 2.20 -->
       <text x="304" y="14" font-family="Segoe UI, Arial" font-size="7.2" font-weight="700" fill="#0f172a" text-anchor="middle">P02 · CORREDERA MOTORIZADA (3,80 × 2,20 m)</text>
-      <rect x="212" y="28" width="184" height="106" fill="#1e293b" stroke="#0f172a" stroke-width="2.5"/>
-      <rect x="217" y="33" width="174" height="96" fill="#273449" stroke="#334155" stroke-width="0.8"/>
+      <rect x="212" y="28" width="184" height="106" fill="#2f363d" stroke="#1e293b" stroke-width="2.5"/>
+      <rect x="217" y="33" width="174" height="96" fill="#383e42" stroke="#475569" stroke-width="0.8"/>
       {slats_v(217, 33, 174, 96, 8.5)}
       <!-- Arrow sliding -->
       <line x1="275" y1="81" x2="333" y2="81" stroke="#38bdf8" stroke-width="1.4"/>
@@ -462,10 +462,10 @@ def esquema_svg():
 
       <!-- P3: PEATONAL DOBLE 1.80 x 2.20 -->
       <text x="492" y="14" font-family="Segoe UI, Arial" font-size="7.2" font-weight="700" fill="#0f172a" text-anchor="middle">P03 · PEATONAL DOBLE (1,80 × 2,20 m)</text>
-      <rect x="442" y="28" width="100" height="106" fill="#0f172a"/>
-      <rect x="446" y="32" width="45" height="98" fill="#273449" stroke="#475569" stroke-width="0.8"/>
+      <rect x="442" y="28" width="100" height="106" fill="#2f363d"/>
+      <rect x="446" y="32" width="45" height="98" fill="#383e42" stroke="#64748b" stroke-width="0.8"/>
       {slats_v(446, 32, 45, 98, 7.5)}
-      <rect x="493" y="32" width="45" height="98" fill="#273449" stroke="#475569" stroke-width="0.8"/>
+      <rect x="493" y="32" width="45" height="98" fill="#383e42" stroke="#64748b" stroke-width="0.8"/>
       {slats_v(493, 32, 45, 98, 7.5)}
       <!-- Handle + electric strike dot -->
       <rect x="495" y="75" width="3" height="14" fill="#cbd5e1" rx="1"/>
@@ -477,8 +477,8 @@ def esquema_svg():
       <!-- P4: PEATONAL SIMPLE 1.00 x 2.20 -->
       <text x="618" y="14" font-family="Segoe UI, Arial" font-size="7.2" font-weight="700" fill="#0f172a" text-anchor="middle">P04 · PEATONAL SIMPLE</text>
       <text x="618" y="22.5" font-family="Segoe UI, Arial" font-size="6.3" font-weight="700" fill="#0369a1" text-anchor="middle">(1,00 × 2,20 m)</text>
-      <rect x="588" y="28" width="60" height="106" fill="#0f172a"/>
-      <rect x="593" y="32" width="50" height="98" fill="#273449" stroke="#475569" stroke-width="0.8"/>
+      <rect x="588" y="28" width="60" height="106" fill="#2f363d"/>
+      <rect x="593" y="32" width="50" height="98" fill="#383e42" stroke="#64748b" stroke-width="0.8"/>
       {slats_v(593, 32, 50, 98, 8.3)}
       <rect x="596" y="75" width="3" height="14" fill="#cbd5e1" rx="1"/>
       <circle cx="592" cy="82" r="2.2" fill="#38bdf8"/>
@@ -580,7 +580,7 @@ def create_cliente_html():
 
   <h1>PRESUPUESTO {p['codigo']} — CELOSÍA DE LAMAS DIAGONALES (70 ML), PUERTA CORREDERA MOTORIZADA Y PUERTAS PEATONALES</h1>
   <div class="banner">
-    <strong>CALIDAD EXTERIOR MENORCA (AMBIENTE MARINO C4/C5):</strong> Fabricación integral en perfilería de aluminio <strong>CORTIZO</strong> acabado <strong>Anodizado Negro Mate</strong>, tornillería inoxidable A4 y sistema de rodadura de la puerta corredera en <strong>Acero Inoxidable AISI 316</strong>. Presupuesto llave en mano sujeto a replanteo y medición definitiva en obra.
+    <strong>CALIDAD EXTERIOR MENORCA (AMBIENTE MARINO C4/C5):</strong> Fabricación integral en perfilería de aluminio <strong>CORTIZO</strong> acabado lacado <strong>Gris Antracita Texturizado (RAL 7016 · QUALICOAT SEASIDE)</strong>, tornillería inoxidable A4 y rodadura de la puerta corredera en <strong>Acero Inoxidable AISI 316</strong>. Sujeto a medición definitiva en obra.
   </div>
 
   <table class="meta">
@@ -612,7 +612,7 @@ def create_cliente_html():
     <div>{esquema_svg()}</div>
     <div class="photo-box">
       <img src="foto-modelo-puertas-referencia.jpg" alt="Modelo de referencia cancelas">
-      <div class="photo-cap">Referencia estética puertas (marco + lamas verticales machihembradas negro mate)</div>
+      <div class="photo-cap">Referencia estética puertas (marco + lamas verticales machihembradas · Gris Antracita Texturizado)</div>
     </div>
   </div>
 
@@ -778,9 +778,9 @@ def create_interno_html():
   </div>
 
   <div class="meta">
-    <strong>Conciliación Maderesa:</strong> Oferta 2.026/OFM/4.548 = <strong>{eur(ref['base_imponible_ofertada'])}</strong> (Pos.1 8.714,53 € + Pos.2 1.490,26 € + Pos.3 1.325,48 €) ·
-    <strong>Aluminio ajustado a medidas reales cliente:</strong> <strong>12.602,27 €</strong> (<span style="color:#b45309;font-weight:700;">+1.072,00 €</span> por postes c/1,20 m, corredera 3,80 m y 3ª hoja peatonal) ·
-    <strong>Tarifas MO:</strong> Taller 35 €/h ({num_es(tot_e['horas_taller'],0)} h) · Montaje/Automatismos 40 €/h ({num_es(tot_e['horas_montaje'],0)} h) = {num_es(tot_e['horas_totales'],0)} h totales.
+    <strong>Conciliación Maderesa (Rev. 2 · Gris Antracita Texturizado RAL 7016):</strong> Base oferta 2.026/OFM/4.548 = <strong>{eur(ref['base_imponible_ofertada'])}</strong> ·
+    <strong>Aluminio actualizado:</strong> <strong>13.836,98 €</strong> (<span style="color:#b45309;font-weight:700;">+1.072,00 €</span> ajuste medidas/postes/3ª hoja + <span style="color:#b45309;font-weight:700;">+1.234,71 €</span> incremento +35% material puertas) ·
+    <strong>Celosía fijada:</strong> 235,00 €/ml · <strong>MO:</strong> Taller 35 €/h ({num_es(tot_e['horas_taller'],0)} h) · Montaje 40 €/h ({num_es(tot_e['horas_montaje'],0)} h) = {num_es(tot_e['horas_totales'],0)} h.
   </div>
 
   <h2>1. Materiales, Herrajes Inox, Motorización, Pestillos Eléctricos y Logística</h2>
