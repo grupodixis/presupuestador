@@ -778,9 +778,9 @@ def create_interno_html():
   </div>
 
   <div class="meta">
-    <strong>Conciliación Maderesa (Rev. 5 · Puertas h=2,00 m · +10% comercial · 80 ml celosía · Gris Antracita Texturizado RAL 7016):</strong> Base oferta 2.026/OFM/4.548 (69,85 ml) = <strong>{eur(ref['base_imponible_ofertada'])}</strong> ·
+    <strong>Conciliación Maderesa (Rev. 6 · -5% celosía · Puertas h=2,00 m · Gris Antracita Texturizado RAL 7016):</strong> Base oferta 2.026/OFM/4.548 (69,85 ml) = <strong>{eur(ref['base_imponible_ofertada'])}</strong> ·
     <strong>Aluminio actualizado (80 ml + puertas):</strong> <strong>15.158,30 €</strong> (ampliación 80 ml/68 postes + ajuste puertas + <span style="color:#b45309;font-weight:700;">+35%</span> material puertas) ·
-    <strong>Celosía venta:</strong> 258,50 €/ml (+10% s/235 €) · <strong>MO:</strong> Taller 35 €/h ({num_es(tot_e['horas_taller'],0)} h) · Montaje 40 €/h ({num_es(tot_e['horas_montaje'],0)} h) = {num_es(tot_e['horas_totales'],0)} h.
+    <strong>Celosía venta:</strong> 245,58 €/ml (-5% s/258,50 €) · <strong>MO:</strong> Taller 35 €/h ({num_es(tot_e['horas_taller'],0)} h) · Montaje 40 €/h ({num_es(tot_e['horas_montaje'],0)} h) = {num_es(tot_e['horas_totales'],0)} h.
   </div>
 
   <h2>1. Materiales, Herrajes Inox, Motorización, Pestillos Eléctricos y Logística</h2>

@@ -1,7 +1,7 @@
 {
   "proyecto": {
     "codigo": "P-2026-0072",
-    "referencia": "PRE-2026-1223-CELOSIA-CANCELAS-LUIS-RECABARREN-R5",
+    "referencia": "PRE-2026-1223-CELOSIA-CANCELAS-LUIS-RECABARREN-R6",
     "titulo": "Celosía Perimetral de Lamas Diagonales (80 ml), Puerta Corredera Motorizada (3,80×2,00 m) y Puertas Peatonales Doble (2,00×2,00 m) y Simple (1,20×2,00 m) en Aluminio Gris Antracita Texturizado · Menorca",
     "caracter": "Presupuesto llave en mano (fabricación, suministro, automatización/pestillos eléctricos y montaje en obra) sujeto a medición definitiva en obra",
     "fecha": "23 de diciembre de 2026",
@@ -44,12 +44,12 @@
       "descripcion": "Suministro, fabricación en taller e instalación en obra de 80,00 ml de valla/celosía exterior de 1,00 m de altura formada por lamas diagonales de aluminio extrusionado serie CORTIZO (ref. 2747) en acabado lacado Gris Antracita Texturizado (RAL 7016 Texturado · certificación marina QUALICOAT SEASIDE apta para Menorca), fijadas mediante soportes específicos de lama a juego sobre tubos verticales cuadrados de aluminio 40×40×1,4 mm dispuestos cada 1,20 ml (~68 montantes con tapón superior y remates perimetrales). Incluye empotramiento/embutido de postes en muro u obra existente (recibido con mortero sin retracción / anclaje químico), tornillería inoxidable A4, transporte a obra, replanteo, nivelación y montaje completo.",
       "unidad": "ml",
       "cantidad": 80.00,
-      "precio_unitario": 258.50,
-      "importe": 20680.00,
+      "precio_unitario": 245.58,
+      "importe": 19646.40,
       "coste_unitario": 182.32,
       "coste_total": 14585.85,
-      "margen_euros": 6094.15,
-      "margen_pct": 29.47
+      "margen_euros": 5060.55,
+      "margen_pct": 25.76
     },
     {
       "num": "02",
@@ -95,15 +95,15 @@
     }
   ],
   "totales_economicos": {
-    "base_imponible": 35563.00,
+    "base_imponible": 34529.40,
     "iva_porcentaje": 21,
-    "iva_importe": 7468.23,
-    "total_presupuesto": 43031.23
+    "iva_importe": 7251.17,
+    "total_presupuesto": 41780.57
   },
   "referencia_proveedor": {
     "proveedor": "Madereros Reunidos, S.A. (MADERESA · Pol. Ind. La Trotxa, P-37, 07730 Alaior, Menorca)",
     "comercial": "Juan Carlos Sintes Guardia (jcsguardia@maderesa.net · 618 614 573)",
-    "oferta_num": "2.026/OFM/4.548 · Presupuesto 2157/1 (Rev. 5: puertas h=2,00 m [3,80 / 2,00 / 1,20] · +10% comercial · 80 ml celosía · Gris Antracita Texturizado)",
+    "oferta_num": "2.026/OFM/4.548 · Presupuesto 2157/1 (Rev. 6: -5% celosía [245,58 €/ml] · puertas h=2,00 m · Gris Antracita Texturizado)",
     "fecha": "03/12/2026 (Rev. 23/12/2026)",
     "base_imponible_ofertada": 11530.23,
     "iva_ofertado": 2421.35,
@@ -336,12 +336,12 @@
       "horas_totales": 159.00,
       "coste_mo_total": 5995.00,
       "coste_directo_total": 23583.30,
-      "precio_venta_total": 35563.00,
-      "margen_bruto_euros": 11979.70,
-      "margen_bruto_porcentaje": 33.69
+      "precio_venta_total": 34529.40,
+      "margen_bruto_euros": 10946.10,
+      "margen_bruto_porcentaje": 31.70
     },
     "alertas_tecnicas_y_riesgos": [
-      "ACTUALIZACIÓN REV. 5 (23/12/2026) — DIMENSIONES DEFINITIVAS PUERTAS (h = 2,00 m) + INCREMENTO COMERCIAL +10%: Actualizadas las cotas de las 3 puertas a altura 2,00 m: Corredera 3,80×2,00 m (7,60 m²), Peatonal Doble 2,00×2,00 m (4,00 m² · 2 hojas ~1,00 m) y Peatonal Simple 1,20×2,00 m (2,40 m²). Superficie combinada prácticamente idéntica (14,00 m² vs 14,52 m² anteriores, mismo aprovechamiento en barras de 6,50 m), manteniéndose precios de venta Rev. 4 (P01: 80 ml × 258,50 €/ml = 20.680 €, P02: 7.656 €, P03: 4.543 €, P04: 2.684 € → Base 35.563,00 € + IVA 21% = 43.031,23 €; margen bruto 33,69%).",
+      "ACTUALIZACIÓN REV. 6 (23/12/2026) — AJUSTE -5% EN CELOSÍA (CEL-ALU-80ML) Y PUERTAS h=2,00 m: Aplicado -5% sobre el precio de venta de Partida 01 (258,50 → 245,58 €/ml × 80,00 ml = 19.646,40 €; margen P01: 25,76%), manteniendo las 3 puertas en h=2,00 m (P02 3,80×2,00 m: 7.656 €, P03 2,00×2,00 m: 4.543 €, P04 1,20×2,00 m: 2.684 €). Base Imponible final: 34.529,40 € + IVA 21% (7.251,17 €) = 41.780,57 €; beneficio bruto +10.946,10 € (31,70% s/venta).",
       "DISCREPANCIA CRÍTICA 1 EN MADERESA (PARTIDAS 3 Y 4 — FALTA 1 HOJA PEATONAL Y MEDIDAS): En Presupuesto 2157/1 Pos. 3, Maderesa únicamente presupuestó 2 uds de 1,00×2,20 m (1.325,48 € netos, con 6 bisagras y 12 escuadras totales para toda la obra). Sin embargo, el cliente solicita 1 puerta peatonal DOBLE de 2,00×2,00 m (2 hojas de ~1,00 m) + 1 puerta peatonal SIMPLE de 1,20×2,00 m (1 hoja) = 3 hojas peatonales en total (9 bisagras y 16 escuadras contando la corredera). En este escandallo ya está corregida la 3ª hoja + el incremento del 35%.",
       "DISCREPANCIA CRÍTICA 2 EN MADERESA (PARTIDA 2 — MEDIDAS CORREDERA 3,50×2,20 m vs 3,80×2,00 m): Maderesa cotizó Pos. 2 en 3.500×2.200 mm (1.490,26 €) mientras el hueco definitivo es 3.800×2.000 mm (+30 cm ancho, -20 cm alto). Ya recogido en el escandallo junto con el +35% de material de puertas (2.200,50 € aluminio).",
       "DISCREPANCIA CRÍTICA 3 EN MADERESA (PARTIDA 1 — 80 ML Y POSTES CADA 1,20 m EMBUTIDOS): Maderesa cotizó 11 tramos × 6,35 m = 69,85 ml con solo 8 barras de tubo 40×40 (52 ml y 44 tapones). Al ampliarse la medición real a 80,00 ml (~12,6 tramos → pedir 13 tramos o despiece exacto a 80 ml) con postes cada 1,20 ml embutidos (~68 postes × 1,25 m = 85 ml → 14 barras de 6,50 m y 68 tapones), el escandallo ya escala el aluminio base a 9.980,85 € + 415,00 € de ajuste de postes/soportes.",

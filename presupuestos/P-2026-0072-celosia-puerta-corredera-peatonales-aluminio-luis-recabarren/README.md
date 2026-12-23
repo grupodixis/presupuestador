@@ -1,11 +1,10 @@
-# P-2026-0072 (Rev. 5) — Celosía de Lamas Diagonales (80 ml), Puerta Corredera Motorizada (3,80×2,00 m) y Puertas Peatonales Doble (2,00×2,00 m) y Simple (1,20×2,00 m) en Gris Antracita Texturizado · Luis Recabarren
+# P-2026-0072 (Rev. 6) — Celosía de Lamas Diagonales (80 ml), Puerta Corredera Motorizada (3,80×2,00 m) y Puertas Peatonales Doble (2,00×2,00 m) y Simple (1,20×2,00 m) en Gris Antracita Texturizado · Luis Recabarren
 
 Presupuesto técnico y comercial llave en mano (fabricación, suministro, automatización, pestillos eléctricos y montaje en obra) elaborado bajo marca comercial **ALUFAC** (`Dixis Recursos y Soluciones S.L.`, CIF `B57825432`) para el cliente **Luis Recabarren** en Menorca.
 
-**Actualización Rev. 5 (23/12/2026):**
+**Actualización Rev. 6 (23/12/2026):**
+- **Ajuste -5% en Celosía (`CEL-ALU-80ML`):** Precio unitario ajustado de `258,50 €/ml` a **`245,58 €/ml`** (`80,00 ml = 19.646,40 €` · margen `25,76%` s/venta).
 - **Dimensiones definitivas puertas (h = 2,00 m):** Corredera `3,80 × 2,00 m` (`7,60 m²`), Peatonal doble `2,00 × 2,00 m` (`4,00 m²` · 2 hojas ~1,00 m), Peatonal simple `1,20 × 2,00 m` (`2,40 m²`).
-- **Incremento comercial (+10%):** Integrado en los precios unitarios de las 4 partidas (`P01: 258,50 €/ml`, `P02: 7.656 €`, `P03: 4.543 €`, `P04: 2.684 €` → Base `35.563,00 €` + IVA 21% = `43.031,23 €`).
-- **Medición Celosía (Partida 01):** **80,00 ml** (~68 postes cada 1,20 ml embutidos · margen `29,47%` s/venta).
 - **Acabado:** Aluminio **CORTIZO** lacado **Gris Antracita Texturizado (RAL 7016 Texturado · certificación marina QUALICOAT SEASIDE)**.
 - **Material de puertas (+35%):** Coste aluminio de las 3 puertas actualizado (`P02: 2.200,50 €`, `P03: 1.667,25 €`, `P04: 894,70 €`).
 
@@ -13,13 +12,13 @@ Presupuesto técnico y comercial llave en mano (fabricación, suministro, automa
 
 | Nº | Código | Partida | Medición | Coste Directo | P. Unit. Venta | Importe Venta | Margen s/Venta |
 |---:|---|---|---:|---:|---:|---:|---:|
-| 01 | `CEL-ALU-80ML` | Celosía lamas diagonales Gris Antracita Texturizado h=1,00 m con postes 40×40 embutidos c/1,20 ml | 80,00 ml | 14.585,85 € | 258,50 € | 20.680,00 € | 29,47% |
+| 01 | `CEL-ALU-80ML` | Celosía lamas diagonales Gris Antracita Texturizado h=1,00 m con postes 40×40 embutidos c/1,20 ml | 80,00 ml | 14.585,85 € | 245,58 € | 19.646,40 € | 25,76% |
 | 02 | `COR-ALU-380M` | Puerta corredera motorizada 3,80×2,00 m (marco + lamas verticales machihembradas, motor 24V + 2 mandos + rodadura inox 316) | 1 ud | 4.630,50 € | 7.656,00 € | 7.656,00 € | 39,52% |
 | 03 | `PEA-DOB-200E` | Puerta paso peatonal doble 2,00×2,00 m (2 hojas ~1,00 m, lamas verticales machihembradas + fallebas + pestillo eléctrico 12V) | 1 ud | 2.747,25 € | 4.543,00 € | 4.543,00 € | 39,53% |
 | 04 | `PEA-SIM-120E` | Puerta paso peatonal simple 1,20×2,00 m (1 hoja, lamas verticales machihembradas + pestillo eléctrico 12V) | 1 ud | 1.619,70 € | 2.684,00 € | 2.684,00 € | 39,65% |
-| | | **BASE IMPONIBLE TOTAL** | | **23.583,30 €** | | **35.563,00 €** | **33,69%** |
-| | | **I.V.A. (21%)** | | | | **7.468,23 €** | |
-| | | **TOTAL PRESUPUESTO (IVA INCLUIDO)** | | | | **43.031,23 €** | |
+| | | **BASE IMPONIBLE TOTAL** | | **23.583,30 €** | | **34.529,40 €** | **31,70%** |
+| | | **I.V.A. (21%)** | | | | **7.251,17 €** | |
+| | | **TOTAL PRESUPUESTO (IVA INCLUIDO)** | | | | **41.780,57 €** | |
 
 ## Auditoría Oferta Proveedor (Maderesa `2.026/OFM/4.548` · 03/12/2026)
 
