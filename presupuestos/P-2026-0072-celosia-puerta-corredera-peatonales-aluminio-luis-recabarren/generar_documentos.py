@@ -444,8 +444,8 @@ def esquema_svg():
 
       <line x1="196" y1="10" x2="196" y2="146" stroke="#cbd5e1" stroke-width="0.9" stroke-dasharray="3,2"/>
 
-      <!-- P2: CORREDERA 3.80 x 2.20 -->
-      <text x="304" y="14" font-family="Segoe UI, Arial" font-size="7.2" font-weight="700" fill="#0f172a" text-anchor="middle">P02 · CORREDERA MOTORIZADA (3,80 × 2,20 m)</text>
+      <!-- P2: CORREDERA 3.80 x 2.00 -->
+      <text x="304" y="14" font-family="Segoe UI, Arial" font-size="7.2" font-weight="700" fill="#0f172a" text-anchor="middle">P02 · CORREDERA MOTORIZADA (3,80 × 2,00 m)</text>
       <rect x="212" y="28" width="184" height="106" fill="#2f363d" stroke="#1e293b" stroke-width="2.5"/>
       <rect x="217" y="33" width="174" height="96" fill="#383e42" stroke="#475569" stroke-width="0.8"/>
       {slats_v(217, 33, 174, 96, 8.5)}
@@ -460,8 +460,8 @@ def esquema_svg():
 
       <line x1="426" y1="10" x2="426" y2="146" stroke="#cbd5e1" stroke-width="0.9" stroke-dasharray="3,2"/>
 
-      <!-- P3: PEATONAL DOBLE 1.80 x 2.20 -->
-      <text x="492" y="14" font-family="Segoe UI, Arial" font-size="7.2" font-weight="700" fill="#0f172a" text-anchor="middle">P03 · PEATONAL DOBLE (1,80 × 2,20 m)</text>
+      <!-- P3: PEATONAL DOBLE 2.00 x 2.00 -->
+      <text x="492" y="14" font-family="Segoe UI, Arial" font-size="7.2" font-weight="700" fill="#0f172a" text-anchor="middle">P03 · PEATONAL DOBLE (2,00 × 2,00 m)</text>
       <rect x="442" y="28" width="100" height="106" fill="#2f363d"/>
       <rect x="446" y="32" width="45" height="98" fill="#383e42" stroke="#64748b" stroke-width="0.8"/>
       {slats_v(446, 32, 45, 98, 7.5)}
@@ -470,13 +470,13 @@ def esquema_svg():
       <!-- Handle + electric strike dot -->
       <rect x="495" y="75" width="3" height="14" fill="#cbd5e1" rx="1"/>
       <circle cx="492" cy="82" r="2.2" fill="#38bdf8"/>
-      <text x="492" y="146" font-family="Segoe UI, Arial" font-size="6.1" fill="#475569" text-anchor="middle">2 hojas (~0,90 m) · Pestillo eléctrico</text>
+      <text x="492" y="146" font-family="Segoe UI, Arial" font-size="6.1" fill="#475569" text-anchor="middle">2 hojas (~1,00 m) · Pestillo eléctrico</text>
 
       <line x1="558" y1="10" x2="558" y2="146" stroke="#cbd5e1" stroke-width="0.9" stroke-dasharray="3,2"/>
 
-      <!-- P4: PEATONAL SIMPLE 1.00 x 2.20 -->
+      <!-- P4: PEATONAL SIMPLE 1.20 x 2.00 -->
       <text x="618" y="14" font-family="Segoe UI, Arial" font-size="7.2" font-weight="700" fill="#0f172a" text-anchor="middle">P04 · PEATONAL SIMPLE</text>
-      <text x="618" y="22.5" font-family="Segoe UI, Arial" font-size="6.3" font-weight="700" fill="#0369a1" text-anchor="middle">(1,00 × 2,20 m)</text>
+      <text x="618" y="22.5" font-family="Segoe UI, Arial" font-size="6.3" font-weight="700" fill="#0369a1" text-anchor="middle">(1,20 × 2,00 m)</text>
       <rect x="588" y="28" width="60" height="106" fill="#2f363d"/>
       <rect x="593" y="32" width="50" height="98" fill="#383e42" stroke="#64748b" stroke-width="0.8"/>
       {slats_v(593, 32, 50, 98, 8.3)}
@@ -778,7 +778,7 @@ def create_interno_html():
   </div>
 
   <div class="meta">
-    <strong>Conciliación Maderesa (Rev. 4 · +10% comercial · 80 ml celosía · Gris Antracita Texturizado RAL 7016):</strong> Base oferta 2.026/OFM/4.548 (69,85 ml) = <strong>{eur(ref['base_imponible_ofertada'])}</strong> ·
+    <strong>Conciliación Maderesa (Rev. 5 · Puertas h=2,00 m · +10% comercial · 80 ml celosía · Gris Antracita Texturizado RAL 7016):</strong> Base oferta 2.026/OFM/4.548 (69,85 ml) = <strong>{eur(ref['base_imponible_ofertada'])}</strong> ·
     <strong>Aluminio actualizado (80 ml + puertas):</strong> <strong>15.158,30 €</strong> (ampliación 80 ml/68 postes + ajuste puertas + <span style="color:#b45309;font-weight:700;">+35%</span> material puertas) ·
     <strong>Celosía venta:</strong> 258,50 €/ml (+10% s/235 €) · <strong>MO:</strong> Taller 35 €/h ({num_es(tot_e['horas_taller'],0)} h) · Montaje 40 €/h ({num_es(tot_e['horas_montaje'],0)} h) = {num_es(tot_e['horas_totales'],0)} h.
   </div>
