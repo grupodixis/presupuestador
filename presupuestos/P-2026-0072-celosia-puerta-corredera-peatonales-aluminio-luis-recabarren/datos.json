@@ -1,7 +1,7 @@
 {
   "proyecto": {
     "codigo": "P-2026-0072",
-    "referencia": "PRE-2026-1223-CELOSIA-CANCELAS-LUIS-RECABARREN-R3",
+    "referencia": "PRE-2026-1223-CELOSIA-CANCELAS-LUIS-RECABARREN-R4",
     "titulo": "Celosía Perimetral de Lamas Diagonales (80 ml), Puerta Corredera Motorizada (3,80×2,20 m) y Puertas Peatonales Doble (1,80×2,20 m) y Simple (1,00×2,20 m) en Aluminio Gris Antracita Texturizado · Menorca",
     "caracter": "Presupuesto llave en mano (fabricación, suministro, automatización/pestillos eléctricos y montaje en obra) sujeto a medición definitiva en obra",
     "fecha": "23 de diciembre de 2026",
@@ -44,12 +44,12 @@
       "descripcion": "Suministro, fabricación en taller e instalación en obra de 80,00 ml de valla/celosía exterior de 1,00 m de altura formada por lamas diagonales de aluminio extrusionado serie CORTIZO (ref. 2747) en acabado lacado Gris Antracita Texturizado (RAL 7016 Texturado · certificación marina QUALICOAT SEASIDE apta para Menorca), fijadas mediante soportes específicos de lama a juego sobre tubos verticales cuadrados de aluminio 40×40×1,4 mm dispuestos cada 1,20 ml (~68 montantes con tapón superior y remates perimetrales). Incluye empotramiento/embutido de postes en muro u obra existente (recibido con mortero sin retracción / anclaje químico), tornillería inoxidable A4, transporte a obra, replanteo, nivelación y montaje completo.",
       "unidad": "ml",
       "cantidad": 80.00,
-      "precio_unitario": 235.00,
-      "importe": 18800.00,
+      "precio_unitario": 258.50,
+      "importe": 20680.00,
       "coste_unitario": 182.32,
       "coste_total": 14585.85,
-      "margen_euros": 4214.15,
-      "margen_pct": 22.42
+      "margen_euros": 6094.15,
+      "margen_pct": 29.47
     },
     {
       "num": "02",
@@ -58,12 +58,12 @@
       "descripcion": "Suministro, fabricación e instalación de cancela corredera de 1 hoja de 3,80 m de ancho × 2,20 m de altura (8,36 m²) según modelo de referencia adjunto, fabricada en perfilería reforzada de aluminio extrusionado serie CORTIZO COR-2200 Portales con bastidor perimetral y relleno opaco de lamas verticales machihembradas en acabado lacado Gris Antracita Texturizado (RAL 7016 Texturado · calidad marina QUALICOAT SEASIDE). Incluye herrajes completos de rodadura calidad marina en Acero Inoxidable AISI 316 (8,00 ml de carril inferior inox, 2 ruedas embutidas con rodamientos estancos, puente guía superior con rodillos de nylon, perfil emboque receptor y tope de retención) y kit completo de motorización electromecánica 24V (motorreductor residencial con cuadro electrónico y desbloqueo manual con llave, 4,00 ml de cremallera silenciosa de nylon con alma de acero, juego de fotocélulas de seguridad y lámpara LED según Directiva 2006/42/CE, y 2 mandos remotos rolling code). Incluye transporte, montaje, conexión a acometida eléctrica existente a pie de puerta, programación y pruebas.",
       "unidad": "ud",
       "cantidad": 1.00,
-      "precio_unitario": 6960.00,
-      "importe": 6960.00,
+      "precio_unitario": 7656.00,
+      "importe": 7656.00,
       "coste_unitario": 4630.50,
       "coste_total": 4630.50,
-      "margen_euros": 2329.50,
-      "margen_pct": 33.47
+      "margen_euros": 3025.50,
+      "margen_pct": 39.52
     },
     {
       "num": "03",
@@ -72,12 +72,12 @@
       "descripcion": "Suministro, fabricación e instalación de puerta abatible peatonal de doble hoja de 1,80 m de ancho × 2,20 m de altura (3,96 m² · 2 hojas simétricas aprox. 0,90 × 2,20 m) según modelo de referencia adjunto, construida con marco perimetral y hojas reforzadas en aluminio serie CORTIZO COR-2200 Portales con relleno de lamas verticales machihembradas en acabado lacado Gris Antracita Texturizado (RAL 7016 Texturado · calidad marina QUALICOAT SEASIDE). Incluye 6 bisagras reforzadas de 2 palas lacadas a juego con contraplacas de fijación, juntas de batiente, cerradura embutida con bombín europerfil y llaves, juego de manilla/tirador exterior a juego, 2 fallebas/pasadores ocultos (superior e inferior con casquillo al suelo) en hoja pasiva y cerradero/pestillo eléctrico de 12V AC/DC de intemperie instalado y conectado a preinstalación existente. Incluye fijaciones inox A4, sellado marino con polímero MS gris antracita, transporte y montaje en obra.",
       "unidad": "ud",
       "cantidad": 1.00,
-      "precio_unitario": 4130.00,
-      "importe": 4130.00,
+      "precio_unitario": 4543.00,
+      "importe": 4543.00,
       "coste_unitario": 2747.25,
       "coste_total": 2747.25,
-      "margen_euros": 1382.75,
-      "margen_pct": 33.48
+      "margen_euros": 1795.75,
+      "margen_pct": 39.53
     },
     {
       "num": "04",
@@ -86,24 +86,24 @@
       "descripcion": "Suministro, fabricación e instalación de puerta abatible peatonal de 1 hoja de 1,00 m de ancho × 2,20 m de altura (2,20 m²) según modelo de referencia adjunto, construida con marco perimetral y hoja reforzada en aluminio serie CORTIZO COR-2200 Portales con relleno de lamas verticales machihembradas en acabado lacado Gris Antracita Texturizado (RAL 7016 Texturado · calidad marina QUALICOAT SEASIDE). Incluye 3 bisagras reforzadas de 2 palas lacadas a juego con contraplacas de fijación, juntas de batiente, cerradura embutida con bombín europerfil y llaves, juego de manilla/tirador exterior a juego y cerradero/pestillo eléctrico de 12V AC/DC de intemperie instalado y conectado a preinstalación existente. Incluye fijaciones inox A4, sellado marino con polímero MS gris antracita, transporte y montaje en obra.",
       "unidad": "ud",
       "cantidad": 1.00,
-      "precio_unitario": 2440.00,
-      "importe": 2440.00,
+      "precio_unitario": 2684.00,
+      "importe": 2684.00,
       "coste_unitario": 1619.70,
       "coste_total": 1619.70,
-      "margen_euros": 820.30,
-      "margen_pct": 33.62
+      "margen_euros": 1064.30,
+      "margen_pct": 39.65
     }
   ],
   "totales_economicos": {
-    "base_imponible": 32330.00,
+    "base_imponible": 35563.00,
     "iva_porcentaje": 21,
-    "iva_importe": 6789.30,
-    "total_presupuesto": 39119.30
+    "iva_importe": 7468.23,
+    "total_presupuesto": 43031.23
   },
   "referencia_proveedor": {
     "proveedor": "Madereros Reunidos, S.A. (MADERESA · Pol. Ind. La Trotxa, P-37, 07730 Alaior, Menorca)",
     "comercial": "Juan Carlos Sintes Guardia (jcsguardia@maderesa.net · 618 614 573)",
-    "oferta_num": "2.026/OFM/4.548 · Presupuesto 2157/1 (Rev. 3: 80 ml celosía · +35% mat. puertas · Gris Antracita Texturizado)",
+    "oferta_num": "2.026/OFM/4.548 · Presupuesto 2157/1 (Rev. 4: +10% comercial · 80 ml celosía · +35% mat. puertas · Gris Antracita Texturizado)",
     "fecha": "03/12/2026 (Rev. 23/12/2026)",
     "base_imponible_ofertada": 11530.23,
     "iva_ofertado": 2421.35,
@@ -336,12 +336,12 @@
       "horas_totales": 159.00,
       "coste_mo_total": 5995.00,
       "coste_directo_total": 23583.30,
-      "precio_venta_total": 32330.00,
-      "margen_bruto_euros": 8746.70,
-      "margen_bruto_porcentaje": 27.05
+      "precio_venta_total": 35563.00,
+      "margen_bruto_euros": 11979.70,
+      "margen_bruto_porcentaje": 33.69
     },
     "alertas_tecnicas_y_riesgos": [
-      "ACTUALIZACIÓN REV. 3 (23/12/2026) — 80 ML CELOSÍA A 235 €/ML, +35% MATERIAL EN PUERTAS Y GRIS ANTRACITA TEXTURIZADO: La medición de celosía (Partida 01) se amplía a 80,00 ml a 235,00 €/ml + IVA = 18.800,00 € (coste directo escalado a 14.585,85 € · margen 22,42% s/venta; ~68 postes cada 1,20 ml). En las 3 puertas se mantiene el +35% en aluminio (P02: 2.200,50 €, P03: 1.667,25 €, P04: 894,70 €; ventas: 6.960 €, 4.130 €, 2.440 €) y todo el proyecto en Lacado Gris Antracita Texturizado (RAL 7016 Texturado · QUALICOAT SEASIDE).",
+      "ACTUALIZACIÓN REV. 4 (23/12/2026) — INCREMENTO COMERCIAL +10% EN TODAS LAS PARTIDAS (INTEGRADO EN PRECIOS UNITARIOS): Conforme a indicación de dirección, se incrementan un +10% los precios de venta de las 4 partidas sin mostrar recargo explícito al cliente (P01: 80 ml × 258,50 €/ml = 20.680 €, P02: 7.656 €, P03: 4.543 €, P04: 2.684 € → Base 35.563,00 € + IVA 21% = 43.031,23 €). Mantiene coste directo de 23.583,30 € (+35% aluminio puertas, 80 ml celosía y acabado Lacado Gris Antracita Texturizado RAL 7016 QUALICOAT SEASIDE), elevando el margen bruto consolidado a +11.979,70 € (33,69% s/venta).",
       "DISCREPANCIA CRÍTICA 1 EN MADERESA (PARTIDAS 3 Y 4 — FALTA 1 HOJA PEATONAL): En Presupuesto 2157/1 Pos. 3, Maderesa únicamente presupuestó 2 uds de 1,00×2,20 m (1.325,48 € netos, con 6 bisagras y 12 escuadras totales para toda la obra). Sin embargo, el cliente solicita 1 puerta peatonal DOBLE de 1,80×2,20 m (2 hojas de ~0,90 m) + 1 puerta peatonal SIMPLE de 1,00×2,20 m (1 hoja) = 3 hojas peatonales en total (9 bisagras y 16 escuadras contando la corredera). En este escandallo ya está corregida la 3ª hoja + el incremento del 35%.",
       "DISCREPANCIA CRÍTICA 2 EN MADERESA (PARTIDA 2 — ANCHO CORREDERA 3,50 m vs 3,80 m): Maderesa cotizó Pos. 2 con ancho 3.500×2.200 mm (1.490,26 €) mientras el cliente solicita 3.800×2.200 mm (+30 cm = +8,6%). Ya recogido en el escandallo junto con el +35% de material de puertas (2.200,50 € aluminio).",
       "DISCREPANCIA CRÍTICA 3 EN MADERESA (PARTIDA 1 — 80 ML Y POSTES CADA 1,20 m EMBUTIDOS): Maderesa cotizó 11 tramos × 6,35 m = 69,85 ml con solo 8 barras de tubo 40×40 (52 ml y 44 tapones). Al ampliarse la medición real a 80,00 ml (~12,6 tramos → pedir 13 tramos o despiece exacto a 80 ml) con postes cada 1,20 ml embutidos (~68 postes × 1,25 m = 85 ml → 14 barras de 6,50 m y 68 tapones), el escandallo ya escala el aluminio base a 9.980,85 € + 415,00 € de ajuste de postes/soportes.",
